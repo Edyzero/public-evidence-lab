@@ -89,6 +89,25 @@ class SentenceEncoder:
         return np.asarray(self.model.encode(texts, normalize_embeddings=True), dtype=np.float32)
 
 
+def rerank(query: str, candidates: list[Evidence]) -> list[Evidence]:
+    """Rerank the fused top 20 using query coverage and ordered adjacent terms.
+
+    No relevance labels, per-collection vocabulary or fitted coefficients.
+    """
+    words = tokens(query)
+    terms = set(words)
+    phrases = set(zip(words, words[1:], strict=False))
+    scored = []
+    for rank, passage in enumerate(candidates, 1):
+        stream = tokens(passage.text)
+        pairs = set(zip(stream, stream[1:], strict=False))
+        coverage = len(terms.intersection(stream)) / max(1, len(terms))
+        proximity = len(phrases & pairs) / max(1, len(phrases))
+        score = 0.50 * coverage + 0.25 * proximity + 0.25 / rank
+        scored.append(passage.model_copy(update={"score": score}))
+    return sorted(scored, key=lambda item: (-item.score, item.chunk_id))
+
+
 class Retriever:
     def __init__(self, corpus: Corpus, cache: Path, encoder=None):
         self.corpus = corpus
@@ -141,6 +160,8 @@ class Retriever:
             return self.corpus.bm25(query, revision, limit)
         if mode == "dense":
             return self.dense(query, revision, limit)
+        if mode == "rerank":
+            return rerank(query, self.search(query, "hybrid", revision, 20))[:limit]
         if mode != "hybrid":
             raise LabError("INVALID_REQUEST")
         rankings = [self.corpus.bm25(query, revision, 20), self.dense(query, revision, 20)]

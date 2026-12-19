@@ -59,6 +59,16 @@ assertions, inspect each and explain any unsupported part. Numeric and abstentio
 may have no model claims. Grade their response at the attempt level. The [rubric](rag-review-rubric.md)
 defines what to check. Reviewer identity and human authorship remain self-declared.
 
+Set `factuality` to `correct`, `incorrect` or `indeterminate` for an answer. Use `no_answer` when the status is not `OK`. A true but incomplete answer can receive `correct` and `partial` independently.
+
+Give two reviewers separate blank copies of the same packet and keep their judgments private until both finish. Use distinct reviewer IDs and retain the same attempts and claims. Run the comparison before adjudication.
+
+```sh
+uv run --no-sync python tools/grade_claims.py --run reports/release-regression.json --reviews state/first.json --second state/second.json --output state/disagreements.json
+```
+
+Preserve the returned scores and disagreements. Have an adjudicator document the deciding passage for each dispute in a separate file. The published [assistant review](../reports/quality-review.json) only illustrates one reading of the existing run. It cannot substitute for either human packet.
+
 ## Small usability study
 
 Recruit several people outside the implementation process. Give each the same tasks: locate a

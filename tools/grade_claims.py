@@ -18,6 +18,7 @@ def grade(run_blob, reviews):
     if human and not reviews.get("reviewer_id", "").strip():
         raise ValueError("reviewer ID required")
     seen, claims, complete = set(), [], 0
+    facts = []
     for review in reviews["records"]:
         key = (review["id"], review["repeat"])
         if key not in by_id or key in seen:
@@ -27,16 +28,26 @@ def grade(run_blob, reviews):
         seen.add(key)
         complete += review["completeness"] == "complete"
         answer = by_id[key]["answer"] or {"text": "", "citations": []}
+        if "reference_claims" in by_id[key] and (human or "factuality" in review):
+            label = review.get("factuality")
+            if label not in {"correct", "incorrect", "indeterminate", "no_answer"}:
+                raise ValueError("explicit factuality grade required")
+            if (label == "no_answer") != (by_id[key]["status"] != "OK"):
+                raise ValueError("factuality label inconsistent with returned status")
+            facts.append(label)
         allowed = {c["chunk_id"] for c in answer["citations"]}
         if human:
+            for field in ("query", "status", "reference_claims"):
+                if field in by_id[key] and review.get(field) != by_id[key][field]:
+                    raise ValueError("review question or reference changed")
             if not review.get("rationale", "").strip() or not isinstance(
                 review.get("appropriate_status"), bool
             ):
                 raise ValueError("status decision and rationale required")
             date.fromisoformat(review["review_date"])
-            if "answer" in review and review["answer"] != by_id[key]["answer"]:
+            if review.get("answer") != by_id[key]["answer"]:
                 raise ValueError("reviewed answer changed")
-            if "evidence" in review and review["evidence"] != by_id[key]["evidence"]:
+            if review.get("evidence") != by_id[key]["evidence"]:
                 raise ValueError("reviewed evidence changed")
         original = answer.get("claims", [])
         if original and [(r["text"], r["citation_ids"]) for r in review["claims"]] != [
@@ -55,7 +66,7 @@ def grade(run_blob, reviews):
             if not claim["rationale"]:
                 raise ValueError("review rationale required")
             claims.append(claim)
-    return {
+    result = {
         "reviewer_type": reviews["reviewer_type"],
         "reviewer_id": reviews["reviewer_id"],
         "reviewed_attempts": len(seen),
@@ -93,12 +104,73 @@ def grade(run_blob, reviews):
         "limits": "Reviewer judgments on the stated sample; not whole-benchmark accuracy. "
         "Textual inclusion validates review references, not semantic entailment.",
     }
+    if facts:
+        if len(facts) != len(seen):
+            raise ValueError("partial factuality labels")
+        answers = len(facts) - facts.count("no_answer")
+        result["quality"] = {
+            "factuality": {
+                "correct_answers": facts.count("correct"),
+                "returned_answers": answers,
+                "incorrect": facts.count("incorrect"),
+                "indeterminate": facts.count("indeterminate"),
+                "no_answer": facts.count("no_answer"),
+                "rate": facts.count("correct") / answers if answers else None,
+            },
+            "citation_support": {
+                "supported_claims": result["supported_claims"],
+                "claims": len(claims),
+                "rate": result["supported_claims"] / len(claims) if claims else None,
+            },
+            "completeness": {
+                "complete": complete,
+                "attempts": len(seen),
+                "rate": complete / len(seen),
+            },
+        }
+    return result
+
+
+def compare_reviews(run_blob, first, second):
+    """Keep both judgments and reveal disagreements for adjudication."""
+    if any(r.get("reviewer_type") != "human" for r in (first, second)):
+        raise ValueError("two human review packets required")
+    scores = [grade(run_blob, r) for r in (first, second)]
+    if first["reviewer_id"].strip().casefold() == second["reviewer_id"].strip().casefold():
+        raise ValueError("distinct reviewer IDs required")
+
+    def labels(review):
+        decisions = {}
+        for record in review["records"]:
+            key = (record["id"], record["repeat"])
+            for axis in ("factuality", "appropriate_status", "completeness"):
+                decisions[(*key, axis)] = record[axis]
+            for index, claim in enumerate(record["claims"], 1):
+                decisions[(*key, f"support_{index}")] = claim["support"]
+        return decisions
+
+    left, right = labels(first), labels(second)
+    if left.keys() != right.keys():
+        raise ValueError("reviewers must inspect the same attempts and claims")
+    conflicts = [
+        dict(id=k[0], repeat=k[1], field=k[2], first=left[k], second=right[k])
+        for k in left
+        if left[k] != right[k]
+    ]
+    return {
+        "reviewers": scores,
+        "decisions": len(left),
+        "disagreements": conflicts,
+        "limits": "Reviewer identity and independence are self-declared. "
+        "Resolve disagreements separately.",
+    }
 
 
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--run", type=Path, required=True)
     parser.add_argument("--reviews", type=Path, required=True)
+    parser.add_argument("--second", type=Path, help="Second independent human packet")
     parser.add_argument("--output", type=Path, required=True)
     args = parser.parse_args()
     if args.output.exists():
@@ -106,7 +178,12 @@ def main():
     reviews = json.loads(args.reviews.read_text(encoding="utf-8"))
     if reviews["reviewer_type"] not in {"assistant", "human", "automated"}:
         parser.error("reviewer_type must be explicit")
-    result = grade(args.run.read_bytes(), reviews)
+    blob = args.run.read_bytes()
+    result = (
+        compare_reviews(blob, reviews, json.loads(args.second.read_bytes()))
+        if args.second
+        else grade(blob, reviews)
+    )
     args.output.write_text(json.dumps(result, indent=2) + "\n", encoding="utf-8")
     print(json.dumps(result, indent=2))
 

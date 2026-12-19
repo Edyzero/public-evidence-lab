@@ -6,7 +6,7 @@
 <main><section><h2>01 / Ask</h2><p>Demo corpus: original, synthetic PebbleKit documentation. No real product policy.</p>
 <div id="guided-examples" aria-label="Example analyst tasks"></div>
 <form id="query-form"><label for="query">Question</label><input id="query" maxlength="500" required value="What is beacon batch limit?">
-<div class="options"><label>Retrieval<select id="retrieval"><option>bm25</option><option>dense</option><option>hybrid</option></select></label>
+<div class="options"><label>Retrieval<select id="retrieval"><option>bm25</option><option>dense</option><option>hybrid</option><option>rerank</option></select></label>
 <label>Generation<select id="generation"><option value="fixture">Fixture / extractive</option><option value="local-model">Local model / opt-in</option></select></label></div>
 <p class="hint">Dense defaults to token-hash cosine, not learned semantics. A missing local model returns MODEL_NOT_AVAILABLE.</p>
 <button type="submit" id="ask">Find evidence</button></form>

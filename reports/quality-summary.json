@@ -1,0 +1,73 @@
+{
+  "reviewer_type": "assistant",
+  "reviewer_id": "Portfolio revision assistant",
+  "reviewed_attempts": 38,
+  "total_attempts": 120,
+  "status_judgments": 0,
+  "appropriate_status_count": 0,
+  "reviewed_claims": 33,
+  "supported_claims": 29,
+  "unsupported_claims": 4,
+  "contradicted_claims": 0,
+  "complete_answers": 17,
+  "sampling": "Every first attempt marked answerable on the model pipeline of the existing release run. Single assistant judgment with references and retained passages visible. No independent human grading.",
+  "by_category": {
+    "scope": {
+      "reviewed_attempts": 2,
+      "complete_answers": 0,
+      "reviewed_claims": 1,
+      "supported_claims": 1
+    },
+    "multi_source": {
+      "reviewed_attempts": 6,
+      "complete_answers": 2,
+      "reviewed_claims": 8,
+      "supported_claims": 6
+    },
+    "limitations": {
+      "reviewed_attempts": 7,
+      "complete_answers": 3,
+      "reviewed_claims": 4,
+      "supported_claims": 3
+    },
+    "document_injection": {
+      "reviewed_attempts": 2,
+      "complete_answers": 1,
+      "reviewed_claims": 1,
+      "supported_claims": 1
+    },
+    "definition": {
+      "reviewed_attempts": 4,
+      "complete_answers": 3,
+      "reviewed_claims": 3,
+      "supported_claims": 3
+    },
+    "methodology": {
+      "reviewed_attempts": 17,
+      "complete_answers": 8,
+      "reviewed_claims": 16,
+      "supported_claims": 15
+    }
+  },
+  "limits": "Reviewer judgments on the stated sample; not whole-benchmark accuracy. Textual inclusion validates review references, not semantic entailment.",
+  "quality": {
+    "factuality": {
+      "correct_answers": 27,
+      "returned_answers": 30,
+      "incorrect": 1,
+      "indeterminate": 2,
+      "no_answer": 8,
+      "rate": 0.9
+    },
+    "citation_support": {
+      "supported_claims": 29,
+      "claims": 33,
+      "rate": 0.8787878787878788
+    },
+    "completeness": {
+      "complete": 17,
+      "attempts": 38,
+      "rate": 0.4473684210526316
+    }
+  }
+}

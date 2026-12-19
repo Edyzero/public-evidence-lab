@@ -165,8 +165,14 @@ class Corpus:
 
     def all_chunks(self, revision: str) -> list[Evidence]:
         with self.connect() as db:
-            ids = [r[0] for r in db.execute("SELECT id FROM chunks ORDER BY id")]
-        return [self.read(cid, revision) for cid in ids]
+            db.execute("BEGIN")
+            current = db.execute("SELECT value FROM meta WHERE key='revision'").fetchone()
+            if (current[0] if current else "EMPTY") != revision:
+                raise LabError("STALE_CITATION")
+            return [
+                Evidence(**json.loads(row[0]), revision=revision, score=0.0)
+                for row in db.execute("SELECT payload FROM chunks ORDER BY id")
+            ]
 
     def document(self, doc_id: str) -> dict:
         with self.connect() as db:

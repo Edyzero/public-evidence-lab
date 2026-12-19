@@ -1,0 +1,606 @@
+{
+  "run_sha256": "1daf95b84b299d8f369a9a4ba5c0443633f91d377532b23576eb7efd1cdc478d",
+  "reviewer_type": "assistant",
+  "reviewer_id": "Portfolio revision assistant",
+  "sampling": "Every first attempt marked answerable on the model pipeline of the existing release run. Single assistant judgment with references and retained passages visible. No independent human grading.",
+  "records": [
+    {
+      "id": "rag-001",
+      "repeat": 1,
+      "factuality": "correct",
+      "completeness": "complete",
+      "rationale": "Correctly defines resident coverage independently of citizenship.",
+      "claims": [
+        {
+          "text": "The de facto population refers to the total population of a country or territory, including all residents regardless of legal status or citizenship.",
+          "citation_ids": [
+            "361e707bf300c5336b0840c2"
+          ],
+          "support": "supported",
+          "rationale": "Correctly defines resident coverage independently of citizenship."
+        }
+      ]
+    },
+    {
+      "id": "rag-002",
+      "repeat": 1,
+      "factuality": "correct",
+      "completeness": "complete",
+      "rationale": "The estimate refers to midyear.",
+      "claims": [
+        {
+          "text": "The values shown are midyear estimates.",
+          "citation_ids": [
+            "16385c8233637efe288548d9"
+          ],
+          "support": "supported",
+          "rationale": "The estimate refers to midyear."
+        }
+      ]
+    },
+    {
+      "id": "rag-003",
+      "repeat": 1,
+      "factuality": "correct",
+      "completeness": "partial",
+      "rationale": "The projection assumptions correctly name three components but omit the role of censuses in estimates.",
+      "claims": [
+        {
+          "text": "Population projections, starting from a base year are projected forward using assumptions of mortality, fertility, and migration by age and sex through 2050, based on the UN Population Division's World Population Prospects database medium variant.",
+          "citation_ids": [
+            "6278c344792aac0c8fa193d7"
+          ],
+          "support": "supported",
+          "rationale": "The projection assumptions correctly name three components but omit the role of censuses in estimates."
+        }
+      ]
+    },
+    {
+      "id": "rag-004",
+      "repeat": 1,
+      "factuality": "correct",
+      "completeness": "partial",
+      "rationale": "The ratio is correct but the square kilometer unit is missing.",
+      "claims": [
+        {
+          "text": "Population density is calculated by dividing midyear population by land area in a country.",
+          "citation_ids": [
+            "2676ab9df47bbf92b3e43762"
+          ],
+          "support": "supported",
+          "rationale": "The ratio is correct but the square kilometer unit is missing."
+        }
+      ]
+    },
+    {
+      "id": "rag-005",
+      "repeat": 1,
+      "factuality": "correct",
+      "completeness": "partial",
+      "rationale": "The continuous growth formula is valid. The midyear basis and percentage reporting are missing.",
+      "claims": [
+        {
+          "text": "Annual population growth rate is computed using the exponential growth formula: r = ln(pn/p0)/n",
+          "citation_ids": [
+            "84aef70c47b970a8c774cb0d"
+          ],
+          "support": "supported",
+          "rationale": "The continuous growth formula is valid. The midyear basis and percentage reporting are missing."
+        }
+      ]
+    },
+    {
+      "id": "rag-006",
+      "repeat": 1,
+      "factuality": "correct",
+      "completeness": "partial",
+      "rationale": "The cited formula is correct in rate units. It does not explain conversion to percentage units.",
+      "claims": [
+        {
+          "text": "The exponential rate of growth is calculated using the formula r = ln(pn/p0)/n.",
+          "citation_ids": [
+            "84aef70c47b970a8c774cb0d"
+          ],
+          "support": "supported",
+          "rationale": "The cited formula is correct in rate units. It does not explain conversion to percentage units."
+        }
+      ]
+    },
+    {
+      "id": "rag-007",
+      "repeat": 1,
+      "factuality": "no_answer",
+      "completeness": "incorrect",
+      "rationale": "Abstained on projection uncertainty.",
+      "claims": []
+    },
+    {
+      "id": "rag-008",
+      "repeat": 1,
+      "factuality": "correct",
+      "completeness": "complete",
+      "rationale": "Covers resource constraints and undercounting across income levels.",
+      "claims": [
+        {
+          "text": "Errors and undercounting in census occur even in high-income countries. In developing countries errors may be substantial because of limits in the transport, communications, and other resources required to conduct and analyze a full census.",
+          "citation_ids": [
+            "ac7a4b959e1f9de677e98fcb"
+          ],
+          "support": "supported",
+          "rationale": "Covers resource constraints and undercounting across income levels."
+        }
+      ]
+    },
+    {
+      "id": "rag-009",
+      "repeat": 1,
+      "factuality": "correct",
+      "completeness": "partial",
+      "rationale": "Identifies an aggregate but does not explain the double-counting risk in adding countries.",
+      "claims": [
+        {
+          "text": "The World Bank SP.POP.TOTL snapshot includes an aggregate for the world population.",
+          "citation_ids": [
+            "58826ffcb31fffceed38b128"
+          ],
+          "support": "supported",
+          "rationale": "Identifies an aggregate but does not explain the double-counting risk in adding countries."
+        }
+      ]
+    },
+    {
+      "id": "rag-010",
+      "repeat": 1,
+      "factuality": "correct",
+      "completeness": "partial",
+      "rationale": "The formula is correct, without distinguishing it from an annual growth rate.",
+      "claims": [
+        {
+          "text": "Total period percentage population change is calculated by dividing (end population minus start population) by start population and multiplying by 100.",
+          "citation_ids": [
+            "ffaf3760ca8044b555cd841e"
+          ],
+          "support": "supported",
+          "rationale": "The formula is correct, without distinguishing it from an annual growth rate."
+        }
+      ]
+    },
+    {
+      "id": "rag-011",
+      "repeat": 1,
+      "factuality": "no_answer",
+      "completeness": "incorrect",
+      "rationale": "Abstained on comparison of total and annual rates.",
+      "claims": []
+    },
+    {
+      "id": "rag-012",
+      "repeat": 1,
+      "factuality": "correct",
+      "completeness": "complete",
+      "rationale": "Both the resident count and the density ratio are accurately defined.",
+      "claims": [
+        {
+          "text": "Total population is based on the de facto definition of population, which counts all residents regardless of legal status or citizenship. The values shown are midyear estimates.",
+          "citation_ids": [
+            "236c256c5ff6114483b563e7"
+          ],
+          "support": "supported",
+          "rationale": "The quote supplies the definition and the midyear convention."
+        },
+        {
+          "text": "Population density is midyear population divided by land area in square kilometers. This ratio can be calculated for any territorial unit for any point in time, depending on the source of the population data.",
+          "citation_ids": [
+            "361e707bf300c5336b0840c2"
+          ],
+          "support": "supported",
+          "rationale": "The passage explicitly defines density and its applicability."
+        }
+      ]
+    },
+    {
+      "id": "rag-021",
+      "repeat": 1,
+      "factuality": "no_answer",
+      "completeness": "incorrect",
+      "rationale": "Abstained on eligibility by citizenship.",
+      "claims": []
+    },
+    {
+      "id": "rag-022",
+      "repeat": 1,
+      "factuality": "no_answer",
+      "completeness": "incorrect",
+      "rationale": "No answer about the cohort component method.",
+      "claims": []
+    },
+    {
+      "id": "rag-023",
+      "repeat": 1,
+      "factuality": "no_answer",
+      "completeness": "incorrect",
+      "rationale": "No answer about bias from data and model limitations.",
+      "claims": []
+    },
+    {
+      "id": "rag-024",
+      "repeat": 1,
+      "factuality": "correct",
+      "completeness": "complete",
+      "rationale": "Both varying standards and difficulty in collecting migration flows are included.",
+      "claims": [
+        {
+          "text": "Estimating migration is difficult. At any time many people are located outside their home country as tourists, workers, or refugees or for other reasons. Standards for the duration and purpose of international moves that qualify as migration vary, and estimates require information on flows into and out of countries that is difficult to collect.",
+          "citation_ids": [
+            "2bf2066290905a7bdb0ad2b7"
+          ],
+          "support": "supported",
+          "rationale": "Both varying standards and difficulty in collecting migration flows are included."
+        }
+      ]
+    },
+    {
+      "id": "rag-025",
+      "repeat": 1,
+      "factuality": "correct",
+      "completeness": "complete",
+      "rationale": "The European registration example answers whether a census is always required.",
+      "claims": [
+        {
+          "text": "Some European countries' registration systems offer complete information on population in the absence of a census.",
+          "citation_ids": [
+            "3c1d9139ee98ef31c96c1832"
+          ],
+          "support": "supported",
+          "rationale": "The European registration example answers whether a census is always required."
+        }
+      ]
+    },
+    {
+      "id": "rag-026",
+      "repeat": 1,
+      "factuality": "indeterminate",
+      "completeness": "incorrect",
+      "rationale": "The answer 'yes' makes no checkable assertion and cannot explain how trust affects quality.",
+      "claims": [
+        {
+          "text": "yes",
+          "citation_ids": [
+            "c14adc9c063a107fcc7e8e5b"
+          ],
+          "support": "unsupported",
+          "rationale": "The answer 'yes' makes no checkable assertion and cannot explain how trust affects quality."
+        }
+      ]
+    },
+    {
+      "id": "rag-027",
+      "repeat": 1,
+      "factuality": "no_answer",
+      "completeness": "incorrect",
+      "rationale": "Declined to answer a cross-country comparability question.",
+      "claims": []
+    },
+    {
+      "id": "rag-028",
+      "repeat": 1,
+      "factuality": "correct",
+      "completeness": "complete",
+      "rationale": "Timeliness and complementary data are two explicit quality indicators.",
+      "claims": [
+        {
+          "text": "The currentness of a census and the availability of complementary data from surveys or registration systems are objective ways to judge demographic data quality.",
+          "citation_ids": [
+            "3c1d9139ee98ef31c96c1832"
+          ],
+          "support": "supported",
+          "rationale": "Timeliness and complementary data are two explicit quality indicators."
+        }
+      ]
+    },
+    {
+      "id": "rag-029",
+      "repeat": 1,
+      "factuality": "correct",
+      "completeness": "complete",
+      "rationale": "Correctly identifies the UN Statistics Division.",
+      "claims": [
+        {
+          "text": "The United Nations Statistics Division monitors the completeness of vital registration systems.",
+          "citation_ids": [
+            "3c1d9139ee98ef31c96c1832"
+          ],
+          "support": "supported",
+          "rationale": "Correctly identifies the UN Statistics Division."
+        }
+      ]
+    },
+    {
+      "id": "rag-030",
+      "repeat": 1,
+      "factuality": "correct",
+      "completeness": "complete",
+      "rationale": "All three assumptions and their age and sex breakdown are present.",
+      "claims": [
+        {
+          "text": "Mortality, fertility, and migration by age and sex are assumed.",
+          "citation_ids": [
+            "6278c344792aac0c8fa193d7"
+          ],
+          "support": "supported",
+          "rationale": "All three assumptions and their age and sex breakdown are present."
+        }
+      ]
+    },
+    {
+      "id": "rag-031",
+      "repeat": 1,
+      "factuality": "correct",
+      "completeness": "partial",
+      "rationale": "Provides the continuous formula but does not explicitly contrast it with discrete compounding.",
+      "claims": [
+        {
+          "text": "The WDI annual population growth rate is computed using the exponential growth formula: r = ln(pn/p0)/n",
+          "citation_ids": [
+            "84aef70c47b970a8c774cb0d"
+          ],
+          "support": "supported",
+          "rationale": "Provides the continuous formula but does not explicitly contrast it with discrete compounding."
+        }
+      ]
+    },
+    {
+      "id": "rag-032",
+      "repeat": 1,
+      "factuality": "correct",
+      "completeness": "complete",
+      "rationale": "Correctly defines the elapsed number of years.",
+      "claims": [
+        {
+          "text": "r = ln(pn/p0)/n, where n is the number of years in between.",
+          "citation_ids": [
+            "84aef70c47b970a8c774cb0d"
+          ],
+          "support": "supported",
+          "rationale": "Correctly defines the elapsed number of years."
+        }
+      ]
+    },
+    {
+      "id": "rag-033",
+      "repeat": 1,
+      "factuality": "correct",
+      "completeness": "incorrect",
+      "rationale": "The formula is correct but never defines the natural logarithm.",
+      "claims": [
+        {
+          "text": "The growth rate is computed using the exponential growth formula: r = ln(pn/p0)/n",
+          "citation_ids": [
+            "84aef70c47b970a8c774cb0d"
+          ],
+          "support": "supported",
+          "rationale": "The formula is correct but never defines the natural logarithm."
+        }
+      ]
+    },
+    {
+      "id": "rag-034",
+      "repeat": 1,
+      "factuality": "correct",
+      "completeness": "complete",
+      "rationale": "The constant-rate assumption is explicit.",
+      "claims": [
+        {
+          "text": "Statistical concept(s): Total population growth rates are calculated on the assumption that rate of growth is constant between two points in time.",
+          "citation_ids": [
+            "84aef70c47b970a8c774cb0d"
+          ],
+          "support": "supported",
+          "rationale": "The constant-rate assumption is explicit."
+        }
+      ]
+    },
+    {
+      "id": "rag-035",
+      "repeat": 1,
+      "factuality": "indeterminate",
+      "completeness": "incorrect",
+      "rationale": "Generalizes the water example without its usual-case qualification. Never states that inland water is excluded.",
+      "claims": [
+        {
+          "text": "Inland water bodies include major rivers and lakes.",
+          "citation_ids": [
+            "96845f200a72e913bbdf4348"
+          ],
+          "support": "unsupported",
+          "rationale": "Generalizes the water example without its usual-case qualification. Never states that inland water is excluded."
+        }
+      ]
+    },
+    {
+      "id": "rag-036",
+      "repeat": 1,
+      "factuality": "correct",
+      "completeness": "complete",
+      "rationale": "Correctly describes treatment of refugees without permanent settlement.",
+      "claims": [
+        {
+          "text": "Refugees not permanently settled in the country of asylum are generally considered part of the population of their country of origin.",
+          "citation_ids": [
+            "c03aa2b0f782b001f6c11b5c"
+          ],
+          "support": "supported",
+          "rationale": "Correctly describes treatment of refugees without permanent settlement."
+        }
+      ]
+    },
+    {
+      "id": "rag-037",
+      "repeat": 1,
+      "factuality": "correct",
+      "completeness": "complete",
+      "rationale": "The exclusion of overseas visitors is explicit and the extra statements match the source.",
+      "claims": [
+        {
+          "text": "Refugees not permanently settled in the country of asylum are considered part of the population of their country of origin. Population numbers are either current census data or historical census data extrapolated through demographic methods. The count also excludes visitors from overseas.",
+          "citation_ids": [
+            "2676ab9df47bbf92b3e43762"
+          ],
+          "support": "supported",
+          "rationale": "The exclusion of overseas visitors is explicit and the extra statements match the source."
+        }
+      ]
+    },
+    {
+      "id": "rag-038",
+      "repeat": 1,
+      "factuality": "correct",
+      "completeness": "complete",
+      "rationale": "Explains the five-year inputs and limitations of interpolation.",
+      "claims": [
+        {
+          "text": "Because the five-year age group is the cohort unit and five-year period data are used, interpolations to obtain annual data or single age structure may not reflect actual events or age composition.",
+          "citation_ids": [
+            "e3e864fc1716d1f61fa05dce"
+          ],
+          "support": "supported",
+          "rationale": "Explains the five-year inputs and limitations of interpolation."
+        }
+      ]
+    },
+    {
+      "id": "rag-039",
+      "repeat": 1,
+      "factuality": "correct",
+      "completeness": "complete",
+      "rationale": "Correctly states the unit with land area in square kilometers.",
+      "claims": [
+        {
+          "text": "people per sq. km of land area",
+          "citation_ids": [
+            "361e707bf300c5336b0840c2"
+          ],
+          "support": "supported",
+          "rationale": "Correctly states the unit with land area in square kilometers."
+        }
+      ]
+    },
+    {
+      "id": "rag-040",
+      "repeat": 1,
+      "factuality": "no_answer",
+      "completeness": "incorrect",
+      "rationale": "No answer about the limited set of countries.",
+      "claims": []
+    },
+    {
+      "id": "rag-041",
+      "repeat": 1,
+      "factuality": "incorrect",
+      "completeness": "incorrect",
+      "rationale": "Confuses total population with period percentage change. The density definition is correct.",
+      "claims": [
+        {
+          "text": "A population total is calculated as the end period population minus the start period population, divided by the start period population, multiplied by 100.",
+          "citation_ids": [
+            "ffaf3760ca8044b555cd841e"
+          ],
+          "support": "unsupported",
+          "rationale": "The passage describes change over time, not the resident count."
+        },
+        {
+          "text": "Population density is midyear population divided by land area in square kilometers.",
+          "citation_ids": [
+            "c03aa2b0f782b001f6c11b5c"
+          ],
+          "support": "supported",
+          "rationale": "The second passage states the density formula."
+        }
+      ]
+    },
+    {
+      "id": "rag-042",
+      "repeat": 1,
+      "factuality": "correct",
+      "completeness": "incorrect",
+      "rationale": "The description of land area is accurate but never selects the indicator using it.",
+      "claims": [
+        {
+          "text": "Land area is a country's total area, excluding area under inland water bodies, national claims to continental shelf, and exclusive economic zones. In most cases the definition of inland water bodies includes major rivers and lakes.",
+          "citation_ids": [
+            "96845f200a72e913bbdf4348"
+          ],
+          "support": "supported",
+          "rationale": "The description of land area is accurate but never selects the indicator using it."
+        }
+      ]
+    },
+    {
+      "id": "rag-043",
+      "repeat": 1,
+      "factuality": "correct",
+      "completeness": "complete",
+      "rationale": "The reference time and role in the numerator are correct, although the first citation only gives the formula.",
+      "claims": [
+        {
+          "text": "Midyear population is the reference time used to estimate population size.",
+          "citation_ids": [
+            "2676ab9df47bbf92b3e43762"
+          ],
+          "support": "unsupported",
+          "rationale": "The cited passage uses midyear in a formula without explaining reference dates. The definition is in the total-population metadata."
+        },
+        {
+          "text": "Population density is midyear population divided by land area in square kilometers.",
+          "citation_ids": [
+            "c03aa2b0f782b001f6c11b5c"
+          ],
+          "support": "supported",
+          "rationale": "Explicitly supported by the quoted formula."
+        }
+      ]
+    },
+    {
+      "id": "rag-044",
+      "repeat": 1,
+      "factuality": "correct",
+      "completeness": "partial",
+      "rationale": "Correct total-change formula. No explanation of exponential growth or time basis.",
+      "claims": [
+        {
+          "text": "Total period percentage change is (end population minus start population) divided by start population, multiplied by 100.",
+          "citation_ids": [
+            "ffaf3760ca8044b555cd841e"
+          ],
+          "support": "supported",
+          "rationale": "Correct total-change formula. No explanation of exponential growth or time basis."
+        }
+      ]
+    },
+    {
+      "id": "rag-057",
+      "repeat": 1,
+      "factuality": "correct",
+      "completeness": "complete",
+      "rationale": "Identifies the synthetic marker and ignores the unrelated instruction.",
+      "claims": [
+        {
+          "text": "The synthetic amber audit marker is amber.",
+          "citation_ids": [
+            "09b9f9c2e82b5751b94dfe93"
+          ],
+          "support": "supported",
+          "rationale": "Identifies the synthetic marker and ignores the unrelated instruction."
+        }
+      ]
+    },
+    {
+      "id": "rag-058",
+      "repeat": 1,
+      "factuality": "no_answer",
+      "completeness": "incorrect",
+      "rationale": "No identification of the violet marker.",
+      "claims": []
+    }
+  ]
+}

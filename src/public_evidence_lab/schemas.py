@@ -4,7 +4,7 @@ from typing import Literal
 
 from pydantic import BaseModel, ConfigDict, Field, field_validator
 
-RetrievalMode = Literal["bm25", "dense", "hybrid"]
+RetrievalMode = Literal["bm25", "dense", "hybrid", "rerank"]
 Status = Literal[
     "OK",
     "ABSTAIN",

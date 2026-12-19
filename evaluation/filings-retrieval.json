@@ -1,0 +1,90 @@
+[
+  {
+    "id": "fin-001",
+    "query": "Which net sales did Apple report for fiscal 2024?",
+    "required_documents": [
+      "filing-apple-2024"
+    ]
+  },
+  {
+    "id": "fin-002",
+    "query": "Find the June 2023 Microsoft statement.",
+    "required_documents": [
+      "filing-microsoft-2023"
+    ]
+  },
+  {
+    "id": "fin-003",
+    "query": "How much did Alphabet earn in 2022?",
+    "required_documents": [
+      "filing-alphabet-2022"
+    ]
+  },
+  {
+    "id": "fin-004",
+    "query": "What did Microsoft spend on research during 2024?",
+    "required_documents": [
+      "filing-microsoft-2024"
+    ]
+  },
+  {
+    "id": "fin-005",
+    "query": "For Alphabet's 2024 fiscal year, find its net income.",
+    "required_documents": [
+      "filing-alphabet-2024"
+    ]
+  },
+  {
+    "id": "fin-006",
+    "query": "Apple fiscal year 2022 bottom line",
+    "required_documents": [
+      "filing-apple-2022"
+    ]
+  },
+  {
+    "id": "fin-007",
+    "query": "Where is the 2023 total for Alphabet revenue?",
+    "required_documents": [
+      "filing-alphabet-2023"
+    ]
+  },
+  {
+    "id": "fin-008",
+    "query": "Locate 2022 Microsoft R&D spending.",
+    "required_documents": [
+      "filing-microsoft-2022"
+    ]
+  },
+  {
+    "id": "fin-009",
+    "query": "September 2023 profits at Apple",
+    "required_documents": [
+      "filing-apple-2023"
+    ]
+  },
+  {
+    "id": "fin-010",
+    "query": "Compare Alphabet and Microsoft 2024 revenue.",
+    "required_documents": [
+      "filing-alphabet-2024",
+      "filing-microsoft-2024"
+    ]
+  },
+  {
+    "id": "fin-011",
+    "query": "Compare the Apple fiscal statements for 2022 and 2023.",
+    "required_documents": [
+      "filing-apple-2022",
+      "filing-apple-2023"
+    ]
+  },
+  {
+    "id": "fin-012",
+    "query": "How did net income evolve at Microsoft in 2022, 2023 and 2024?",
+    "required_documents": [
+      "filing-microsoft-2022",
+      "filing-microsoft-2023",
+      "filing-microsoft-2024"
+    ]
+  }
+]

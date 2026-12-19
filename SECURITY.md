@@ -2,7 +2,7 @@
 
 [Documentation](docs/index.md) · [Architecture](docs/architecture.md)
 
-This is an educational single-user local application, not an enterprise security product.
+The population demo is a single-user local application. The [filing explorer](README.md#try-the-filing-explorer) runs on a separate loopback port with two HTTP Basic roles. It requires distinct passwords in the environment. Both roles see all notes, including historical versions. Only the editor can publish a note, and the server rejects stale edits. This is a shared local workspace. Do not publish its port, use confidential material or reuse these passwords elsewhere.
 It makes no compliance, isolation, production-readiness or adversarial-robustness claim.
 
 Untrusted inputs include questions, public documents, retrieved snippets, model responses,

@@ -21,6 +21,8 @@ def packet(blob):
                 "repeat": row["repeat"],
                 "query": row["query"],
                 "status": row["status"],
+                "reference_claims": row.get("reference_claims", []),
+                "factuality": "UNREVIEWED",
                 "completeness": "UNREVIEWED",
                 "appropriate_status": None,
                 "rationale": "",

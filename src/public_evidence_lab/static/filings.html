@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="lab-token" content="CSRF_TOKEN"><title>Filing explorer · Public Evidence Lab</title><link rel="stylesheet" href="/style.css"></head>
+<body data-role="ACCESS_ROLE"><header><span class="badge">PUBLIC EVIDENCE LAB · ACCESS_ROLE</span>
+<h1>Filing explorer</h1><p>Compare selected figures in three companies’ 2024 Form 10-K filings. The fiscal years end in different months. Each result links to the original statement.</p></header>
+<main>
+<section><h2>Find a statement</h2>
+<form id="search"><label for="query">Company, fiscal year or metric</label>
+<input id="query" required minlength="3" maxlength="500" value="Compare Alphabet and Microsoft 2024 revenue">
+<div class="options"><label>Retrieval<select id="retrieval"><option>bm25</option><option>dense</option><option>hybrid</option><option>rerank</option></select></label></div>
+<p class="hint">Dense and hybrid search use ENCODER_NAME. Reranking reorders the top hybrid results by word overlap and phrase matching.</p>
+<button>Find evidence</button></form>
+<p id="status" role="status"></p><div id="results"></div></section>
+<section><h2>Analyst notes</h2>
+<p>Notes are local commentary. They cannot overwrite a filing. Readers can inspect all versions. Only editors can publish.</p>
+<form id="load"><label for="key">Note identifier</label><input id="key" value="note-revenue" pattern="note-[a-z0-9_\-]{1,75}" required><button>Load history</button></form>
+<p id="message" role="status"></p>
+<form id="write" hidden>
+<label for="title">Title</label><input id="title" maxlength="120" required>
+<label for="body">Commentary</label><textarea id="body" rows="5" maxlength="3000" required></textarea>
+<button>Save new version</button></form><div id="history"></div></section>
+</main><footer>Source data are limited to selected statement values from fiscal years 2022 through 2024. This search ranks passages and does not provide investment recommendations.</footer>
+<script src="/filings.js" defer></script></body></html>

@@ -1,26 +1,54 @@
 """Loopback UI/API with Host checks and a per-page CSRF token for all mutations."""
 
+import base64
 import secrets
 from pathlib import Path
 
 from fastapi import FastAPI, HTTPException
+from fastapi import Path as PathParam
 from fastapi import Request as HTTPRequest
 from fastapi.responses import HTMLResponse, JSONResponse, PlainTextResponse
 from starlette.middleware.trustedhost import TrustedHostMiddleware
 
+from .library import Note, publish, versions
 from .schemas import LabError, Request, Review
 from .service import Lab
 
 
-def create_app(lab: Lab) -> FastAPI:
+def create_app(lab: Lab, *, filing_access: dict[str, str] | None = None) -> FastAPI:
     app = FastAPI(title="Public Evidence Lab", docs_url=None, redoc_url=None, openapi_url=None)
     app.add_middleware(
         TrustedHostMiddleware, allowed_hosts=["127.0.0.1", "localhost", "[::1]", "testserver"]
     )
     csrf = secrets.token_urlsafe(32)
+    credentials = {}
+    if filing_access is not None:
+        if (
+            set(filing_access) != {"reader", "editor"}
+            or len(set(filing_access.values())) != 2
+            or min(map(len, filing_access.values())) < 16
+        ):
+            raise ValueError("distinct reader and editor passwords required")
+        credentials = {
+            name: b"Basic " + base64.b64encode(f"{name}:{password}".encode())
+            for name, password in filing_access.items()
+        }
 
     @app.middleware("http")
     async def local_boundary(request: HTTPRequest, call_next):
+        if credentials:
+            supplied = request.headers.get("authorization", "").encode()
+            roles = [r for r, key in credentials.items() if secrets.compare_digest(supplied, key)]
+            if not roles:
+                return JSONResponse(
+                    {"detail": "SIGN_IN_REQUIRED"},
+                    status_code=401,
+                    headers={"WWW-Authenticate": 'Basic realm="Filings", charset="UTF-8"'},
+                )
+            request.state.role = roles[0]
+            if request.method not in {"GET", "HEAD"} and request.url.path != "/api/search":
+                if request.state.role != "editor":
+                    return JSONResponse({"detail": "REJECTED"}, status_code=403)
         if request.method not in {"GET", "HEAD"}:
             if not secrets.compare_digest(request.headers.get("x-lab-token", ""), csrf):
                 return JSONResponse({"detail": "REJECTED"}, status_code=403)
@@ -40,7 +68,20 @@ def create_app(lab: Lab) -> FastAPI:
         return JSONResponse({"detail": error.code}, status_code=409)
 
     @app.get("/", response_class=HTMLResponse)
-    def home():
+    def home(request: HTTPRequest):
+        if credentials:
+            return (
+                (Path(__file__).parent / "static/filings.html")
+                .read_text(encoding="utf-8")
+                .replace("CSRF_TOKEN", csrf)
+                .replace("ACCESS_ROLE", request.state.role)
+                .replace(
+                    "ENCODER_NAME",
+                    "MiniLM"
+                    if lab.retriever.encoder.identity.startswith("sentence-transformers:")
+                    else "token hashing",
+                )
+            )
         html = (
             (Path(__file__).parent / "static/index.html")
             .read_text(encoding="utf-8")
@@ -140,5 +181,22 @@ def create_app(lab: Lab) -> FastAPI:
         if len(document_id) > 80:
             raise HTTPException(404)
         return lab.corpus.document(document_id)
+
+    if credentials:
+
+        @app.get("/filings.js")
+        def filing_script():
+            return PlainTextResponse(
+                (Path(__file__).parent / "static/filings.js").read_text(encoding="utf-8"),
+                media_type="application/javascript",
+            )
+
+        @app.get("/api/notes/{note_id}")
+        def history(note_id: str = PathParam(pattern=r"^note-[a-z0-9_-]{1,75}$")):
+            return {"versions": versions(lab.corpus, note_id)}
+
+        @app.put("/api/notes/{note_id}")
+        def ingest(note: Note, note_id: str = PathParam(pattern=r"^note-[a-z0-9_-]{1,75}$")):
+            return publish(lab, note_id, note)
 
     return app

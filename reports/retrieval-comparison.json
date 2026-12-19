@@ -1,0 +1,4734 @@
+{
+  "scope": "Exploratory document matching. No entailment grading or generation.",
+  "encoder": "sentence-transformers:23c61c55d84d9ab0045288ba589018e80ff90cf894514f5676e351c14624d255",
+  "python": "3.12.16",
+  "platform": "Windows",
+  "inputs": {
+    "rag-gold.json": "80e5abb7c44370a4d93fb6a4f11262b3b2f8f760780119a241d804803035a2d0",
+    "filings-retrieval.json": "edfe02277df50df8ee577f7321b94bd61d5820798cc8f5f83da7e8be17a02ff2"
+  },
+  "base_documents": 239,
+  "summary": {
+    "all": {
+      "bm25": {
+        "questions": 50,
+        "hit_at_1": 47,
+        "all_required_at_5": 50,
+        "macro_recall_at_5": 1.0,
+        "mrr_at_5": 0.97
+      },
+      "dense": {
+        "questions": 50,
+        "hit_at_1": 46,
+        "all_required_at_5": 47,
+        "macro_recall_at_5": 0.96333,
+        "mrr_at_5": 0.94667
+      },
+      "hybrid": {
+        "questions": 50,
+        "hit_at_1": 47,
+        "all_required_at_5": 49,
+        "macro_recall_at_5": 0.99333,
+        "mrr_at_5": 0.97
+      },
+      "rerank": {
+        "questions": 50,
+        "hit_at_1": 47,
+        "all_required_at_5": 48,
+        "macro_recall_at_5": 0.98333,
+        "mrr_at_5": 0.97
+      }
+    },
+    "population": {
+      "bm25": {
+        "questions": 38,
+        "hit_at_1": 35,
+        "all_required_at_5": 38,
+        "macro_recall_at_5": 1.0,
+        "mrr_at_5": 0.96053
+      },
+      "dense": {
+        "questions": 38,
+        "hit_at_1": 35,
+        "all_required_at_5": 36,
+        "macro_recall_at_5": 0.96491,
+        "mrr_at_5": 0.94298
+      },
+      "hybrid": {
+        "questions": 38,
+        "hit_at_1": 35,
+        "all_required_at_5": 37,
+        "macro_recall_at_5": 0.99123,
+        "mrr_at_5": 0.96053
+      },
+      "rerank": {
+        "questions": 38,
+        "hit_at_1": 35,
+        "all_required_at_5": 36,
+        "macro_recall_at_5": 0.97807,
+        "mrr_at_5": 0.96053
+      }
+    },
+    "filings": {
+      "bm25": {
+        "questions": 12,
+        "hit_at_1": 12,
+        "all_required_at_5": 12,
+        "macro_recall_at_5": 1.0,
+        "mrr_at_5": 1.0
+      },
+      "dense": {
+        "questions": 12,
+        "hit_at_1": 11,
+        "all_required_at_5": 11,
+        "macro_recall_at_5": 0.95833,
+        "mrr_at_5": 0.95833
+      },
+      "hybrid": {
+        "questions": 12,
+        "hit_at_1": 12,
+        "all_required_at_5": 12,
+        "macro_recall_at_5": 1.0,
+        "mrr_at_5": 1.0
+      },
+      "rerank": {
+        "questions": 12,
+        "hit_at_1": 12,
+        "all_required_at_5": 12,
+        "macro_recall_at_5": 1.0,
+        "mrr_at_5": 1.0
+      }
+    }
+  },
+  "observations": [
+    {
+      "id": "rag-001",
+      "domain": "population",
+      "revision": "80c6966f11b02978845271fd531d97a1b9e9ccc5ee1b00bfb60905d6fbd23eae",
+      "mode": "bm25",
+      "required_documents": [
+        "population-metadata-sp-pop-totl"
+      ],
+      "ranked_documents": [
+        "population-metadata-sp-pop-totl",
+        "population-metadata-sp-pop-grow",
+        "population-metadata-en-pop-dnst",
+        "population-metadata-en-pop-dnst",
+        "population-metadata-en-pop-dnst"
+      ],
+      "chunks": [
+        "236c256c5ff6114483b563e7",
+        "de225fbcdf5efa55c04dbc52",
+        "96845f200a72e913bbdf4348",
+        "361e707bf300c5336b0840c2",
+        "c03aa2b0f782b001f6c11b5c"
+      ]
+    },
+    {
+      "id": "rag-001",
+      "domain": "population",
+      "revision": "80c6966f11b02978845271fd531d97a1b9e9ccc5ee1b00bfb60905d6fbd23eae",
+      "mode": "dense",
+      "required_documents": [
+        "population-metadata-sp-pop-totl"
+      ],
+      "ranked_documents": [
+        "population-metadata-sp-pop-totl",
+        "population-metadata-en-pop-dnst",
+        "population-metadata-en-pop-dnst",
+        "population-metadata-sp-pop-totl",
+        "population-metadata-sp-pop-grow"
+      ],
+      "chunks": [
+        "236c256c5ff6114483b563e7",
+        "96845f200a72e913bbdf4348",
+        "c03aa2b0f782b001f6c11b5c",
+        "ac7a4b959e1f9de677e98fcb",
+        "de225fbcdf5efa55c04dbc52"
+      ]
+    },
+    {
+      "id": "rag-001",
+      "domain": "population",
+      "revision": "80c6966f11b02978845271fd531d97a1b9e9ccc5ee1b00bfb60905d6fbd23eae",
+      "mode": "hybrid",
+      "required_documents": [
+        "population-metadata-sp-pop-totl"
+      ],
+      "ranked_documents": [
+        "population-metadata-sp-pop-totl",
+        "population-metadata-en-pop-dnst",
+        "population-metadata-sp-pop-grow",
+        "population-metadata-en-pop-dnst",
+        "population-metadata-en-pop-dnst"
+      ],
+      "chunks": [
+        "236c256c5ff6114483b563e7",
+        "96845f200a72e913bbdf4348",
+        "de225fbcdf5efa55c04dbc52",
+        "c03aa2b0f782b001f6c11b5c",
+        "361e707bf300c5336b0840c2"
+      ]
+    },
+    {
+      "id": "rag-001",
+      "domain": "population",
+      "revision": "80c6966f11b02978845271fd531d97a1b9e9ccc5ee1b00bfb60905d6fbd23eae",
+      "mode": "rerank",
+      "required_documents": [
+        "population-metadata-sp-pop-totl"
+      ],
+      "ranked_documents": [
+        "population-metadata-sp-pop-totl",
+        "population-metadata-en-pop-dnst",
+        "population-metadata-sp-pop-grow",
+        "population-metadata-en-pop-dnst",
+        "population-metadata-en-pop-dnst"
+      ],
+      "chunks": [
+        "236c256c5ff6114483b563e7",
+        "96845f200a72e913bbdf4348",
+        "de225fbcdf5efa55c04dbc52",
+        "c03aa2b0f782b001f6c11b5c",
+        "361e707bf300c5336b0840c2"
+      ]
+    },
+    {
+      "id": "rag-002",
+      "domain": "population",
+      "revision": "80c6966f11b02978845271fd531d97a1b9e9ccc5ee1b00bfb60905d6fbd23eae",
+      "mode": "bm25",
+      "required_documents": [
+        "population-metadata-sp-pop-totl"
+      ],
+      "ranked_documents": [
+        "population-metadata-sp-pop-totl",
+        "population-metadata-sp-pop-totl",
+        "population-metadata-sp-pop-totl",
+        "population-metadata-sp-pop-totl",
+        "population-metadata-sp-pop-grow"
+      ],
+      "chunks": [
+        "16385c8233637efe288548d9",
+        "6278c344792aac0c8fa193d7",
+        "2bf2066290905a7bdb0ad2b7",
+        "236c256c5ff6114483b563e7",
+        "84aef70c47b970a8c774cb0d"
+      ]
+    },
+    {
+      "id": "rag-002",
+      "domain": "population",
+      "revision": "80c6966f11b02978845271fd531d97a1b9e9ccc5ee1b00bfb60905d6fbd23eae",
+      "mode": "dense",
+      "required_documents": [
+        "population-metadata-sp-pop-totl"
+      ],
+      "ranked_documents": [
+        "population-metadata-sp-pop-totl",
+        "population-metadata-sp-pop-totl",
+        "population-metadata-sp-pop-totl",
+        "population-metadata-en-pop-dnst",
+        "population-metadata-sp-pop-totl"
+      ],
+      "chunks": [
+        "16385c8233637efe288548d9",
+        "6278c344792aac0c8fa193d7",
+        "ac7a4b959e1f9de677e98fcb",
+        "361e707bf300c5336b0840c2",
+        "236c256c5ff6114483b563e7"
+      ]
+    },
+    {
+      "id": "rag-002",
+      "domain": "population",
+      "revision": "80c6966f11b02978845271fd531d97a1b9e9ccc5ee1b00bfb60905d6fbd23eae",
+      "mode": "hybrid",
+      "required_documents": [
+        "population-metadata-sp-pop-totl"
+      ],
+      "ranked_documents": [
+        "population-metadata-sp-pop-totl",
+        "population-metadata-sp-pop-totl",
+        "population-metadata-sp-pop-totl",
+        "population-metadata-sp-pop-totl",
+        "population-metadata-en-pop-dnst"
+      ],
+      "chunks": [
+        "16385c8233637efe288548d9",
+        "6278c344792aac0c8fa193d7",
+        "236c256c5ff6114483b563e7",
+        "ac7a4b959e1f9de677e98fcb",
+        "361e707bf300c5336b0840c2"
+      ]
+    },
+    {
+      "id": "rag-002",
+      "domain": "population",
+      "revision": "80c6966f11b02978845271fd531d97a1b9e9ccc5ee1b00bfb60905d6fbd23eae",
+      "mode": "rerank",
+      "required_documents": [
+        "population-metadata-sp-pop-totl"
+      ],
+      "ranked_documents": [
+        "population-metadata-sp-pop-totl",
+        "population-metadata-sp-pop-totl",
+        "population-metadata-sp-pop-totl",
+        "population-metadata-sp-pop-totl",
+        "population-metadata-en-pop-dnst"
+      ],
+      "chunks": [
+        "16385c8233637efe288548d9",
+        "6278c344792aac0c8fa193d7",
+        "2bf2066290905a7bdb0ad2b7",
+        "236c256c5ff6114483b563e7",
+        "361e707bf300c5336b0840c2"
+      ]
+    },
+    {
+      "id": "rag-003",
+      "domain": "population",
+      "revision": "80c6966f11b02978845271fd531d97a1b9e9ccc5ee1b00bfb60905d6fbd23eae",
+      "mode": "bm25",
+      "required_documents": [
+        "population-metadata-sp-pop-totl"
+      ],
+      "ranked_documents": [
+        "population-metadata-en-pop-dnst",
+        "population-metadata-sp-pop-totl",
+        "population-metadata-sp-pop-totl",
+        "population-metadata-en-pop-dnst",
+        "population-metadata-sp-pop-grow"
+      ],
+      "chunks": [
+        "8bc1f57ba97832d78fd10a39",
+        "6278c344792aac0c8fa193d7",
+        "c14adc9c063a107fcc7e8e5b",
+        "e3e864fc1716d1f61fa05dce",
+        "84aef70c47b970a8c774cb0d"
+      ]
+    },
+    {
+      "id": "rag-003",
+      "domain": "population",
+      "revision": "80c6966f11b02978845271fd531d97a1b9e9ccc5ee1b00bfb60905d6fbd23eae",
+      "mode": "dense",
+      "required_documents": [
+        "population-metadata-sp-pop-totl"
+      ],
+      "ranked_documents": [
+        "population-metadata-sp-pop-totl",
+        "population-metadata-sp-pop-totl",
+        "population-metadata-en-pop-dnst",
+        "population-metadata-sp-pop-totl",
+        "population-metadata-en-pop-dnst"
+      ],
+      "chunks": [
+        "ac7a4b959e1f9de677e98fcb",
+        "eb6edd0ea3a99752095db1df",
+        "fdb7383f0a8886b463d34e8f",
+        "6278c344792aac0c8fa193d7",
+        "361e707bf300c5336b0840c2"
+      ]
+    },
+    {
+      "id": "rag-003",
+      "domain": "population",
+      "revision": "80c6966f11b02978845271fd531d97a1b9e9ccc5ee1b00bfb60905d6fbd23eae",
+      "mode": "hybrid",
+      "required_documents": [
+        "population-metadata-sp-pop-totl"
+      ],
+      "ranked_documents": [
+        "population-metadata-en-pop-dnst",
+        "population-metadata-sp-pop-totl",
+        "population-metadata-sp-pop-totl",
+        "population-metadata-sp-pop-totl",
+        "population-metadata-sp-pop-totl"
+      ],
+      "chunks": [
+        "8bc1f57ba97832d78fd10a39",
+        "6278c344792aac0c8fa193d7",
+        "c14adc9c063a107fcc7e8e5b",
+        "ac7a4b959e1f9de677e98fcb",
+        "eb6edd0ea3a99752095db1df"
+      ]
+    },
+    {
+      "id": "rag-003",
+      "domain": "population",
+      "revision": "80c6966f11b02978845271fd531d97a1b9e9ccc5ee1b00bfb60905d6fbd23eae",
+      "mode": "rerank",
+      "required_documents": [
+        "population-metadata-sp-pop-totl"
+      ],
+      "ranked_documents": [
+        "population-metadata-en-pop-dnst",
+        "population-metadata-sp-pop-totl",
+        "population-metadata-sp-pop-totl",
+        "population-metadata-sp-pop-grow",
+        "population-jpn-2022"
+      ],
+      "chunks": [
+        "8bc1f57ba97832d78fd10a39",
+        "6278c344792aac0c8fa193d7",
+        "c14adc9c063a107fcc7e8e5b",
+        "84aef70c47b970a8c774cb0d",
+        "00154a18d8e5e729c64681b4"
+      ]
+    },
+    {
+      "id": "rag-004",
+      "domain": "population",
+      "revision": "80c6966f11b02978845271fd531d97a1b9e9ccc5ee1b00bfb60905d6fbd23eae",
+      "mode": "bm25",
+      "required_documents": [
+        "population-metadata-en-pop-dnst"
+      ],
+      "ranked_documents": [
+        "population-metadata-en-pop-dnst",
+        "population-metadata-en-pop-dnst",
+        "population-metadata-en-pop-dnst",
+        "population-metadata-sp-pop-totl",
+        "population-methodology-growth"
+      ],
+      "chunks": [
+        "2676ab9df47bbf92b3e43762",
+        "361e707bf300c5336b0840c2",
+        "c03aa2b0f782b001f6c11b5c",
+        "6278c344792aac0c8fa193d7",
+        "ffaf3760ca8044b555cd841e"
+      ]
+    },
+    {
+      "id": "rag-004",
+      "domain": "population",
+      "revision": "80c6966f11b02978845271fd531d97a1b9e9ccc5ee1b00bfb60905d6fbd23eae",
+      "mode": "dense",
+      "required_documents": [
+        "population-metadata-en-pop-dnst"
+      ],
+      "ranked_documents": [
+        "population-metadata-en-pop-dnst",
+        "population-metadata-en-pop-dnst",
+        "population-metadata-sp-pop-totl",
+        "population-metadata-sp-pop-totl",
+        "population-metadata-sp-pop-grow"
+      ],
+      "chunks": [
+        "361e707bf300c5336b0840c2",
+        "c03aa2b0f782b001f6c11b5c",
+        "ac7a4b959e1f9de677e98fcb",
+        "6278c344792aac0c8fa193d7",
+        "de225fbcdf5efa55c04dbc52"
+      ]
+    },
+    {
+      "id": "rag-004",
+      "domain": "population",
+      "revision": "80c6966f11b02978845271fd531d97a1b9e9ccc5ee1b00bfb60905d6fbd23eae",
+      "mode": "hybrid",
+      "required_documents": [
+        "population-metadata-en-pop-dnst"
+      ],
+      "ranked_documents": [
+        "population-metadata-en-pop-dnst",
+        "population-metadata-en-pop-dnst",
+        "population-metadata-en-pop-dnst",
+        "population-metadata-sp-pop-totl",
+        "population-metadata-sp-pop-grow"
+      ],
+      "chunks": [
+        "2676ab9df47bbf92b3e43762",
+        "361e707bf300c5336b0840c2",
+        "c03aa2b0f782b001f6c11b5c",
+        "6278c344792aac0c8fa193d7",
+        "de225fbcdf5efa55c04dbc52"
+      ]
+    },
+    {
+      "id": "rag-004",
+      "domain": "population",
+      "revision": "80c6966f11b02978845271fd531d97a1b9e9ccc5ee1b00bfb60905d6fbd23eae",
+      "mode": "rerank",
+      "required_documents": [
+        "population-metadata-en-pop-dnst"
+      ],
+      "ranked_documents": [
+        "population-metadata-en-pop-dnst",
+        "population-metadata-en-pop-dnst",
+        "population-metadata-en-pop-dnst",
+        "population-metadata-sp-pop-totl",
+        "population-metadata-sp-pop-grow"
+      ],
+      "chunks": [
+        "2676ab9df47bbf92b3e43762",
+        "361e707bf300c5336b0840c2",
+        "c03aa2b0f782b001f6c11b5c",
+        "6278c344792aac0c8fa193d7",
+        "de225fbcdf5efa55c04dbc52"
+      ]
+    },
+    {
+      "id": "rag-005",
+      "domain": "population",
+      "revision": "80c6966f11b02978845271fd531d97a1b9e9ccc5ee1b00bfb60905d6fbd23eae",
+      "mode": "bm25",
+      "required_documents": [
+        "population-metadata-sp-pop-grow"
+      ],
+      "ranked_documents": [
+        "population-metadata-sp-pop-grow",
+        "population-metadata-sp-pop-grow",
+        "population-methodology-growth",
+        "population-jpn-2022",
+        "population-jpn-2020"
+      ],
+      "chunks": [
+        "84aef70c47b970a8c774cb0d",
+        "de225fbcdf5efa55c04dbc52",
+        "ffaf3760ca8044b555cd841e",
+        "00154a18d8e5e729c64681b4",
+        "005567096ab75a4eb52b8e3d"
+      ]
+    },
+    {
+      "id": "rag-005",
+      "domain": "population",
+      "revision": "80c6966f11b02978845271fd531d97a1b9e9ccc5ee1b00bfb60905d6fbd23eae",
+      "mode": "dense",
+      "required_documents": [
+        "population-metadata-sp-pop-grow"
+      ],
+      "ranked_documents": [
+        "population-metadata-sp-pop-grow",
+        "population-metadata-sp-pop-grow",
+        "population-methodology-growth",
+        "population-metadata-sp-pop-totl",
+        "population-metadata-sp-pop-totl"
+      ],
+      "chunks": [
+        "de225fbcdf5efa55c04dbc52",
+        "84aef70c47b970a8c774cb0d",
+        "ffaf3760ca8044b555cd841e",
+        "16385c8233637efe288548d9",
+        "6278c344792aac0c8fa193d7"
+      ]
+    },
+    {
+      "id": "rag-005",
+      "domain": "population",
+      "revision": "80c6966f11b02978845271fd531d97a1b9e9ccc5ee1b00bfb60905d6fbd23eae",
+      "mode": "hybrid",
+      "required_documents": [
+        "population-metadata-sp-pop-grow"
+      ],
+      "ranked_documents": [
+        "population-metadata-sp-pop-grow",
+        "population-metadata-sp-pop-grow",
+        "population-methodology-growth",
+        "population-jpn-2022",
+        "population-metadata-sp-pop-totl"
+      ],
+      "chunks": [
+        "84aef70c47b970a8c774cb0d",
+        "de225fbcdf5efa55c04dbc52",
+        "ffaf3760ca8044b555cd841e",
+        "00154a18d8e5e729c64681b4",
+        "16385c8233637efe288548d9"
+      ]
+    },
+    {
+      "id": "rag-005",
+      "domain": "population",
+      "revision": "80c6966f11b02978845271fd531d97a1b9e9ccc5ee1b00bfb60905d6fbd23eae",
+      "mode": "rerank",
+      "required_documents": [
+        "population-metadata-sp-pop-grow"
+      ],
+      "ranked_documents": [
+        "population-metadata-sp-pop-grow",
+        "population-metadata-sp-pop-grow",
+        "population-methodology-growth",
+        "population-jpn-2022",
+        "population-jpn-2020"
+      ],
+      "chunks": [
+        "de225fbcdf5efa55c04dbc52",
+        "84aef70c47b970a8c774cb0d",
+        "ffaf3760ca8044b555cd841e",
+        "00154a18d8e5e729c64681b4",
+        "005567096ab75a4eb52b8e3d"
+      ]
+    },
+    {
+      "id": "rag-006",
+      "domain": "population",
+      "revision": "80c6966f11b02978845271fd531d97a1b9e9ccc5ee1b00bfb60905d6fbd23eae",
+      "mode": "bm25",
+      "required_documents": [
+        "population-metadata-sp-pop-grow"
+      ],
+      "ranked_documents": [
+        "population-metadata-sp-pop-grow",
+        "population-metadata-sp-pop-grow",
+        "population-methodology-growth",
+        "population-metadata-sp-pop-totl",
+        "population-metadata-en-pop-dnst"
+      ],
+      "chunks": [
+        "84aef70c47b970a8c774cb0d",
+        "de225fbcdf5efa55c04dbc52",
+        "ffaf3760ca8044b555cd841e",
+        "6278c344792aac0c8fa193d7",
+        "2676ab9df47bbf92b3e43762"
+      ]
+    },
+    {
+      "id": "rag-006",
+      "domain": "population",
+      "revision": "80c6966f11b02978845271fd531d97a1b9e9ccc5ee1b00bfb60905d6fbd23eae",
+      "mode": "dense",
+      "required_documents": [
+        "population-metadata-sp-pop-grow"
+      ],
+      "ranked_documents": [
+        "population-metadata-sp-pop-grow",
+        "population-metadata-sp-pop-grow",
+        "population-methodology-growth",
+        "population-metadata-sp-pop-totl",
+        "population-metadata-sp-pop-totl"
+      ],
+      "chunks": [
+        "de225fbcdf5efa55c04dbc52",
+        "84aef70c47b970a8c774cb0d",
+        "ffaf3760ca8044b555cd841e",
+        "16385c8233637efe288548d9",
+        "6278c344792aac0c8fa193d7"
+      ]
+    },
+    {
+      "id": "rag-006",
+      "domain": "population",
+      "revision": "80c6966f11b02978845271fd531d97a1b9e9ccc5ee1b00bfb60905d6fbd23eae",
+      "mode": "hybrid",
+      "required_documents": [
+        "population-metadata-sp-pop-grow"
+      ],
+      "ranked_documents": [
+        "population-metadata-sp-pop-grow",
+        "population-metadata-sp-pop-grow",
+        "population-methodology-growth",
+        "population-metadata-sp-pop-totl",
+        "population-metadata-en-pop-dnst"
+      ],
+      "chunks": [
+        "84aef70c47b970a8c774cb0d",
+        "de225fbcdf5efa55c04dbc52",
+        "ffaf3760ca8044b555cd841e",
+        "6278c344792aac0c8fa193d7",
+        "361e707bf300c5336b0840c2"
+      ]
+    },
+    {
+      "id": "rag-006",
+      "domain": "population",
+      "revision": "80c6966f11b02978845271fd531d97a1b9e9ccc5ee1b00bfb60905d6fbd23eae",
+      "mode": "rerank",
+      "required_documents": [
+        "population-metadata-sp-pop-grow"
+      ],
+      "ranked_documents": [
+        "population-metadata-sp-pop-grow",
+        "population-metadata-sp-pop-grow",
+        "population-methodology-growth",
+        "population-metadata-sp-pop-totl",
+        "population-metadata-en-pop-dnst"
+      ],
+      "chunks": [
+        "84aef70c47b970a8c774cb0d",
+        "de225fbcdf5efa55c04dbc52",
+        "ffaf3760ca8044b555cd841e",
+        "6278c344792aac0c8fa193d7",
+        "361e707bf300c5336b0840c2"
+      ]
+    },
+    {
+      "id": "rag-007",
+      "domain": "population",
+      "revision": "80c6966f11b02978845271fd531d97a1b9e9ccc5ee1b00bfb60905d6fbd23eae",
+      "mode": "bm25",
+      "required_documents": [
+        "population-metadata-sp-pop-totl"
+      ],
+      "ranked_documents": [
+        "population-metadata-sp-pop-totl",
+        "population-metadata-sp-pop-totl",
+        "population-metadata-sp-pop-totl",
+        "population-metadata-sp-pop-grow",
+        "population-metadata-sp-pop-totl"
+      ],
+      "chunks": [
+        "2bf2066290905a7bdb0ad2b7",
+        "745c713d102d14665c8214e9",
+        "16385c8233637efe288548d9",
+        "de225fbcdf5efa55c04dbc52",
+        "6278c344792aac0c8fa193d7"
+      ]
+    },
+    {
+      "id": "rag-007",
+      "domain": "population",
+      "revision": "80c6966f11b02978845271fd531d97a1b9e9ccc5ee1b00bfb60905d6fbd23eae",
+      "mode": "dense",
+      "required_documents": [
+        "population-metadata-sp-pop-totl"
+      ],
+      "ranked_documents": [
+        "population-metadata-sp-pop-totl",
+        "population-metadata-sp-pop-totl",
+        "population-metadata-sp-pop-totl",
+        "population-metadata-en-pop-dnst",
+        "population-metadata-sp-pop-totl"
+      ],
+      "chunks": [
+        "745c713d102d14665c8214e9",
+        "6278c344792aac0c8fa193d7",
+        "ac7a4b959e1f9de677e98fcb",
+        "8bc1f57ba97832d78fd10a39",
+        "c14adc9c063a107fcc7e8e5b"
+      ]
+    },
+    {
+      "id": "rag-007",
+      "domain": "population",
+      "revision": "80c6966f11b02978845271fd531d97a1b9e9ccc5ee1b00bfb60905d6fbd23eae",
+      "mode": "hybrid",
+      "required_documents": [
+        "population-metadata-sp-pop-totl"
+      ],
+      "ranked_documents": [
+        "population-metadata-sp-pop-totl",
+        "population-metadata-sp-pop-totl",
+        "population-metadata-sp-pop-totl",
+        "population-metadata-en-pop-dnst",
+        "population-metadata-sp-pop-totl"
+      ],
+      "chunks": [
+        "2bf2066290905a7bdb0ad2b7",
+        "745c713d102d14665c8214e9",
+        "6278c344792aac0c8fa193d7",
+        "361e707bf300c5336b0840c2",
+        "16385c8233637efe288548d9"
+      ]
+    },
+    {
+      "id": "rag-007",
+      "domain": "population",
+      "revision": "80c6966f11b02978845271fd531d97a1b9e9ccc5ee1b00bfb60905d6fbd23eae",
+      "mode": "rerank",
+      "required_documents": [
+        "population-metadata-sp-pop-totl"
+      ],
+      "ranked_documents": [
+        "population-metadata-sp-pop-totl",
+        "population-metadata-sp-pop-totl",
+        "population-metadata-sp-pop-totl",
+        "population-metadata-sp-pop-totl",
+        "population-metadata-sp-pop-grow"
+      ],
+      "chunks": [
+        "2bf2066290905a7bdb0ad2b7",
+        "745c713d102d14665c8214e9",
+        "6278c344792aac0c8fa193d7",
+        "16385c8233637efe288548d9",
+        "de225fbcdf5efa55c04dbc52"
+      ]
+    },
+    {
+      "id": "rag-008",
+      "domain": "population",
+      "revision": "80c6966f11b02978845271fd531d97a1b9e9ccc5ee1b00bfb60905d6fbd23eae",
+      "mode": "bm25",
+      "required_documents": [
+        "population-metadata-sp-pop-totl"
+      ],
+      "ranked_documents": [
+        "population-metadata-sp-pop-totl",
+        "population-metadata-sp-pop-totl",
+        "population-metadata-en-pop-dnst",
+        "population-metadata-en-pop-dnst",
+        "population-metadata-sp-pop-totl"
+      ],
+      "chunks": [
+        "236c256c5ff6114483b563e7",
+        "ac7a4b959e1f9de677e98fcb",
+        "2676ab9df47bbf92b3e43762",
+        "fdb7383f0a8886b463d34e8f",
+        "eb6edd0ea3a99752095db1df"
+      ]
+    },
+    {
+      "id": "rag-008",
+      "domain": "population",
+      "revision": "80c6966f11b02978845271fd531d97a1b9e9ccc5ee1b00bfb60905d6fbd23eae",
+      "mode": "dense",
+      "required_documents": [
+        "population-metadata-sp-pop-totl"
+      ],
+      "ranked_documents": [
+        "population-metadata-sp-pop-totl",
+        "population-metadata-sp-pop-totl",
+        "population-metadata-sp-pop-totl",
+        "population-metadata-sp-pop-totl",
+        "population-metadata-en-pop-dnst"
+      ],
+      "chunks": [
+        "ac7a4b959e1f9de677e98fcb",
+        "3c1d9139ee98ef31c96c1832",
+        "c14adc9c063a107fcc7e8e5b",
+        "236c256c5ff6114483b563e7",
+        "96845f200a72e913bbdf4348"
+      ]
+    },
+    {
+      "id": "rag-008",
+      "domain": "population",
+      "revision": "80c6966f11b02978845271fd531d97a1b9e9ccc5ee1b00bfb60905d6fbd23eae",
+      "mode": "hybrid",
+      "required_documents": [
+        "population-metadata-sp-pop-totl"
+      ],
+      "ranked_documents": [
+        "population-metadata-sp-pop-totl",
+        "population-metadata-sp-pop-totl",
+        "population-metadata-sp-pop-totl",
+        "population-metadata-en-pop-dnst",
+        "population-metadata-sp-pop-totl"
+      ],
+      "chunks": [
+        "236c256c5ff6114483b563e7",
+        "ac7a4b959e1f9de677e98fcb",
+        "c14adc9c063a107fcc7e8e5b",
+        "fdb7383f0a8886b463d34e8f",
+        "3c1d9139ee98ef31c96c1832"
+      ]
+    },
+    {
+      "id": "rag-008",
+      "domain": "population",
+      "revision": "80c6966f11b02978845271fd531d97a1b9e9ccc5ee1b00bfb60905d6fbd23eae",
+      "mode": "rerank",
+      "required_documents": [
+        "population-metadata-sp-pop-totl"
+      ],
+      "ranked_documents": [
+        "population-metadata-sp-pop-totl",
+        "population-metadata-sp-pop-totl",
+        "population-metadata-sp-pop-totl",
+        "population-metadata-en-pop-dnst",
+        "population-metadata-sp-pop-totl"
+      ],
+      "chunks": [
+        "236c256c5ff6114483b563e7",
+        "ac7a4b959e1f9de677e98fcb",
+        "c14adc9c063a107fcc7e8e5b",
+        "fdb7383f0a8886b463d34e8f",
+        "3c1d9139ee98ef31c96c1832"
+      ]
+    },
+    {
+      "id": "rag-009",
+      "domain": "population",
+      "revision": "80c6966f11b02978845271fd531d97a1b9e9ccc5ee1b00bfb60905d6fbd23eae",
+      "mode": "bm25",
+      "required_documents": [
+        "population-methodology-units"
+      ],
+      "ranked_documents": [
+        "population-methodology-units",
+        "population-metadata-en-pop-dnst",
+        "population-metadata-en-pop-dnst",
+        "population-metadata-en-pop-dnst",
+        "population-metadata-en-pop-dnst"
+      ],
+      "chunks": [
+        "58826ffcb31fffceed38b128",
+        "2676ab9df47bbf92b3e43762",
+        "361e707bf300c5336b0840c2",
+        "96845f200a72e913bbdf4348",
+        "c03aa2b0f782b001f6c11b5c"
+      ]
+    },
+    {
+      "id": "rag-009",
+      "domain": "population",
+      "revision": "80c6966f11b02978845271fd531d97a1b9e9ccc5ee1b00bfb60905d6fbd23eae",
+      "mode": "dense",
+      "required_documents": [
+        "population-methodology-units"
+      ],
+      "ranked_documents": [
+        "population-wld-2016",
+        "population-wld-2017",
+        "population-wld-2022",
+        "population-wld-2023",
+        "population-wld-2005"
+      ],
+      "chunks": [
+        "3176d032faa18ac7c7a377a1",
+        "baad4837818f5aa0bff668ee",
+        "882154158889b0352d2339de",
+        "3f3f0c415e7c753e8dd3181f",
+        "e3c260e687024cdbb4db7fb8"
+      ]
+    },
+    {
+      "id": "rag-009",
+      "domain": "population",
+      "revision": "80c6966f11b02978845271fd531d97a1b9e9ccc5ee1b00bfb60905d6fbd23eae",
+      "mode": "hybrid",
+      "required_documents": [
+        "population-methodology-units"
+      ],
+      "ranked_documents": [
+        "population-methodology-units",
+        "population-wld-2016",
+        "population-wld-2023",
+        "population-wld-2021",
+        "population-wld-2000"
+      ],
+      "chunks": [
+        "58826ffcb31fffceed38b128",
+        "3176d032faa18ac7c7a377a1",
+        "3f3f0c415e7c753e8dd3181f",
+        "0b127a25189535683ae0e6b8",
+        "132c54bcd2ee0a3a324bb55c"
+      ]
+    },
+    {
+      "id": "rag-009",
+      "domain": "population",
+      "revision": "80c6966f11b02978845271fd531d97a1b9e9ccc5ee1b00bfb60905d6fbd23eae",
+      "mode": "rerank",
+      "required_documents": [
+        "population-methodology-units"
+      ],
+      "ranked_documents": [
+        "population-methodology-units",
+        "population-wld-2016",
+        "population-metadata-sp-pop-totl",
+        "population-wld-2023",
+        "population-wld-2021"
+      ],
+      "chunks": [
+        "58826ffcb31fffceed38b128",
+        "3176d032faa18ac7c7a377a1",
+        "2bf2066290905a7bdb0ad2b7",
+        "3f3f0c415e7c753e8dd3181f",
+        "0b127a25189535683ae0e6b8"
+      ]
+    },
+    {
+      "id": "rag-010",
+      "domain": "population",
+      "revision": "80c6966f11b02978845271fd531d97a1b9e9ccc5ee1b00bfb60905d6fbd23eae",
+      "mode": "bm25",
+      "required_documents": [
+        "population-methodology-growth"
+      ],
+      "ranked_documents": [
+        "population-methodology-growth",
+        "population-metadata-sp-pop-grow",
+        "population-metadata-sp-pop-totl",
+        "population-metadata-sp-pop-totl",
+        "population-metadata-sp-pop-grow"
+      ],
+      "chunks": [
+        "ffaf3760ca8044b555cd841e",
+        "84aef70c47b970a8c774cb0d",
+        "6278c344792aac0c8fa193d7",
+        "236c256c5ff6114483b563e7",
+        "de225fbcdf5efa55c04dbc52"
+      ]
+    },
+    {
+      "id": "rag-010",
+      "domain": "population",
+      "revision": "80c6966f11b02978845271fd531d97a1b9e9ccc5ee1b00bfb60905d6fbd23eae",
+      "mode": "dense",
+      "required_documents": [
+        "population-methodology-growth"
+      ],
+      "ranked_documents": [
+        "population-methodology-growth",
+        "population-metadata-sp-pop-grow",
+        "population-metadata-sp-pop-totl",
+        "population-metadata-sp-pop-grow",
+        "population-metadata-sp-pop-totl"
+      ],
+      "chunks": [
+        "ffaf3760ca8044b555cd841e",
+        "de225fbcdf5efa55c04dbc52",
+        "16385c8233637efe288548d9",
+        "84aef70c47b970a8c774cb0d",
+        "236c256c5ff6114483b563e7"
+      ]
+    },
+    {
+      "id": "rag-010",
+      "domain": "population",
+      "revision": "80c6966f11b02978845271fd531d97a1b9e9ccc5ee1b00bfb60905d6fbd23eae",
+      "mode": "hybrid",
+      "required_documents": [
+        "population-methodology-growth"
+      ],
+      "ranked_documents": [
+        "population-methodology-growth",
+        "population-metadata-sp-pop-grow",
+        "population-metadata-sp-pop-grow",
+        "population-metadata-sp-pop-totl",
+        "population-metadata-sp-pop-totl"
+      ],
+      "chunks": [
+        "ffaf3760ca8044b555cd841e",
+        "84aef70c47b970a8c774cb0d",
+        "de225fbcdf5efa55c04dbc52",
+        "16385c8233637efe288548d9",
+        "6278c344792aac0c8fa193d7"
+      ]
+    },
+    {
+      "id": "rag-010",
+      "domain": "population",
+      "revision": "80c6966f11b02978845271fd531d97a1b9e9ccc5ee1b00bfb60905d6fbd23eae",
+      "mode": "rerank",
+      "required_documents": [
+        "population-methodology-growth"
+      ],
+      "ranked_documents": [
+        "population-methodology-growth",
+        "population-metadata-sp-pop-grow",
+        "population-metadata-sp-pop-totl",
+        "population-metadata-sp-pop-grow",
+        "population-metadata-sp-pop-totl"
+      ],
+      "chunks": [
+        "ffaf3760ca8044b555cd841e",
+        "84aef70c47b970a8c774cb0d",
+        "6278c344792aac0c8fa193d7",
+        "de225fbcdf5efa55c04dbc52",
+        "3c1d9139ee98ef31c96c1832"
+      ]
+    },
+    {
+      "id": "rag-011",
+      "domain": "population",
+      "revision": "80c6966f11b02978845271fd531d97a1b9e9ccc5ee1b00bfb60905d6fbd23eae",
+      "mode": "bm25",
+      "required_documents": [
+        "population-methodology-growth",
+        "population-metadata-sp-pop-grow"
+      ],
+      "ranked_documents": [
+        "population-methodology-growth",
+        "population-metadata-sp-pop-grow",
+        "population-metadata-sp-pop-grow",
+        "population-metadata-sp-pop-totl",
+        "population-metadata-sp-pop-totl"
+      ],
+      "chunks": [
+        "ffaf3760ca8044b555cd841e",
+        "84aef70c47b970a8c774cb0d",
+        "de225fbcdf5efa55c04dbc52",
+        "6278c344792aac0c8fa193d7",
+        "236c256c5ff6114483b563e7"
+      ]
+    },
+    {
+      "id": "rag-011",
+      "domain": "population",
+      "revision": "80c6966f11b02978845271fd531d97a1b9e9ccc5ee1b00bfb60905d6fbd23eae",
+      "mode": "dense",
+      "required_documents": [
+        "population-methodology-growth",
+        "population-metadata-sp-pop-grow"
+      ],
+      "ranked_documents": [
+        "population-methodology-growth",
+        "population-metadata-sp-pop-grow",
+        "population-metadata-sp-pop-grow",
+        "population-metadata-sp-pop-totl",
+        "population-metadata-sp-pop-totl"
+      ],
+      "chunks": [
+        "ffaf3760ca8044b555cd841e",
+        "de225fbcdf5efa55c04dbc52",
+        "84aef70c47b970a8c774cb0d",
+        "16385c8233637efe288548d9",
+        "6278c344792aac0c8fa193d7"
+      ]
+    },
+    {
+      "id": "rag-011",
+      "domain": "population",
+      "revision": "80c6966f11b02978845271fd531d97a1b9e9ccc5ee1b00bfb60905d6fbd23eae",
+      "mode": "hybrid",
+      "required_documents": [
+        "population-methodology-growth",
+        "population-metadata-sp-pop-grow"
+      ],
+      "ranked_documents": [
+        "population-methodology-growth",
+        "population-metadata-sp-pop-grow",
+        "population-metadata-sp-pop-grow",
+        "population-metadata-sp-pop-totl",
+        "population-metadata-sp-pop-totl"
+      ],
+      "chunks": [
+        "ffaf3760ca8044b555cd841e",
+        "84aef70c47b970a8c774cb0d",
+        "de225fbcdf5efa55c04dbc52",
+        "6278c344792aac0c8fa193d7",
+        "16385c8233637efe288548d9"
+      ]
+    },
+    {
+      "id": "rag-011",
+      "domain": "population",
+      "revision": "80c6966f11b02978845271fd531d97a1b9e9ccc5ee1b00bfb60905d6fbd23eae",
+      "mode": "rerank",
+      "required_documents": [
+        "population-methodology-growth",
+        "population-metadata-sp-pop-grow"
+      ],
+      "ranked_documents": [
+        "population-methodology-growth",
+        "population-metadata-sp-pop-grow",
+        "population-metadata-sp-pop-grow",
+        "population-metadata-sp-pop-totl",
+        "population-metadata-sp-pop-totl"
+      ],
+      "chunks": [
+        "ffaf3760ca8044b555cd841e",
+        "84aef70c47b970a8c774cb0d",
+        "de225fbcdf5efa55c04dbc52",
+        "6278c344792aac0c8fa193d7",
+        "16385c8233637efe288548d9"
+      ]
+    },
+    {
+      "id": "rag-012",
+      "domain": "population",
+      "revision": "80c6966f11b02978845271fd531d97a1b9e9ccc5ee1b00bfb60905d6fbd23eae",
+      "mode": "bm25",
+      "required_documents": [
+        "population-metadata-sp-pop-totl",
+        "population-metadata-en-pop-dnst"
+      ],
+      "ranked_documents": [
+        "population-metadata-en-pop-dnst",
+        "population-metadata-sp-pop-totl",
+        "population-metadata-sp-pop-totl",
+        "population-metadata-sp-pop-grow",
+        "population-methodology-growth"
+      ],
+      "chunks": [
+        "c03aa2b0f782b001f6c11b5c",
+        "236c256c5ff6114483b563e7",
+        "6278c344792aac0c8fa193d7",
+        "84aef70c47b970a8c774cb0d",
+        "ffaf3760ca8044b555cd841e"
+      ]
+    },
+    {
+      "id": "rag-012",
+      "domain": "population",
+      "revision": "80c6966f11b02978845271fd531d97a1b9e9ccc5ee1b00bfb60905d6fbd23eae",
+      "mode": "dense",
+      "required_documents": [
+        "population-metadata-sp-pop-totl",
+        "population-metadata-en-pop-dnst"
+      ],
+      "ranked_documents": [
+        "population-metadata-en-pop-dnst",
+        "population-metadata-en-pop-dnst",
+        "population-metadata-sp-pop-totl",
+        "population-metadata-en-pop-dnst",
+        "population-metadata-sp-pop-totl"
+      ],
+      "chunks": [
+        "361e707bf300c5336b0840c2",
+        "c03aa2b0f782b001f6c11b5c",
+        "236c256c5ff6114483b563e7",
+        "2676ab9df47bbf92b3e43762",
+        "ac7a4b959e1f9de677e98fcb"
+      ]
+    },
+    {
+      "id": "rag-012",
+      "domain": "population",
+      "revision": "80c6966f11b02978845271fd531d97a1b9e9ccc5ee1b00bfb60905d6fbd23eae",
+      "mode": "hybrid",
+      "required_documents": [
+        "population-metadata-sp-pop-totl",
+        "population-metadata-en-pop-dnst"
+      ],
+      "ranked_documents": [
+        "population-metadata-en-pop-dnst",
+        "population-metadata-sp-pop-totl",
+        "population-metadata-en-pop-dnst",
+        "population-metadata-sp-pop-totl",
+        "population-metadata-en-pop-dnst"
+      ],
+      "chunks": [
+        "c03aa2b0f782b001f6c11b5c",
+        "236c256c5ff6114483b563e7",
+        "361e707bf300c5336b0840c2",
+        "6278c344792aac0c8fa193d7",
+        "2676ab9df47bbf92b3e43762"
+      ]
+    },
+    {
+      "id": "rag-012",
+      "domain": "population",
+      "revision": "80c6966f11b02978845271fd531d97a1b9e9ccc5ee1b00bfb60905d6fbd23eae",
+      "mode": "rerank",
+      "required_documents": [
+        "population-metadata-sp-pop-totl",
+        "population-metadata-en-pop-dnst"
+      ],
+      "ranked_documents": [
+        "population-metadata-en-pop-dnst",
+        "population-metadata-sp-pop-totl",
+        "population-metadata-en-pop-dnst",
+        "population-metadata-sp-pop-totl",
+        "population-metadata-en-pop-dnst"
+      ],
+      "chunks": [
+        "c03aa2b0f782b001f6c11b5c",
+        "236c256c5ff6114483b563e7",
+        "361e707bf300c5336b0840c2",
+        "6278c344792aac0c8fa193d7",
+        "2676ab9df47bbf92b3e43762"
+      ]
+    },
+    {
+      "id": "rag-021",
+      "domain": "population",
+      "revision": "80c6966f11b02978845271fd531d97a1b9e9ccc5ee1b00bfb60905d6fbd23eae",
+      "mode": "bm25",
+      "required_documents": [
+        "population-metadata-sp-pop-totl"
+      ],
+      "ranked_documents": [
+        "population-metadata-sp-pop-totl",
+        "population-metadata-sp-pop-totl",
+        "population-metadata-sp-pop-grow",
+        "population-methodology-growth",
+        "population-metadata-sp-pop-totl"
+      ],
+      "chunks": [
+        "236c256c5ff6114483b563e7",
+        "6278c344792aac0c8fa193d7",
+        "84aef70c47b970a8c774cb0d",
+        "ffaf3760ca8044b555cd841e",
+        "3c1d9139ee98ef31c96c1832"
+      ]
+    },
+    {
+      "id": "rag-021",
+      "domain": "population",
+      "revision": "80c6966f11b02978845271fd531d97a1b9e9ccc5ee1b00bfb60905d6fbd23eae",
+      "mode": "dense",
+      "required_documents": [
+        "population-metadata-sp-pop-totl"
+      ],
+      "ranked_documents": [
+        "population-metadata-sp-pop-totl",
+        "population-metadata-en-pop-dnst",
+        "population-metadata-en-pop-dnst",
+        "population-metadata-en-pop-dnst",
+        "population-metadata-sp-pop-totl"
+      ],
+      "chunks": [
+        "236c256c5ff6114483b563e7",
+        "96845f200a72e913bbdf4348",
+        "2676ab9df47bbf92b3e43762",
+        "c03aa2b0f782b001f6c11b5c",
+        "ac7a4b959e1f9de677e98fcb"
+      ]
+    },
+    {
+      "id": "rag-021",
+      "domain": "population",
+      "revision": "80c6966f11b02978845271fd531d97a1b9e9ccc5ee1b00bfb60905d6fbd23eae",
+      "mode": "hybrid",
+      "required_documents": [
+        "population-metadata-sp-pop-totl"
+      ],
+      "ranked_documents": [
+        "population-metadata-sp-pop-totl",
+        "population-metadata-en-pop-dnst",
+        "population-metadata-en-pop-dnst",
+        "population-metadata-sp-pop-totl",
+        "population-metadata-sp-pop-totl"
+      ],
+      "chunks": [
+        "236c256c5ff6114483b563e7",
+        "96845f200a72e913bbdf4348",
+        "c03aa2b0f782b001f6c11b5c",
+        "3c1d9139ee98ef31c96c1832",
+        "6278c344792aac0c8fa193d7"
+      ]
+    },
+    {
+      "id": "rag-021",
+      "domain": "population",
+      "revision": "80c6966f11b02978845271fd531d97a1b9e9ccc5ee1b00bfb60905d6fbd23eae",
+      "mode": "rerank",
+      "required_documents": [
+        "population-metadata-sp-pop-totl"
+      ],
+      "ranked_documents": [
+        "population-metadata-sp-pop-totl",
+        "population-metadata-en-pop-dnst",
+        "population-metadata-sp-pop-totl",
+        "population-metadata-sp-pop-grow",
+        "population-metadata-en-pop-dnst"
+      ],
+      "chunks": [
+        "236c256c5ff6114483b563e7",
+        "96845f200a72e913bbdf4348",
+        "6278c344792aac0c8fa193d7",
+        "84aef70c47b970a8c774cb0d",
+        "c03aa2b0f782b001f6c11b5c"
+      ]
+    },
+    {
+      "id": "rag-022",
+      "domain": "population",
+      "revision": "80c6966f11b02978845271fd531d97a1b9e9ccc5ee1b00bfb60905d6fbd23eae",
+      "mode": "bm25",
+      "required_documents": [
+        "population-metadata-sp-pop-totl"
+      ],
+      "ranked_documents": [
+        "population-metadata-sp-pop-totl",
+        "population-metadata-sp-pop-totl",
+        "population-metadata-en-pop-dnst",
+        "population-metadata-en-pop-dnst",
+        "population-metadata-sp-pop-totl"
+      ],
+      "chunks": [
+        "2bf2066290905a7bdb0ad2b7",
+        "6278c344792aac0c8fa193d7",
+        "8bc1f57ba97832d78fd10a39",
+        "fdb7383f0a8886b463d34e8f",
+        "eb6edd0ea3a99752095db1df"
+      ]
+    },
+    {
+      "id": "rag-022",
+      "domain": "population",
+      "revision": "80c6966f11b02978845271fd531d97a1b9e9ccc5ee1b00bfb60905d6fbd23eae",
+      "mode": "dense",
+      "required_documents": [
+        "population-metadata-sp-pop-totl"
+      ],
+      "ranked_documents": [
+        "population-metadata-sp-pop-totl",
+        "population-metadata-sp-pop-totl",
+        "population-metadata-sp-pop-totl",
+        "population-metadata-en-pop-dnst",
+        "population-metadata-sp-pop-totl"
+      ],
+      "chunks": [
+        "6278c344792aac0c8fa193d7",
+        "ac7a4b959e1f9de677e98fcb",
+        "eb6edd0ea3a99752095db1df",
+        "fdb7383f0a8886b463d34e8f",
+        "2bf2066290905a7bdb0ad2b7"
+      ]
+    },
+    {
+      "id": "rag-022",
+      "domain": "population",
+      "revision": "80c6966f11b02978845271fd531d97a1b9e9ccc5ee1b00bfb60905d6fbd23eae",
+      "mode": "hybrid",
+      "required_documents": [
+        "population-metadata-sp-pop-totl"
+      ],
+      "ranked_documents": [
+        "population-metadata-sp-pop-totl",
+        "population-metadata-sp-pop-totl",
+        "population-metadata-sp-pop-totl",
+        "population-metadata-en-pop-dnst",
+        "population-metadata-en-pop-dnst"
+      ],
+      "chunks": [
+        "2bf2066290905a7bdb0ad2b7",
+        "6278c344792aac0c8fa193d7",
+        "eb6edd0ea3a99752095db1df",
+        "fdb7383f0a8886b463d34e8f",
+        "8bc1f57ba97832d78fd10a39"
+      ]
+    },
+    {
+      "id": "rag-022",
+      "domain": "population",
+      "revision": "80c6966f11b02978845271fd531d97a1b9e9ccc5ee1b00bfb60905d6fbd23eae",
+      "mode": "rerank",
+      "required_documents": [
+        "population-metadata-sp-pop-totl"
+      ],
+      "ranked_documents": [
+        "population-metadata-sp-pop-totl",
+        "population-metadata-sp-pop-totl",
+        "population-wld-2021",
+        "population-metadata-sp-pop-totl",
+        "population-wld-2023"
+      ],
+      "chunks": [
+        "2bf2066290905a7bdb0ad2b7",
+        "6278c344792aac0c8fa193d7",
+        "0b127a25189535683ae0e6b8",
+        "eb6edd0ea3a99752095db1df",
+        "3f3f0c415e7c753e8dd3181f"
+      ]
+    },
+    {
+      "id": "rag-023",
+      "domain": "population",
+      "revision": "80c6966f11b02978845271fd531d97a1b9e9ccc5ee1b00bfb60905d6fbd23eae",
+      "mode": "bm25",
+      "required_documents": [
+        "population-metadata-sp-pop-totl"
+      ],
+      "ranked_documents": [
+        "population-metadata-en-pop-dnst",
+        "population-metadata-sp-pop-totl",
+        "population-metadata-sp-pop-totl",
+        "population-metadata-sp-pop-totl",
+        "population-metadata-sp-pop-totl"
+      ],
+      "chunks": [
+        "fdb7383f0a8886b463d34e8f",
+        "eb6edd0ea3a99752095db1df",
+        "2bf2066290905a7bdb0ad2b7",
+        "ac7a4b959e1f9de677e98fcb",
+        "236c256c5ff6114483b563e7"
+      ]
+    },
+    {
+      "id": "rag-023",
+      "domain": "population",
+      "revision": "80c6966f11b02978845271fd531d97a1b9e9ccc5ee1b00bfb60905d6fbd23eae",
+      "mode": "dense",
+      "required_documents": [
+        "population-metadata-sp-pop-totl"
+      ],
+      "ranked_documents": [
+        "population-metadata-sp-pop-totl",
+        "population-metadata-en-pop-dnst",
+        "population-metadata-sp-pop-totl",
+        "population-metadata-sp-pop-totl",
+        "population-metadata-en-pop-dnst"
+      ],
+      "chunks": [
+        "eb6edd0ea3a99752095db1df",
+        "fdb7383f0a8886b463d34e8f",
+        "ac7a4b959e1f9de677e98fcb",
+        "2bf2066290905a7bdb0ad2b7",
+        "e3e864fc1716d1f61fa05dce"
+      ]
+    },
+    {
+      "id": "rag-023",
+      "domain": "population",
+      "revision": "80c6966f11b02978845271fd531d97a1b9e9ccc5ee1b00bfb60905d6fbd23eae",
+      "mode": "hybrid",
+      "required_documents": [
+        "population-metadata-sp-pop-totl"
+      ],
+      "ranked_documents": [
+        "population-metadata-en-pop-dnst",
+        "population-metadata-sp-pop-totl",
+        "population-metadata-sp-pop-totl",
+        "population-metadata-sp-pop-totl",
+        "population-metadata-en-pop-dnst"
+      ],
+      "chunks": [
+        "fdb7383f0a8886b463d34e8f",
+        "eb6edd0ea3a99752095db1df",
+        "2bf2066290905a7bdb0ad2b7",
+        "ac7a4b959e1f9de677e98fcb",
+        "e3e864fc1716d1f61fa05dce"
+      ]
+    },
+    {
+      "id": "rag-023",
+      "domain": "population",
+      "revision": "80c6966f11b02978845271fd531d97a1b9e9ccc5ee1b00bfb60905d6fbd23eae",
+      "mode": "rerank",
+      "required_documents": [
+        "population-metadata-sp-pop-totl"
+      ],
+      "ranked_documents": [
+        "population-metadata-en-pop-dnst",
+        "population-metadata-sp-pop-totl",
+        "population-metadata-sp-pop-totl",
+        "population-metadata-sp-pop-totl",
+        "population-metadata-sp-pop-totl"
+      ],
+      "chunks": [
+        "fdb7383f0a8886b463d34e8f",
+        "eb6edd0ea3a99752095db1df",
+        "2bf2066290905a7bdb0ad2b7",
+        "ac7a4b959e1f9de677e98fcb",
+        "6278c344792aac0c8fa193d7"
+      ]
+    },
+    {
+      "id": "rag-024",
+      "domain": "population",
+      "revision": "80c6966f11b02978845271fd531d97a1b9e9ccc5ee1b00bfb60905d6fbd23eae",
+      "mode": "bm25",
+      "required_documents": [
+        "population-metadata-sp-pop-totl"
+      ],
+      "ranked_documents": [
+        "population-metadata-sp-pop-totl",
+        "population-metadata-sp-pop-totl",
+        "population-metadata-sp-pop-totl",
+        "population-metadata-sp-pop-totl",
+        "population-metadata-en-pop-dnst"
+      ],
+      "chunks": [
+        "2bf2066290905a7bdb0ad2b7",
+        "3c1d9139ee98ef31c96c1832",
+        "6278c344792aac0c8fa193d7",
+        "ac7a4b959e1f9de677e98fcb",
+        "fdb7383f0a8886b463d34e8f"
+      ]
+    },
+    {
+      "id": "rag-024",
+      "domain": "population",
+      "revision": "80c6966f11b02978845271fd531d97a1b9e9ccc5ee1b00bfb60905d6fbd23eae",
+      "mode": "dense",
+      "required_documents": [
+        "population-metadata-sp-pop-totl"
+      ],
+      "ranked_documents": [
+        "population-metadata-sp-pop-totl",
+        "population-metadata-sp-pop-totl",
+        "population-metadata-sp-pop-totl",
+        "population-metadata-sp-pop-totl",
+        "population-metadata-en-pop-dnst"
+      ],
+      "chunks": [
+        "2bf2066290905a7bdb0ad2b7",
+        "ac7a4b959e1f9de677e98fcb",
+        "eb6edd0ea3a99752095db1df",
+        "3c1d9139ee98ef31c96c1832",
+        "fdb7383f0a8886b463d34e8f"
+      ]
+    },
+    {
+      "id": "rag-024",
+      "domain": "population",
+      "revision": "80c6966f11b02978845271fd531d97a1b9e9ccc5ee1b00bfb60905d6fbd23eae",
+      "mode": "hybrid",
+      "required_documents": [
+        "population-metadata-sp-pop-totl"
+      ],
+      "ranked_documents": [
+        "population-metadata-sp-pop-totl",
+        "population-metadata-sp-pop-totl",
+        "population-metadata-sp-pop-totl",
+        "population-metadata-sp-pop-totl",
+        "population-metadata-sp-pop-totl"
+      ],
+      "chunks": [
+        "2bf2066290905a7bdb0ad2b7",
+        "3c1d9139ee98ef31c96c1832",
+        "ac7a4b959e1f9de677e98fcb",
+        "6278c344792aac0c8fa193d7",
+        "eb6edd0ea3a99752095db1df"
+      ]
+    },
+    {
+      "id": "rag-024",
+      "domain": "population",
+      "revision": "80c6966f11b02978845271fd531d97a1b9e9ccc5ee1b00bfb60905d6fbd23eae",
+      "mode": "rerank",
+      "required_documents": [
+        "population-metadata-sp-pop-totl"
+      ],
+      "ranked_documents": [
+        "population-metadata-sp-pop-totl",
+        "population-metadata-sp-pop-totl",
+        "population-metadata-sp-pop-totl",
+        "population-metadata-sp-pop-totl",
+        "population-metadata-sp-pop-totl"
+      ],
+      "chunks": [
+        "2bf2066290905a7bdb0ad2b7",
+        "3c1d9139ee98ef31c96c1832",
+        "ac7a4b959e1f9de677e98fcb",
+        "6278c344792aac0c8fa193d7",
+        "eb6edd0ea3a99752095db1df"
+      ]
+    },
+    {
+      "id": "rag-025",
+      "domain": "population",
+      "revision": "80c6966f11b02978845271fd531d97a1b9e9ccc5ee1b00bfb60905d6fbd23eae",
+      "mode": "bm25",
+      "required_documents": [
+        "population-metadata-sp-pop-totl"
+      ],
+      "ranked_documents": [
+        "population-metadata-sp-pop-totl",
+        "population-metadata-sp-pop-totl",
+        "population-metadata-sp-pop-totl",
+        "population-metadata-sp-pop-totl",
+        "population-metadata-en-pop-dnst"
+      ],
+      "chunks": [
+        "3c1d9139ee98ef31c96c1832",
+        "2bf2066290905a7bdb0ad2b7",
+        "16385c8233637efe288548d9",
+        "ac7a4b959e1f9de677e98fcb",
+        "2676ab9df47bbf92b3e43762"
+      ]
+    },
+    {
+      "id": "rag-025",
+      "domain": "population",
+      "revision": "80c6966f11b02978845271fd531d97a1b9e9ccc5ee1b00bfb60905d6fbd23eae",
+      "mode": "dense",
+      "required_documents": [
+        "population-metadata-sp-pop-totl"
+      ],
+      "ranked_documents": [
+        "population-metadata-sp-pop-totl",
+        "population-metadata-sp-pop-totl",
+        "population-metadata-sp-pop-totl",
+        "population-metadata-en-pop-dnst",
+        "population-metadata-en-pop-dnst"
+      ],
+      "chunks": [
+        "3c1d9139ee98ef31c96c1832",
+        "c14adc9c063a107fcc7e8e5b",
+        "ac7a4b959e1f9de677e98fcb",
+        "e3e864fc1716d1f61fa05dce",
+        "fdb7383f0a8886b463d34e8f"
+      ]
+    },
+    {
+      "id": "rag-025",
+      "domain": "population",
+      "revision": "80c6966f11b02978845271fd531d97a1b9e9ccc5ee1b00bfb60905d6fbd23eae",
+      "mode": "hybrid",
+      "required_documents": [
+        "population-metadata-sp-pop-totl"
+      ],
+      "ranked_documents": [
+        "population-metadata-sp-pop-totl",
+        "population-metadata-sp-pop-totl",
+        "population-metadata-sp-pop-totl",
+        "population-metadata-en-pop-dnst",
+        "population-metadata-sp-pop-totl"
+      ],
+      "chunks": [
+        "3c1d9139ee98ef31c96c1832",
+        "ac7a4b959e1f9de677e98fcb",
+        "c14adc9c063a107fcc7e8e5b",
+        "fdb7383f0a8886b463d34e8f",
+        "2bf2066290905a7bdb0ad2b7"
+      ]
+    },
+    {
+      "id": "rag-025",
+      "domain": "population",
+      "revision": "80c6966f11b02978845271fd531d97a1b9e9ccc5ee1b00bfb60905d6fbd23eae",
+      "mode": "rerank",
+      "required_documents": [
+        "population-metadata-sp-pop-totl"
+      ],
+      "ranked_documents": [
+        "population-metadata-sp-pop-totl",
+        "population-metadata-sp-pop-totl",
+        "population-metadata-sp-pop-totl",
+        "population-metadata-sp-pop-totl",
+        "population-metadata-en-pop-dnst"
+      ],
+      "chunks": [
+        "3c1d9139ee98ef31c96c1832",
+        "ac7a4b959e1f9de677e98fcb",
+        "2bf2066290905a7bdb0ad2b7",
+        "c14adc9c063a107fcc7e8e5b",
+        "fdb7383f0a8886b463d34e8f"
+      ]
+    },
+    {
+      "id": "rag-026",
+      "domain": "population",
+      "revision": "80c6966f11b02978845271fd531d97a1b9e9ccc5ee1b00bfb60905d6fbd23eae",
+      "mode": "bm25",
+      "required_documents": [
+        "population-metadata-sp-pop-totl"
+      ],
+      "ranked_documents": [
+        "population-metadata-en-pop-dnst",
+        "population-metadata-sp-pop-totl",
+        "population-metadata-en-pop-dnst",
+        "population-metadata-en-pop-dnst",
+        "population-metadata-sp-pop-totl"
+      ],
+      "chunks": [
+        "e3e864fc1716d1f61fa05dce",
+        "c14adc9c063a107fcc7e8e5b",
+        "2676ab9df47bbf92b3e43762",
+        "fdb7383f0a8886b463d34e8f",
+        "eb6edd0ea3a99752095db1df"
+      ]
+    },
+    {
+      "id": "rag-026",
+      "domain": "population",
+      "revision": "80c6966f11b02978845271fd531d97a1b9e9ccc5ee1b00bfb60905d6fbd23eae",
+      "mode": "dense",
+      "required_documents": [
+        "population-metadata-sp-pop-totl"
+      ],
+      "ranked_documents": [
+        "population-metadata-sp-pop-totl",
+        "population-metadata-en-pop-dnst",
+        "population-metadata-sp-pop-totl",
+        "population-metadata-sp-pop-totl",
+        "population-metadata-sp-pop-totl"
+      ],
+      "chunks": [
+        "c14adc9c063a107fcc7e8e5b",
+        "e3e864fc1716d1f61fa05dce",
+        "3c1d9139ee98ef31c96c1832",
+        "745c713d102d14665c8214e9",
+        "ac7a4b959e1f9de677e98fcb"
+      ]
+    },
+    {
+      "id": "rag-026",
+      "domain": "population",
+      "revision": "80c6966f11b02978845271fd531d97a1b9e9ccc5ee1b00bfb60905d6fbd23eae",
+      "mode": "hybrid",
+      "required_documents": [
+        "population-metadata-sp-pop-totl"
+      ],
+      "ranked_documents": [
+        "population-metadata-en-pop-dnst",
+        "population-metadata-sp-pop-totl",
+        "population-metadata-sp-pop-totl",
+        "population-metadata-sp-pop-totl",
+        "population-metadata-en-pop-dnst"
+      ],
+      "chunks": [
+        "e3e864fc1716d1f61fa05dce",
+        "c14adc9c063a107fcc7e8e5b",
+        "3c1d9139ee98ef31c96c1832",
+        "eb6edd0ea3a99752095db1df",
+        "fdb7383f0a8886b463d34e8f"
+      ]
+    },
+    {
+      "id": "rag-026",
+      "domain": "population",
+      "revision": "80c6966f11b02978845271fd531d97a1b9e9ccc5ee1b00bfb60905d6fbd23eae",
+      "mode": "rerank",
+      "required_documents": [
+        "population-metadata-sp-pop-totl"
+      ],
+      "ranked_documents": [
+        "population-metadata-en-pop-dnst",
+        "population-metadata-sp-pop-totl",
+        "population-metadata-sp-pop-totl",
+        "population-metadata-sp-pop-totl",
+        "population-metadata-en-pop-dnst"
+      ],
+      "chunks": [
+        "e3e864fc1716d1f61fa05dce",
+        "c14adc9c063a107fcc7e8e5b",
+        "3c1d9139ee98ef31c96c1832",
+        "eb6edd0ea3a99752095db1df",
+        "fdb7383f0a8886b463d34e8f"
+      ]
+    },
+    {
+      "id": "rag-027",
+      "domain": "population",
+      "revision": "80c6966f11b02978845271fd531d97a1b9e9ccc5ee1b00bfb60905d6fbd23eae",
+      "mode": "bm25",
+      "required_documents": [
+        "population-metadata-sp-pop-totl"
+      ],
+      "ranked_documents": [
+        "population-metadata-sp-pop-totl",
+        "population-metadata-sp-pop-grow",
+        "population-metadata-en-pop-dnst",
+        "population-metadata-sp-pop-totl",
+        "population-metadata-sp-pop-totl"
+      ],
+      "chunks": [
+        "ac7a4b959e1f9de677e98fcb",
+        "84aef70c47b970a8c774cb0d",
+        "fdb7383f0a8886b463d34e8f",
+        "eb6edd0ea3a99752095db1df",
+        "3c1d9139ee98ef31c96c1832"
+      ]
+    },
+    {
+      "id": "rag-027",
+      "domain": "population",
+      "revision": "80c6966f11b02978845271fd531d97a1b9e9ccc5ee1b00bfb60905d6fbd23eae",
+      "mode": "dense",
+      "required_documents": [
+        "population-metadata-sp-pop-totl"
+      ],
+      "ranked_documents": [
+        "population-metadata-sp-pop-totl",
+        "population-metadata-en-pop-dnst",
+        "population-metadata-sp-pop-totl",
+        "population-metadata-en-pop-dnst",
+        "population-metadata-en-pop-dnst"
+      ],
+      "chunks": [
+        "ac7a4b959e1f9de677e98fcb",
+        "8bc1f57ba97832d78fd10a39",
+        "eb6edd0ea3a99752095db1df",
+        "fdb7383f0a8886b463d34e8f",
+        "361e707bf300c5336b0840c2"
+      ]
+    },
+    {
+      "id": "rag-027",
+      "domain": "population",
+      "revision": "80c6966f11b02978845271fd531d97a1b9e9ccc5ee1b00bfb60905d6fbd23eae",
+      "mode": "hybrid",
+      "required_documents": [
+        "population-metadata-sp-pop-totl"
+      ],
+      "ranked_documents": [
+        "population-metadata-sp-pop-totl",
+        "population-metadata-sp-pop-totl",
+        "population-metadata-en-pop-dnst",
+        "population-metadata-sp-pop-totl",
+        "population-metadata-sp-pop-totl"
+      ],
+      "chunks": [
+        "ac7a4b959e1f9de677e98fcb",
+        "eb6edd0ea3a99752095db1df",
+        "fdb7383f0a8886b463d34e8f",
+        "3c1d9139ee98ef31c96c1832",
+        "6278c344792aac0c8fa193d7"
+      ]
+    },
+    {
+      "id": "rag-027",
+      "domain": "population",
+      "revision": "80c6966f11b02978845271fd531d97a1b9e9ccc5ee1b00bfb60905d6fbd23eae",
+      "mode": "rerank",
+      "required_documents": [
+        "population-metadata-sp-pop-totl"
+      ],
+      "ranked_documents": [
+        "population-metadata-sp-pop-totl",
+        "population-metadata-sp-pop-totl",
+        "population-metadata-en-pop-dnst",
+        "population-metadata-sp-pop-totl",
+        "population-metadata-sp-pop-totl"
+      ],
+      "chunks": [
+        "ac7a4b959e1f9de677e98fcb",
+        "eb6edd0ea3a99752095db1df",
+        "fdb7383f0a8886b463d34e8f",
+        "3c1d9139ee98ef31c96c1832",
+        "2bf2066290905a7bdb0ad2b7"
+      ]
+    },
+    {
+      "id": "rag-028",
+      "domain": "population",
+      "revision": "80c6966f11b02978845271fd531d97a1b9e9ccc5ee1b00bfb60905d6fbd23eae",
+      "mode": "bm25",
+      "required_documents": [
+        "population-metadata-sp-pop-totl"
+      ],
+      "ranked_documents": [
+        "population-metadata-sp-pop-totl",
+        "population-metadata-en-pop-dnst",
+        "population-metadata-sp-pop-totl",
+        "population-metadata-en-pop-dnst",
+        "population-metadata-en-pop-dnst"
+      ],
+      "chunks": [
+        "3c1d9139ee98ef31c96c1832",
+        "e3e864fc1716d1f61fa05dce",
+        "c14adc9c063a107fcc7e8e5b",
+        "2676ab9df47bbf92b3e43762",
+        "fdb7383f0a8886b463d34e8f"
+      ]
+    },
+    {
+      "id": "rag-028",
+      "domain": "population",
+      "revision": "80c6966f11b02978845271fd531d97a1b9e9ccc5ee1b00bfb60905d6fbd23eae",
+      "mode": "dense",
+      "required_documents": [
+        "population-metadata-sp-pop-totl"
+      ],
+      "ranked_documents": [
+        "population-metadata-sp-pop-totl",
+        "population-metadata-en-pop-dnst",
+        "population-metadata-sp-pop-totl",
+        "population-metadata-sp-pop-totl",
+        "population-metadata-en-pop-dnst"
+      ],
+      "chunks": [
+        "c14adc9c063a107fcc7e8e5b",
+        "e3e864fc1716d1f61fa05dce",
+        "3c1d9139ee98ef31c96c1832",
+        "ac7a4b959e1f9de677e98fcb",
+        "8bc1f57ba97832d78fd10a39"
+      ]
+    },
+    {
+      "id": "rag-028",
+      "domain": "population",
+      "revision": "80c6966f11b02978845271fd531d97a1b9e9ccc5ee1b00bfb60905d6fbd23eae",
+      "mode": "hybrid",
+      "required_documents": [
+        "population-metadata-sp-pop-totl"
+      ],
+      "ranked_documents": [
+        "population-metadata-sp-pop-totl",
+        "population-metadata-sp-pop-totl",
+        "population-metadata-en-pop-dnst",
+        "population-metadata-en-pop-dnst",
+        "population-metadata-sp-pop-totl"
+      ],
+      "chunks": [
+        "3c1d9139ee98ef31c96c1832",
+        "c14adc9c063a107fcc7e8e5b",
+        "e3e864fc1716d1f61fa05dce",
+        "8bc1f57ba97832d78fd10a39",
+        "eb6edd0ea3a99752095db1df"
+      ]
+    },
+    {
+      "id": "rag-028",
+      "domain": "population",
+      "revision": "80c6966f11b02978845271fd531d97a1b9e9ccc5ee1b00bfb60905d6fbd23eae",
+      "mode": "rerank",
+      "required_documents": [
+        "population-metadata-sp-pop-totl"
+      ],
+      "ranked_documents": [
+        "population-metadata-sp-pop-totl",
+        "population-metadata-sp-pop-totl",
+        "population-metadata-en-pop-dnst",
+        "population-metadata-sp-pop-totl",
+        "population-metadata-en-pop-dnst"
+      ],
+      "chunks": [
+        "3c1d9139ee98ef31c96c1832",
+        "c14adc9c063a107fcc7e8e5b",
+        "e3e864fc1716d1f61fa05dce",
+        "eb6edd0ea3a99752095db1df",
+        "fdb7383f0a8886b463d34e8f"
+      ]
+    },
+    {
+      "id": "rag-029",
+      "domain": "population",
+      "revision": "80c6966f11b02978845271fd531d97a1b9e9ccc5ee1b00bfb60905d6fbd23eae",
+      "mode": "bm25",
+      "required_documents": [
+        "population-metadata-sp-pop-totl"
+      ],
+      "ranked_documents": [
+        "population-metadata-sp-pop-totl",
+        "population-metadata-en-pop-dnst",
+        "population-metadata-en-pop-dnst"
+      ],
+      "chunks": [
+        "3c1d9139ee98ef31c96c1832",
+        "96845f200a72e913bbdf4348",
+        "c03aa2b0f782b001f6c11b5c"
+      ]
+    },
+    {
+      "id": "rag-029",
+      "domain": "population",
+      "revision": "80c6966f11b02978845271fd531d97a1b9e9ccc5ee1b00bfb60905d6fbd23eae",
+      "mode": "dense",
+      "required_documents": [
+        "population-metadata-sp-pop-totl"
+      ],
+      "ranked_documents": [
+        "population-metadata-sp-pop-totl",
+        "population-metadata-sp-pop-totl",
+        "population-metadata-en-pop-dnst",
+        "population-metadata-sp-pop-totl",
+        "population-metadata-sp-pop-totl"
+      ],
+      "chunks": [
+        "3c1d9139ee98ef31c96c1832",
+        "c14adc9c063a107fcc7e8e5b",
+        "8bc1f57ba97832d78fd10a39",
+        "ac7a4b959e1f9de677e98fcb",
+        "eb6edd0ea3a99752095db1df"
+      ]
+    },
+    {
+      "id": "rag-029",
+      "domain": "population",
+      "revision": "80c6966f11b02978845271fd531d97a1b9e9ccc5ee1b00bfb60905d6fbd23eae",
+      "mode": "hybrid",
+      "required_documents": [
+        "population-metadata-sp-pop-totl"
+      ],
+      "ranked_documents": [
+        "population-metadata-sp-pop-totl",
+        "population-metadata-en-pop-dnst",
+        "population-metadata-en-pop-dnst",
+        "population-metadata-sp-pop-totl",
+        "population-metadata-en-pop-dnst"
+      ],
+      "chunks": [
+        "3c1d9139ee98ef31c96c1832",
+        "96845f200a72e913bbdf4348",
+        "c03aa2b0f782b001f6c11b5c",
+        "c14adc9c063a107fcc7e8e5b",
+        "8bc1f57ba97832d78fd10a39"
+      ]
+    },
+    {
+      "id": "rag-029",
+      "domain": "population",
+      "revision": "80c6966f11b02978845271fd531d97a1b9e9ccc5ee1b00bfb60905d6fbd23eae",
+      "mode": "rerank",
+      "required_documents": [
+        "population-metadata-sp-pop-totl"
+      ],
+      "ranked_documents": [
+        "population-metadata-sp-pop-totl",
+        "population-metadata-en-pop-dnst",
+        "population-metadata-en-pop-dnst",
+        "population-metadata-sp-pop-totl",
+        "population-metadata-en-pop-dnst"
+      ],
+      "chunks": [
+        "3c1d9139ee98ef31c96c1832",
+        "96845f200a72e913bbdf4348",
+        "c03aa2b0f782b001f6c11b5c",
+        "c14adc9c063a107fcc7e8e5b",
+        "8bc1f57ba97832d78fd10a39"
+      ]
+    },
+    {
+      "id": "rag-030",
+      "domain": "population",
+      "revision": "80c6966f11b02978845271fd531d97a1b9e9ccc5ee1b00bfb60905d6fbd23eae",
+      "mode": "bm25",
+      "required_documents": [
+        "population-metadata-sp-pop-totl"
+      ],
+      "ranked_documents": [
+        "population-metadata-sp-pop-totl",
+        "population-metadata-en-pop-dnst",
+        "population-metadata-sp-pop-totl",
+        "population-metadata-sp-pop-totl",
+        "population-metadata-en-pop-dnst"
+      ],
+      "chunks": [
+        "6278c344792aac0c8fa193d7",
+        "e3e864fc1716d1f61fa05dce",
+        "16385c8233637efe288548d9",
+        "c14adc9c063a107fcc7e8e5b",
+        "fdb7383f0a8886b463d34e8f"
+      ]
+    },
+    {
+      "id": "rag-030",
+      "domain": "population",
+      "revision": "80c6966f11b02978845271fd531d97a1b9e9ccc5ee1b00bfb60905d6fbd23eae",
+      "mode": "dense",
+      "required_documents": [
+        "population-metadata-sp-pop-totl"
+      ],
+      "ranked_documents": [
+        "population-metadata-sp-pop-totl",
+        "population-metadata-sp-pop-totl",
+        "population-metadata-en-pop-dnst",
+        "population-metadata-sp-pop-totl",
+        "population-metadata-sp-pop-totl"
+      ],
+      "chunks": [
+        "6278c344792aac0c8fa193d7",
+        "16385c8233637efe288548d9",
+        "e3e864fc1716d1f61fa05dce",
+        "ac7a4b959e1f9de677e98fcb",
+        "745c713d102d14665c8214e9"
+      ]
+    },
+    {
+      "id": "rag-030",
+      "domain": "population",
+      "revision": "80c6966f11b02978845271fd531d97a1b9e9ccc5ee1b00bfb60905d6fbd23eae",
+      "mode": "hybrid",
+      "required_documents": [
+        "population-metadata-sp-pop-totl"
+      ],
+      "ranked_documents": [
+        "population-metadata-sp-pop-totl",
+        "population-metadata-sp-pop-totl",
+        "population-metadata-en-pop-dnst",
+        "population-metadata-sp-pop-totl",
+        "population-metadata-en-pop-dnst"
+      ],
+      "chunks": [
+        "6278c344792aac0c8fa193d7",
+        "16385c8233637efe288548d9",
+        "e3e864fc1716d1f61fa05dce",
+        "c14adc9c063a107fcc7e8e5b",
+        "fdb7383f0a8886b463d34e8f"
+      ]
+    },
+    {
+      "id": "rag-030",
+      "domain": "population",
+      "revision": "80c6966f11b02978845271fd531d97a1b9e9ccc5ee1b00bfb60905d6fbd23eae",
+      "mode": "rerank",
+      "required_documents": [
+        "population-metadata-sp-pop-totl"
+      ],
+      "ranked_documents": [
+        "population-metadata-sp-pop-totl",
+        "population-metadata-en-pop-dnst",
+        "population-metadata-sp-pop-totl",
+        "population-metadata-en-pop-dnst",
+        "population-metadata-sp-pop-totl"
+      ],
+      "chunks": [
+        "6278c344792aac0c8fa193d7",
+        "e3e864fc1716d1f61fa05dce",
+        "c14adc9c063a107fcc7e8e5b",
+        "fdb7383f0a8886b463d34e8f",
+        "16385c8233637efe288548d9"
+      ]
+    },
+    {
+      "id": "rag-031",
+      "domain": "population",
+      "revision": "80c6966f11b02978845271fd531d97a1b9e9ccc5ee1b00bfb60905d6fbd23eae",
+      "mode": "bm25",
+      "required_documents": [
+        "population-metadata-sp-pop-grow"
+      ],
+      "ranked_documents": [
+        "population-metadata-sp-pop-grow",
+        "population-metadata-sp-pop-grow",
+        "population-methodology-growth",
+        "population-jpn-2022",
+        "population-jpn-2020"
+      ],
+      "chunks": [
+        "84aef70c47b970a8c774cb0d",
+        "de225fbcdf5efa55c04dbc52",
+        "ffaf3760ca8044b555cd841e",
+        "00154a18d8e5e729c64681b4",
+        "005567096ab75a4eb52b8e3d"
+      ]
+    },
+    {
+      "id": "rag-031",
+      "domain": "population",
+      "revision": "80c6966f11b02978845271fd531d97a1b9e9ccc5ee1b00bfb60905d6fbd23eae",
+      "mode": "dense",
+      "required_documents": [
+        "population-metadata-sp-pop-grow"
+      ],
+      "ranked_documents": [
+        "population-metadata-sp-pop-grow",
+        "population-metadata-sp-pop-grow",
+        "population-methodology-growth",
+        "population-metadata-sp-pop-totl",
+        "population-wld-2005"
+      ],
+      "chunks": [
+        "84aef70c47b970a8c774cb0d",
+        "de225fbcdf5efa55c04dbc52",
+        "ffaf3760ca8044b555cd841e",
+        "16385c8233637efe288548d9",
+        "e3c260e687024cdbb4db7fb8"
+      ]
+    },
+    {
+      "id": "rag-031",
+      "domain": "population",
+      "revision": "80c6966f11b02978845271fd531d97a1b9e9ccc5ee1b00bfb60905d6fbd23eae",
+      "mode": "hybrid",
+      "required_documents": [
+        "population-metadata-sp-pop-grow"
+      ],
+      "ranked_documents": [
+        "population-metadata-sp-pop-grow",
+        "population-metadata-sp-pop-grow",
+        "population-methodology-growth",
+        "population-jpn-2022",
+        "population-metadata-sp-pop-totl"
+      ],
+      "chunks": [
+        "84aef70c47b970a8c774cb0d",
+        "de225fbcdf5efa55c04dbc52",
+        "ffaf3760ca8044b555cd841e",
+        "00154a18d8e5e729c64681b4",
+        "16385c8233637efe288548d9"
+      ]
+    },
+    {
+      "id": "rag-031",
+      "domain": "population",
+      "revision": "80c6966f11b02978845271fd531d97a1b9e9ccc5ee1b00bfb60905d6fbd23eae",
+      "mode": "rerank",
+      "required_documents": [
+        "population-metadata-sp-pop-grow"
+      ],
+      "ranked_documents": [
+        "population-metadata-sp-pop-grow",
+        "population-metadata-sp-pop-grow",
+        "population-methodology-growth",
+        "population-jpn-2022",
+        "population-jpn-2020"
+      ],
+      "chunks": [
+        "84aef70c47b970a8c774cb0d",
+        "de225fbcdf5efa55c04dbc52",
+        "ffaf3760ca8044b555cd841e",
+        "00154a18d8e5e729c64681b4",
+        "005567096ab75a4eb52b8e3d"
+      ]
+    },
+    {
+      "id": "rag-032",
+      "domain": "population",
+      "revision": "80c6966f11b02978845271fd531d97a1b9e9ccc5ee1b00bfb60905d6fbd23eae",
+      "mode": "bm25",
+      "required_documents": [
+        "population-metadata-sp-pop-grow"
+      ],
+      "ranked_documents": [
+        "population-metadata-sp-pop-grow",
+        "population-metadata-sp-pop-grow",
+        "population-methodology-growth",
+        "population-metadata-sp-pop-totl",
+        "population-metadata-en-pop-dnst"
+      ],
+      "chunks": [
+        "84aef70c47b970a8c774cb0d",
+        "de225fbcdf5efa55c04dbc52",
+        "ffaf3760ca8044b555cd841e",
+        "6278c344792aac0c8fa193d7",
+        "2676ab9df47bbf92b3e43762"
+      ]
+    },
+    {
+      "id": "rag-032",
+      "domain": "population",
+      "revision": "80c6966f11b02978845271fd531d97a1b9e9ccc5ee1b00bfb60905d6fbd23eae",
+      "mode": "dense",
+      "required_documents": [
+        "population-metadata-sp-pop-grow"
+      ],
+      "ranked_documents": [
+        "population-metadata-sp-pop-grow",
+        "population-metadata-sp-pop-grow",
+        "population-methodology-growth",
+        "population-metadata-sp-pop-totl",
+        "population-metadata-sp-pop-totl"
+      ],
+      "chunks": [
+        "84aef70c47b970a8c774cb0d",
+        "de225fbcdf5efa55c04dbc52",
+        "ffaf3760ca8044b555cd841e",
+        "16385c8233637efe288548d9",
+        "6278c344792aac0c8fa193d7"
+      ]
+    },
+    {
+      "id": "rag-032",
+      "domain": "population",
+      "revision": "80c6966f11b02978845271fd531d97a1b9e9ccc5ee1b00bfb60905d6fbd23eae",
+      "mode": "hybrid",
+      "required_documents": [
+        "population-metadata-sp-pop-grow"
+      ],
+      "ranked_documents": [
+        "population-metadata-sp-pop-grow",
+        "population-metadata-sp-pop-grow",
+        "population-methodology-growth",
+        "population-metadata-sp-pop-totl",
+        "population-metadata-en-pop-dnst"
+      ],
+      "chunks": [
+        "84aef70c47b970a8c774cb0d",
+        "de225fbcdf5efa55c04dbc52",
+        "ffaf3760ca8044b555cd841e",
+        "6278c344792aac0c8fa193d7",
+        "361e707bf300c5336b0840c2"
+      ]
+    },
+    {
+      "id": "rag-032",
+      "domain": "population",
+      "revision": "80c6966f11b02978845271fd531d97a1b9e9ccc5ee1b00bfb60905d6fbd23eae",
+      "mode": "rerank",
+      "required_documents": [
+        "population-metadata-sp-pop-grow"
+      ],
+      "ranked_documents": [
+        "population-metadata-sp-pop-grow",
+        "population-metadata-sp-pop-grow",
+        "population-methodology-growth",
+        "population-metadata-sp-pop-totl",
+        "population-metadata-en-pop-dnst"
+      ],
+      "chunks": [
+        "84aef70c47b970a8c774cb0d",
+        "de225fbcdf5efa55c04dbc52",
+        "ffaf3760ca8044b555cd841e",
+        "6278c344792aac0c8fa193d7",
+        "361e707bf300c5336b0840c2"
+      ]
+    },
+    {
+      "id": "rag-033",
+      "domain": "population",
+      "revision": "80c6966f11b02978845271fd531d97a1b9e9ccc5ee1b00bfb60905d6fbd23eae",
+      "mode": "bm25",
+      "required_documents": [
+        "population-metadata-sp-pop-grow"
+      ],
+      "ranked_documents": [
+        "population-metadata-sp-pop-grow",
+        "population-metadata-sp-pop-grow",
+        "population-methodology-growth",
+        "population-metadata-sp-pop-totl",
+        "population-metadata-en-pop-dnst"
+      ],
+      "chunks": [
+        "84aef70c47b970a8c774cb0d",
+        "de225fbcdf5efa55c04dbc52",
+        "ffaf3760ca8044b555cd841e",
+        "6278c344792aac0c8fa193d7",
+        "2676ab9df47bbf92b3e43762"
+      ]
+    },
+    {
+      "id": "rag-033",
+      "domain": "population",
+      "revision": "80c6966f11b02978845271fd531d97a1b9e9ccc5ee1b00bfb60905d6fbd23eae",
+      "mode": "dense",
+      "required_documents": [
+        "population-metadata-sp-pop-grow"
+      ],
+      "ranked_documents": [
+        "population-metadata-sp-pop-grow",
+        "population-metadata-sp-pop-grow",
+        "population-metadata-sp-pop-totl",
+        "population-methodology-growth",
+        "population-metadata-sp-pop-totl"
+      ],
+      "chunks": [
+        "84aef70c47b970a8c774cb0d",
+        "de225fbcdf5efa55c04dbc52",
+        "16385c8233637efe288548d9",
+        "ffaf3760ca8044b555cd841e",
+        "6278c344792aac0c8fa193d7"
+      ]
+    },
+    {
+      "id": "rag-033",
+      "domain": "population",
+      "revision": "80c6966f11b02978845271fd531d97a1b9e9ccc5ee1b00bfb60905d6fbd23eae",
+      "mode": "hybrid",
+      "required_documents": [
+        "population-metadata-sp-pop-grow"
+      ],
+      "ranked_documents": [
+        "population-metadata-sp-pop-grow",
+        "population-metadata-sp-pop-grow",
+        "population-methodology-growth",
+        "population-metadata-sp-pop-totl",
+        "population-metadata-en-pop-dnst"
+      ],
+      "chunks": [
+        "84aef70c47b970a8c774cb0d",
+        "de225fbcdf5efa55c04dbc52",
+        "ffaf3760ca8044b555cd841e",
+        "6278c344792aac0c8fa193d7",
+        "361e707bf300c5336b0840c2"
+      ]
+    },
+    {
+      "id": "rag-033",
+      "domain": "population",
+      "revision": "80c6966f11b02978845271fd531d97a1b9e9ccc5ee1b00bfb60905d6fbd23eae",
+      "mode": "rerank",
+      "required_documents": [
+        "population-metadata-sp-pop-grow"
+      ],
+      "ranked_documents": [
+        "population-metadata-sp-pop-grow",
+        "population-metadata-sp-pop-grow",
+        "population-methodology-growth",
+        "population-metadata-sp-pop-totl",
+        "population-metadata-en-pop-dnst"
+      ],
+      "chunks": [
+        "84aef70c47b970a8c774cb0d",
+        "de225fbcdf5efa55c04dbc52",
+        "ffaf3760ca8044b555cd841e",
+        "6278c344792aac0c8fa193d7",
+        "361e707bf300c5336b0840c2"
+      ]
+    },
+    {
+      "id": "rag-034",
+      "domain": "population",
+      "revision": "80c6966f11b02978845271fd531d97a1b9e9ccc5ee1b00bfb60905d6fbd23eae",
+      "mode": "bm25",
+      "required_documents": [
+        "population-metadata-sp-pop-grow"
+      ],
+      "ranked_documents": [
+        "population-metadata-sp-pop-grow",
+        "population-metadata-sp-pop-grow",
+        "population-methodology-growth",
+        "population-metadata-sp-pop-totl",
+        "population-metadata-sp-pop-totl"
+      ],
+      "chunks": [
+        "84aef70c47b970a8c774cb0d",
+        "de225fbcdf5efa55c04dbc52",
+        "ffaf3760ca8044b555cd841e",
+        "3c1d9139ee98ef31c96c1832",
+        "6278c344792aac0c8fa193d7"
+      ]
+    },
+    {
+      "id": "rag-034",
+      "domain": "population",
+      "revision": "80c6966f11b02978845271fd531d97a1b9e9ccc5ee1b00bfb60905d6fbd23eae",
+      "mode": "dense",
+      "required_documents": [
+        "population-metadata-sp-pop-grow"
+      ],
+      "ranked_documents": [
+        "population-methodology-growth",
+        "population-metadata-sp-pop-grow",
+        "population-metadata-sp-pop-grow",
+        "population-metadata-sp-pop-totl",
+        "population-metadata-sp-pop-totl"
+      ],
+      "chunks": [
+        "ffaf3760ca8044b555cd841e",
+        "de225fbcdf5efa55c04dbc52",
+        "84aef70c47b970a8c774cb0d",
+        "16385c8233637efe288548d9",
+        "6278c344792aac0c8fa193d7"
+      ]
+    },
+    {
+      "id": "rag-034",
+      "domain": "population",
+      "revision": "80c6966f11b02978845271fd531d97a1b9e9ccc5ee1b00bfb60905d6fbd23eae",
+      "mode": "hybrid",
+      "required_documents": [
+        "population-metadata-sp-pop-grow"
+      ],
+      "ranked_documents": [
+        "population-metadata-sp-pop-grow",
+        "population-methodology-growth",
+        "population-metadata-sp-pop-grow",
+        "population-metadata-sp-pop-totl",
+        "population-metadata-sp-pop-totl"
+      ],
+      "chunks": [
+        "84aef70c47b970a8c774cb0d",
+        "ffaf3760ca8044b555cd841e",
+        "de225fbcdf5efa55c04dbc52",
+        "6278c344792aac0c8fa193d7",
+        "745c713d102d14665c8214e9"
+      ]
+    },
+    {
+      "id": "rag-034",
+      "domain": "population",
+      "revision": "80c6966f11b02978845271fd531d97a1b9e9ccc5ee1b00bfb60905d6fbd23eae",
+      "mode": "rerank",
+      "required_documents": [
+        "population-metadata-sp-pop-grow"
+      ],
+      "ranked_documents": [
+        "population-metadata-sp-pop-grow",
+        "population-metadata-sp-pop-grow",
+        "population-methodology-growth",
+        "population-metadata-sp-pop-totl",
+        "population-metadata-sp-pop-totl"
+      ],
+      "chunks": [
+        "84aef70c47b970a8c774cb0d",
+        "de225fbcdf5efa55c04dbc52",
+        "ffaf3760ca8044b555cd841e",
+        "3c1d9139ee98ef31c96c1832",
+        "6278c344792aac0c8fa193d7"
+      ]
+    },
+    {
+      "id": "rag-035",
+      "domain": "population",
+      "revision": "80c6966f11b02978845271fd531d97a1b9e9ccc5ee1b00bfb60905d6fbd23eae",
+      "mode": "bm25",
+      "required_documents": [
+        "population-metadata-en-pop-dnst"
+      ],
+      "ranked_documents": [
+        "population-metadata-en-pop-dnst",
+        "population-metadata-en-pop-dnst",
+        "population-metadata-en-pop-dnst",
+        "population-metadata-en-pop-dnst",
+        "population-metadata-en-pop-dnst"
+      ],
+      "chunks": [
+        "c03aa2b0f782b001f6c11b5c",
+        "96845f200a72e913bbdf4348",
+        "361e707bf300c5336b0840c2",
+        "2676ab9df47bbf92b3e43762",
+        "8bc1f57ba97832d78fd10a39"
+      ]
+    },
+    {
+      "id": "rag-035",
+      "domain": "population",
+      "revision": "80c6966f11b02978845271fd531d97a1b9e9ccc5ee1b00bfb60905d6fbd23eae",
+      "mode": "dense",
+      "required_documents": [
+        "population-metadata-en-pop-dnst"
+      ],
+      "ranked_documents": [
+        "population-metadata-en-pop-dnst",
+        "population-metadata-en-pop-dnst",
+        "population-metadata-en-pop-dnst",
+        "population-metadata-sp-pop-totl",
+        "population-metadata-en-pop-dnst"
+      ],
+      "chunks": [
+        "c03aa2b0f782b001f6c11b5c",
+        "96845f200a72e913bbdf4348",
+        "361e707bf300c5336b0840c2",
+        "236c256c5ff6114483b563e7",
+        "2676ab9df47bbf92b3e43762"
+      ]
+    },
+    {
+      "id": "rag-035",
+      "domain": "population",
+      "revision": "80c6966f11b02978845271fd531d97a1b9e9ccc5ee1b00bfb60905d6fbd23eae",
+      "mode": "hybrid",
+      "required_documents": [
+        "population-metadata-en-pop-dnst"
+      ],
+      "ranked_documents": [
+        "population-metadata-en-pop-dnst",
+        "population-metadata-en-pop-dnst",
+        "population-metadata-en-pop-dnst",
+        "population-metadata-en-pop-dnst",
+        "population-metadata-en-pop-dnst"
+      ],
+      "chunks": [
+        "c03aa2b0f782b001f6c11b5c",
+        "96845f200a72e913bbdf4348",
+        "361e707bf300c5336b0840c2",
+        "2676ab9df47bbf92b3e43762",
+        "8bc1f57ba97832d78fd10a39"
+      ]
+    },
+    {
+      "id": "rag-035",
+      "domain": "population",
+      "revision": "80c6966f11b02978845271fd531d97a1b9e9ccc5ee1b00bfb60905d6fbd23eae",
+      "mode": "rerank",
+      "required_documents": [
+        "population-metadata-en-pop-dnst"
+      ],
+      "ranked_documents": [
+        "population-metadata-en-pop-dnst",
+        "population-metadata-en-pop-dnst",
+        "population-metadata-en-pop-dnst",
+        "population-metadata-en-pop-dnst",
+        "population-metadata-en-pop-dnst"
+      ],
+      "chunks": [
+        "c03aa2b0f782b001f6c11b5c",
+        "96845f200a72e913bbdf4348",
+        "361e707bf300c5336b0840c2",
+        "2676ab9df47bbf92b3e43762",
+        "8bc1f57ba97832d78fd10a39"
+      ]
+    },
+    {
+      "id": "rag-036",
+      "domain": "population",
+      "revision": "80c6966f11b02978845271fd531d97a1b9e9ccc5ee1b00bfb60905d6fbd23eae",
+      "mode": "bm25",
+      "required_documents": [
+        "population-metadata-en-pop-dnst"
+      ],
+      "ranked_documents": [
+        "population-metadata-en-pop-dnst",
+        "population-metadata-en-pop-dnst",
+        "population-metadata-en-pop-dnst",
+        "population-metadata-sp-pop-totl",
+        "population-metadata-sp-pop-totl"
+      ],
+      "chunks": [
+        "2676ab9df47bbf92b3e43762",
+        "c03aa2b0f782b001f6c11b5c",
+        "96845f200a72e913bbdf4348",
+        "ac7a4b959e1f9de677e98fcb",
+        "2bf2066290905a7bdb0ad2b7"
+      ]
+    },
+    {
+      "id": "rag-036",
+      "domain": "population",
+      "revision": "80c6966f11b02978845271fd531d97a1b9e9ccc5ee1b00bfb60905d6fbd23eae",
+      "mode": "dense",
+      "required_documents": [
+        "population-metadata-en-pop-dnst"
+      ],
+      "ranked_documents": [
+        "population-metadata-en-pop-dnst",
+        "population-metadata-en-pop-dnst",
+        "population-metadata-en-pop-dnst",
+        "population-metadata-sp-pop-totl",
+        "population-metadata-en-pop-dnst"
+      ],
+      "chunks": [
+        "2676ab9df47bbf92b3e43762",
+        "c03aa2b0f782b001f6c11b5c",
+        "96845f200a72e913bbdf4348",
+        "236c256c5ff6114483b563e7",
+        "361e707bf300c5336b0840c2"
+      ]
+    },
+    {
+      "id": "rag-036",
+      "domain": "population",
+      "revision": "80c6966f11b02978845271fd531d97a1b9e9ccc5ee1b00bfb60905d6fbd23eae",
+      "mode": "hybrid",
+      "required_documents": [
+        "population-metadata-en-pop-dnst"
+      ],
+      "ranked_documents": [
+        "population-metadata-en-pop-dnst",
+        "population-metadata-en-pop-dnst",
+        "population-metadata-en-pop-dnst",
+        "population-metadata-sp-pop-totl",
+        "population-metadata-sp-pop-totl"
+      ],
+      "chunks": [
+        "2676ab9df47bbf92b3e43762",
+        "c03aa2b0f782b001f6c11b5c",
+        "96845f200a72e913bbdf4348",
+        "2bf2066290905a7bdb0ad2b7",
+        "ac7a4b959e1f9de677e98fcb"
+      ]
+    },
+    {
+      "id": "rag-036",
+      "domain": "population",
+      "revision": "80c6966f11b02978845271fd531d97a1b9e9ccc5ee1b00bfb60905d6fbd23eae",
+      "mode": "rerank",
+      "required_documents": [
+        "population-metadata-en-pop-dnst"
+      ],
+      "ranked_documents": [
+        "population-metadata-en-pop-dnst",
+        "population-metadata-en-pop-dnst",
+        "population-metadata-en-pop-dnst",
+        "population-metadata-sp-pop-totl",
+        "population-methodology-units"
+      ],
+      "chunks": [
+        "2676ab9df47bbf92b3e43762",
+        "c03aa2b0f782b001f6c11b5c",
+        "96845f200a72e913bbdf4348",
+        "2bf2066290905a7bdb0ad2b7",
+        "58826ffcb31fffceed38b128"
+      ]
+    },
+    {
+      "id": "rag-037",
+      "domain": "population",
+      "revision": "80c6966f11b02978845271fd531d97a1b9e9ccc5ee1b00bfb60905d6fbd23eae",
+      "mode": "bm25",
+      "required_documents": [
+        "population-metadata-en-pop-dnst"
+      ],
+      "ranked_documents": [
+        "population-metadata-en-pop-dnst",
+        "population-metadata-en-pop-dnst",
+        "population-metadata-en-pop-dnst",
+        "population-jpn-2022",
+        "population-jpn-2020"
+      ],
+      "chunks": [
+        "2676ab9df47bbf92b3e43762",
+        "361e707bf300c5336b0840c2",
+        "c03aa2b0f782b001f6c11b5c",
+        "00154a18d8e5e729c64681b4",
+        "005567096ab75a4eb52b8e3d"
+      ]
+    },
+    {
+      "id": "rag-037",
+      "domain": "population",
+      "revision": "80c6966f11b02978845271fd531d97a1b9e9ccc5ee1b00bfb60905d6fbd23eae",
+      "mode": "dense",
+      "required_documents": [
+        "population-metadata-en-pop-dnst"
+      ],
+      "ranked_documents": [
+        "population-metadata-en-pop-dnst",
+        "population-metadata-en-pop-dnst",
+        "population-metadata-en-pop-dnst",
+        "population-metadata-sp-pop-totl",
+        "population-metadata-sp-pop-totl"
+      ],
+      "chunks": [
+        "361e707bf300c5336b0840c2",
+        "c03aa2b0f782b001f6c11b5c",
+        "2676ab9df47bbf92b3e43762",
+        "ac7a4b959e1f9de677e98fcb",
+        "2bf2066290905a7bdb0ad2b7"
+      ]
+    },
+    {
+      "id": "rag-037",
+      "domain": "population",
+      "revision": "80c6966f11b02978845271fd531d97a1b9e9ccc5ee1b00bfb60905d6fbd23eae",
+      "mode": "hybrid",
+      "required_documents": [
+        "population-metadata-en-pop-dnst"
+      ],
+      "ranked_documents": [
+        "population-metadata-en-pop-dnst",
+        "population-metadata-en-pop-dnst",
+        "population-metadata-en-pop-dnst",
+        "population-jpn-2022",
+        "population-metadata-sp-pop-totl"
+      ],
+      "chunks": [
+        "2676ab9df47bbf92b3e43762",
+        "361e707bf300c5336b0840c2",
+        "c03aa2b0f782b001f6c11b5c",
+        "00154a18d8e5e729c64681b4",
+        "ac7a4b959e1f9de677e98fcb"
+      ]
+    },
+    {
+      "id": "rag-037",
+      "domain": "population",
+      "revision": "80c6966f11b02978845271fd531d97a1b9e9ccc5ee1b00bfb60905d6fbd23eae",
+      "mode": "rerank",
+      "required_documents": [
+        "population-metadata-en-pop-dnst"
+      ],
+      "ranked_documents": [
+        "population-metadata-en-pop-dnst",
+        "population-metadata-en-pop-dnst",
+        "population-metadata-en-pop-dnst",
+        "population-jpn-2022",
+        "population-jpn-2020"
+      ],
+      "chunks": [
+        "2676ab9df47bbf92b3e43762",
+        "361e707bf300c5336b0840c2",
+        "c03aa2b0f782b001f6c11b5c",
+        "00154a18d8e5e729c64681b4",
+        "005567096ab75a4eb52b8e3d"
+      ]
+    },
+    {
+      "id": "rag-038",
+      "domain": "population",
+      "revision": "80c6966f11b02978845271fd531d97a1b9e9ccc5ee1b00bfb60905d6fbd23eae",
+      "mode": "bm25",
+      "required_documents": [
+        "population-metadata-en-pop-dnst"
+      ],
+      "ranked_documents": [
+        "population-metadata-en-pop-dnst",
+        "population-metadata-sp-pop-totl",
+        "population-metadata-en-pop-dnst",
+        "population-metadata-sp-pop-totl",
+        "population-metadata-sp-pop-totl"
+      ],
+      "chunks": [
+        "e3e864fc1716d1f61fa05dce",
+        "ac7a4b959e1f9de677e98fcb",
+        "fdb7383f0a8886b463d34e8f",
+        "eb6edd0ea3a99752095db1df",
+        "236c256c5ff6114483b563e7"
+      ]
+    },
+    {
+      "id": "rag-038",
+      "domain": "population",
+      "revision": "80c6966f11b02978845271fd531d97a1b9e9ccc5ee1b00bfb60905d6fbd23eae",
+      "mode": "dense",
+      "required_documents": [
+        "population-metadata-en-pop-dnst"
+      ],
+      "ranked_documents": [
+        "population-metadata-sp-pop-totl",
+        "population-metadata-sp-pop-totl",
+        "population-metadata-en-pop-dnst",
+        "population-metadata-sp-pop-totl",
+        "population-metadata-sp-pop-totl"
+      ],
+      "chunks": [
+        "ac7a4b959e1f9de677e98fcb",
+        "745c713d102d14665c8214e9",
+        "e3e864fc1716d1f61fa05dce",
+        "c14adc9c063a107fcc7e8e5b",
+        "eb6edd0ea3a99752095db1df"
+      ]
+    },
+    {
+      "id": "rag-038",
+      "domain": "population",
+      "revision": "80c6966f11b02978845271fd531d97a1b9e9ccc5ee1b00bfb60905d6fbd23eae",
+      "mode": "hybrid",
+      "required_documents": [
+        "population-metadata-en-pop-dnst"
+      ],
+      "ranked_documents": [
+        "population-metadata-en-pop-dnst",
+        "population-metadata-sp-pop-totl",
+        "population-metadata-sp-pop-totl",
+        "population-metadata-en-pop-dnst",
+        "population-metadata-sp-pop-totl"
+      ],
+      "chunks": [
+        "e3e864fc1716d1f61fa05dce",
+        "ac7a4b959e1f9de677e98fcb",
+        "eb6edd0ea3a99752095db1df",
+        "fdb7383f0a8886b463d34e8f",
+        "16385c8233637efe288548d9"
+      ]
+    },
+    {
+      "id": "rag-038",
+      "domain": "population",
+      "revision": "80c6966f11b02978845271fd531d97a1b9e9ccc5ee1b00bfb60905d6fbd23eae",
+      "mode": "rerank",
+      "required_documents": [
+        "population-metadata-en-pop-dnst"
+      ],
+      "ranked_documents": [
+        "population-metadata-en-pop-dnst",
+        "population-metadata-sp-pop-totl",
+        "population-metadata-sp-pop-totl",
+        "population-metadata-en-pop-dnst",
+        "population-metadata-sp-pop-totl"
+      ],
+      "chunks": [
+        "e3e864fc1716d1f61fa05dce",
+        "ac7a4b959e1f9de677e98fcb",
+        "eb6edd0ea3a99752095db1df",
+        "fdb7383f0a8886b463d34e8f",
+        "2bf2066290905a7bdb0ad2b7"
+      ]
+    },
+    {
+      "id": "rag-039",
+      "domain": "population",
+      "revision": "80c6966f11b02978845271fd531d97a1b9e9ccc5ee1b00bfb60905d6fbd23eae",
+      "mode": "bm25",
+      "required_documents": [
+        "population-metadata-en-pop-dnst"
+      ],
+      "ranked_documents": [
+        "population-metadata-en-pop-dnst",
+        "population-metadata-en-pop-dnst",
+        "population-metadata-en-pop-dnst",
+        "population-metadata-en-pop-dnst",
+        "population-metadata-sp-pop-totl"
+      ],
+      "chunks": [
+        "361e707bf300c5336b0840c2",
+        "2676ab9df47bbf92b3e43762",
+        "e3e864fc1716d1f61fa05dce",
+        "c03aa2b0f782b001f6c11b5c",
+        "6278c344792aac0c8fa193d7"
+      ]
+    },
+    {
+      "id": "rag-039",
+      "domain": "population",
+      "revision": "80c6966f11b02978845271fd531d97a1b9e9ccc5ee1b00bfb60905d6fbd23eae",
+      "mode": "dense",
+      "required_documents": [
+        "population-metadata-en-pop-dnst"
+      ],
+      "ranked_documents": [
+        "population-metadata-en-pop-dnst",
+        "population-metadata-en-pop-dnst",
+        "population-metadata-sp-pop-totl",
+        "population-metadata-sp-pop-totl",
+        "population-metadata-en-pop-dnst"
+      ],
+      "chunks": [
+        "361e707bf300c5336b0840c2",
+        "c03aa2b0f782b001f6c11b5c",
+        "6278c344792aac0c8fa193d7",
+        "236c256c5ff6114483b563e7",
+        "96845f200a72e913bbdf4348"
+      ]
+    },
+    {
+      "id": "rag-039",
+      "domain": "population",
+      "revision": "80c6966f11b02978845271fd531d97a1b9e9ccc5ee1b00bfb60905d6fbd23eae",
+      "mode": "hybrid",
+      "required_documents": [
+        "population-metadata-en-pop-dnst"
+      ],
+      "ranked_documents": [
+        "population-metadata-en-pop-dnst",
+        "population-metadata-en-pop-dnst",
+        "population-metadata-en-pop-dnst",
+        "population-metadata-sp-pop-totl",
+        "population-metadata-sp-pop-totl"
+      ],
+      "chunks": [
+        "361e707bf300c5336b0840c2",
+        "c03aa2b0f782b001f6c11b5c",
+        "2676ab9df47bbf92b3e43762",
+        "6278c344792aac0c8fa193d7",
+        "236c256c5ff6114483b563e7"
+      ]
+    },
+    {
+      "id": "rag-039",
+      "domain": "population",
+      "revision": "80c6966f11b02978845271fd531d97a1b9e9ccc5ee1b00bfb60905d6fbd23eae",
+      "mode": "rerank",
+      "required_documents": [
+        "population-metadata-en-pop-dnst"
+      ],
+      "ranked_documents": [
+        "population-metadata-en-pop-dnst",
+        "population-metadata-en-pop-dnst",
+        "population-metadata-en-pop-dnst",
+        "population-metadata-sp-pop-totl",
+        "population-metadata-sp-pop-totl"
+      ],
+      "chunks": [
+        "361e707bf300c5336b0840c2",
+        "c03aa2b0f782b001f6c11b5c",
+        "2676ab9df47bbf92b3e43762",
+        "6278c344792aac0c8fa193d7",
+        "236c256c5ff6114483b563e7"
+      ]
+    },
+    {
+      "id": "rag-040",
+      "domain": "population",
+      "revision": "80c6966f11b02978845271fd531d97a1b9e9ccc5ee1b00bfb60905d6fbd23eae",
+      "mode": "bm25",
+      "required_documents": [
+        "population-methodology-units"
+      ],
+      "ranked_documents": [
+        "population-methodology-units",
+        "population-metadata-en-pop-dnst",
+        "population-metadata-en-pop-dnst",
+        "population-metadata-en-pop-dnst",
+        "population-metadata-en-pop-dnst"
+      ],
+      "chunks": [
+        "58826ffcb31fffceed38b128",
+        "2676ab9df47bbf92b3e43762",
+        "96845f200a72e913bbdf4348",
+        "c03aa2b0f782b001f6c11b5c",
+        "361e707bf300c5336b0840c2"
+      ]
+    },
+    {
+      "id": "rag-040",
+      "domain": "population",
+      "revision": "80c6966f11b02978845271fd531d97a1b9e9ccc5ee1b00bfb60905d6fbd23eae",
+      "mode": "dense",
+      "required_documents": [
+        "population-methodology-units"
+      ],
+      "ranked_documents": [
+        "population-methodology-units",
+        "population-metadata-sp-pop-totl",
+        "population-metadata-sp-pop-totl",
+        "population-metadata-en-pop-dnst",
+        "population-metadata-sp-pop-totl"
+      ],
+      "chunks": [
+        "58826ffcb31fffceed38b128",
+        "3c1d9139ee98ef31c96c1832",
+        "eb6edd0ea3a99752095db1df",
+        "fdb7383f0a8886b463d34e8f",
+        "c14adc9c063a107fcc7e8e5b"
+      ]
+    },
+    {
+      "id": "rag-040",
+      "domain": "population",
+      "revision": "80c6966f11b02978845271fd531d97a1b9e9ccc5ee1b00bfb60905d6fbd23eae",
+      "mode": "hybrid",
+      "required_documents": [
+        "population-methodology-units"
+      ],
+      "ranked_documents": [
+        "population-methodology-units",
+        "population-metadata-sp-pop-totl",
+        "population-metadata-en-pop-dnst",
+        "population-metadata-sp-pop-totl",
+        "population-metadata-sp-pop-totl"
+      ],
+      "chunks": [
+        "58826ffcb31fffceed38b128",
+        "3c1d9139ee98ef31c96c1832",
+        "2676ab9df47bbf92b3e43762",
+        "2bf2066290905a7bdb0ad2b7",
+        "6278c344792aac0c8fa193d7"
+      ]
+    },
+    {
+      "id": "rag-040",
+      "domain": "population",
+      "revision": "80c6966f11b02978845271fd531d97a1b9e9ccc5ee1b00bfb60905d6fbd23eae",
+      "mode": "rerank",
+      "required_documents": [
+        "population-methodology-units"
+      ],
+      "ranked_documents": [
+        "population-methodology-units",
+        "population-metadata-sp-pop-totl",
+        "population-metadata-en-pop-dnst",
+        "population-metadata-sp-pop-totl",
+        "population-metadata-en-pop-dnst"
+      ],
+      "chunks": [
+        "58826ffcb31fffceed38b128",
+        "3c1d9139ee98ef31c96c1832",
+        "2676ab9df47bbf92b3e43762",
+        "2bf2066290905a7bdb0ad2b7",
+        "96845f200a72e913bbdf4348"
+      ]
+    },
+    {
+      "id": "rag-041",
+      "domain": "population",
+      "revision": "80c6966f11b02978845271fd531d97a1b9e9ccc5ee1b00bfb60905d6fbd23eae",
+      "mode": "bm25",
+      "required_documents": [
+        "population-metadata-sp-pop-totl",
+        "population-metadata-en-pop-dnst",
+        "population-metadata-sp-pop-grow"
+      ],
+      "ranked_documents": [
+        "population-metadata-sp-pop-grow",
+        "population-methodology-growth",
+        "population-metadata-sp-pop-grow",
+        "population-metadata-en-pop-dnst",
+        "population-metadata-sp-pop-totl"
+      ],
+      "chunks": [
+        "84aef70c47b970a8c774cb0d",
+        "ffaf3760ca8044b555cd841e",
+        "de225fbcdf5efa55c04dbc52",
+        "c03aa2b0f782b001f6c11b5c",
+        "236c256c5ff6114483b563e7"
+      ]
+    },
+    {
+      "id": "rag-041",
+      "domain": "population",
+      "revision": "80c6966f11b02978845271fd531d97a1b9e9ccc5ee1b00bfb60905d6fbd23eae",
+      "mode": "dense",
+      "required_documents": [
+        "population-metadata-sp-pop-totl",
+        "population-metadata-en-pop-dnst",
+        "population-metadata-sp-pop-grow"
+      ],
+      "ranked_documents": [
+        "population-metadata-sp-pop-grow",
+        "population-metadata-en-pop-dnst",
+        "population-metadata-en-pop-dnst",
+        "population-methodology-growth",
+        "population-metadata-sp-pop-grow"
+      ],
+      "chunks": [
+        "de225fbcdf5efa55c04dbc52",
+        "361e707bf300c5336b0840c2",
+        "c03aa2b0f782b001f6c11b5c",
+        "ffaf3760ca8044b555cd841e",
+        "84aef70c47b970a8c774cb0d"
+      ]
+    },
+    {
+      "id": "rag-041",
+      "domain": "population",
+      "revision": "80c6966f11b02978845271fd531d97a1b9e9ccc5ee1b00bfb60905d6fbd23eae",
+      "mode": "hybrid",
+      "required_documents": [
+        "population-metadata-sp-pop-totl",
+        "population-metadata-en-pop-dnst",
+        "population-metadata-sp-pop-grow"
+      ],
+      "ranked_documents": [
+        "population-metadata-sp-pop-grow",
+        "population-metadata-sp-pop-grow",
+        "population-methodology-growth",
+        "population-metadata-en-pop-dnst",
+        "population-metadata-en-pop-dnst"
+      ],
+      "chunks": [
+        "84aef70c47b970a8c774cb0d",
+        "de225fbcdf5efa55c04dbc52",
+        "ffaf3760ca8044b555cd841e",
+        "c03aa2b0f782b001f6c11b5c",
+        "361e707bf300c5336b0840c2"
+      ]
+    },
+    {
+      "id": "rag-041",
+      "domain": "population",
+      "revision": "80c6966f11b02978845271fd531d97a1b9e9ccc5ee1b00bfb60905d6fbd23eae",
+      "mode": "rerank",
+      "required_documents": [
+        "population-metadata-sp-pop-totl",
+        "population-metadata-en-pop-dnst",
+        "population-metadata-sp-pop-grow"
+      ],
+      "ranked_documents": [
+        "population-metadata-sp-pop-grow",
+        "population-methodology-growth",
+        "population-metadata-sp-pop-grow",
+        "population-metadata-en-pop-dnst",
+        "population-metadata-en-pop-dnst"
+      ],
+      "chunks": [
+        "84aef70c47b970a8c774cb0d",
+        "ffaf3760ca8044b555cd841e",
+        "de225fbcdf5efa55c04dbc52",
+        "c03aa2b0f782b001f6c11b5c",
+        "361e707bf300c5336b0840c2"
+      ]
+    },
+    {
+      "id": "rag-042",
+      "domain": "population",
+      "revision": "80c6966f11b02978845271fd531d97a1b9e9ccc5ee1b00bfb60905d6fbd23eae",
+      "mode": "bm25",
+      "required_documents": [
+        "population-metadata-en-pop-dnst",
+        "population-metadata-sp-pop-grow"
+      ],
+      "ranked_documents": [
+        "population-metadata-en-pop-dnst",
+        "population-metadata-en-pop-dnst",
+        "population-metadata-sp-pop-grow",
+        "population-metadata-en-pop-dnst",
+        "population-metadata-en-pop-dnst"
+      ],
+      "chunks": [
+        "c03aa2b0f782b001f6c11b5c",
+        "2676ab9df47bbf92b3e43762",
+        "84aef70c47b970a8c774cb0d",
+        "96845f200a72e913bbdf4348",
+        "361e707bf300c5336b0840c2"
+      ]
+    },
+    {
+      "id": "rag-042",
+      "domain": "population",
+      "revision": "80c6966f11b02978845271fd531d97a1b9e9ccc5ee1b00bfb60905d6fbd23eae",
+      "mode": "dense",
+      "required_documents": [
+        "population-metadata-en-pop-dnst",
+        "population-metadata-sp-pop-grow"
+      ],
+      "ranked_documents": [
+        "population-metadata-en-pop-dnst",
+        "population-metadata-en-pop-dnst",
+        "population-metadata-sp-pop-grow",
+        "population-metadata-en-pop-dnst",
+        "population-metadata-sp-pop-grow"
+      ],
+      "chunks": [
+        "c03aa2b0f782b001f6c11b5c",
+        "361e707bf300c5336b0840c2",
+        "de225fbcdf5efa55c04dbc52",
+        "96845f200a72e913bbdf4348",
+        "84aef70c47b970a8c774cb0d"
+      ]
+    },
+    {
+      "id": "rag-042",
+      "domain": "population",
+      "revision": "80c6966f11b02978845271fd531d97a1b9e9ccc5ee1b00bfb60905d6fbd23eae",
+      "mode": "hybrid",
+      "required_documents": [
+        "population-metadata-en-pop-dnst",
+        "population-metadata-sp-pop-grow"
+      ],
+      "ranked_documents": [
+        "population-metadata-en-pop-dnst",
+        "population-metadata-en-pop-dnst",
+        "population-metadata-sp-pop-grow",
+        "population-metadata-en-pop-dnst",
+        "population-metadata-sp-pop-grow"
+      ],
+      "chunks": [
+        "c03aa2b0f782b001f6c11b5c",
+        "361e707bf300c5336b0840c2",
+        "84aef70c47b970a8c774cb0d",
+        "96845f200a72e913bbdf4348",
+        "de225fbcdf5efa55c04dbc52"
+      ]
+    },
+    {
+      "id": "rag-042",
+      "domain": "population",
+      "revision": "80c6966f11b02978845271fd531d97a1b9e9ccc5ee1b00bfb60905d6fbd23eae",
+      "mode": "rerank",
+      "required_documents": [
+        "population-metadata-en-pop-dnst",
+        "population-metadata-sp-pop-grow"
+      ],
+      "ranked_documents": [
+        "population-metadata-en-pop-dnst",
+        "population-metadata-en-pop-dnst",
+        "population-metadata-en-pop-dnst",
+        "population-metadata-sp-pop-grow",
+        "population-metadata-en-pop-dnst"
+      ],
+      "chunks": [
+        "c03aa2b0f782b001f6c11b5c",
+        "361e707bf300c5336b0840c2",
+        "2676ab9df47bbf92b3e43762",
+        "de225fbcdf5efa55c04dbc52",
+        "96845f200a72e913bbdf4348"
+      ]
+    },
+    {
+      "id": "rag-043",
+      "domain": "population",
+      "revision": "80c6966f11b02978845271fd531d97a1b9e9ccc5ee1b00bfb60905d6fbd23eae",
+      "mode": "bm25",
+      "required_documents": [
+        "population-metadata-sp-pop-totl",
+        "population-metadata-en-pop-dnst"
+      ],
+      "ranked_documents": [
+        "population-metadata-en-pop-dnst",
+        "population-methodology-growth",
+        "population-metadata-en-pop-dnst",
+        "population-metadata-en-pop-dnst",
+        "population-metadata-sp-pop-totl"
+      ],
+      "chunks": [
+        "2676ab9df47bbf92b3e43762",
+        "ffaf3760ca8044b555cd841e",
+        "361e707bf300c5336b0840c2",
+        "c03aa2b0f782b001f6c11b5c",
+        "236c256c5ff6114483b563e7"
+      ]
+    },
+    {
+      "id": "rag-043",
+      "domain": "population",
+      "revision": "80c6966f11b02978845271fd531d97a1b9e9ccc5ee1b00bfb60905d6fbd23eae",
+      "mode": "dense",
+      "required_documents": [
+        "population-metadata-sp-pop-totl",
+        "population-metadata-en-pop-dnst"
+      ],
+      "ranked_documents": [
+        "population-metadata-en-pop-dnst",
+        "population-metadata-en-pop-dnst",
+        "population-metadata-sp-pop-totl",
+        "population-metadata-sp-pop-grow",
+        "population-methodology-growth"
+      ],
+      "chunks": [
+        "361e707bf300c5336b0840c2",
+        "c03aa2b0f782b001f6c11b5c",
+        "16385c8233637efe288548d9",
+        "de225fbcdf5efa55c04dbc52",
+        "ffaf3760ca8044b555cd841e"
+      ]
+    },
+    {
+      "id": "rag-043",
+      "domain": "population",
+      "revision": "80c6966f11b02978845271fd531d97a1b9e9ccc5ee1b00bfb60905d6fbd23eae",
+      "mode": "hybrid",
+      "required_documents": [
+        "population-metadata-sp-pop-totl",
+        "population-metadata-en-pop-dnst"
+      ],
+      "ranked_documents": [
+        "population-metadata-en-pop-dnst",
+        "population-metadata-en-pop-dnst",
+        "population-metadata-en-pop-dnst",
+        "population-methodology-growth",
+        "population-metadata-sp-pop-totl"
+      ],
+      "chunks": [
+        "2676ab9df47bbf92b3e43762",
+        "361e707bf300c5336b0840c2",
+        "c03aa2b0f782b001f6c11b5c",
+        "ffaf3760ca8044b555cd841e",
+        "16385c8233637efe288548d9"
+      ]
+    },
+    {
+      "id": "rag-043",
+      "domain": "population",
+      "revision": "80c6966f11b02978845271fd531d97a1b9e9ccc5ee1b00bfb60905d6fbd23eae",
+      "mode": "rerank",
+      "required_documents": [
+        "population-metadata-sp-pop-totl",
+        "population-metadata-en-pop-dnst"
+      ],
+      "ranked_documents": [
+        "population-metadata-en-pop-dnst",
+        "population-metadata-en-pop-dnst",
+        "population-metadata-en-pop-dnst",
+        "population-metadata-sp-pop-grow",
+        "population-methodology-growth"
+      ],
+      "chunks": [
+        "2676ab9df47bbf92b3e43762",
+        "361e707bf300c5336b0840c2",
+        "c03aa2b0f782b001f6c11b5c",
+        "de225fbcdf5efa55c04dbc52",
+        "ffaf3760ca8044b555cd841e"
+      ]
+    },
+    {
+      "id": "rag-044",
+      "domain": "population",
+      "revision": "80c6966f11b02978845271fd531d97a1b9e9ccc5ee1b00bfb60905d6fbd23eae",
+      "mode": "bm25",
+      "required_documents": [
+        "population-methodology-growth",
+        "population-metadata-sp-pop-grow"
+      ],
+      "ranked_documents": [
+        "population-methodology-growth",
+        "population-metadata-sp-pop-grow",
+        "population-metadata-sp-pop-totl",
+        "population-methodology-units",
+        "population-metadata-sp-pop-grow"
+      ],
+      "chunks": [
+        "ffaf3760ca8044b555cd841e",
+        "84aef70c47b970a8c774cb0d",
+        "6278c344792aac0c8fa193d7",
+        "58826ffcb31fffceed38b128",
+        "de225fbcdf5efa55c04dbc52"
+      ]
+    },
+    {
+      "id": "rag-044",
+      "domain": "population",
+      "revision": "80c6966f11b02978845271fd531d97a1b9e9ccc5ee1b00bfb60905d6fbd23eae",
+      "mode": "dense",
+      "required_documents": [
+        "population-methodology-growth",
+        "population-metadata-sp-pop-grow"
+      ],
+      "ranked_documents": [
+        "population-methodology-growth",
+        "population-metadata-sp-pop-totl",
+        "population-methodology-units",
+        "population-metadata-sp-pop-grow",
+        "population-metadata-sp-pop-grow"
+      ],
+      "chunks": [
+        "ffaf3760ca8044b555cd841e",
+        "16385c8233637efe288548d9",
+        "58826ffcb31fffceed38b128",
+        "de225fbcdf5efa55c04dbc52",
+        "84aef70c47b970a8c774cb0d"
+      ]
+    },
+    {
+      "id": "rag-044",
+      "domain": "population",
+      "revision": "80c6966f11b02978845271fd531d97a1b9e9ccc5ee1b00bfb60905d6fbd23eae",
+      "mode": "hybrid",
+      "required_documents": [
+        "population-methodology-growth",
+        "population-metadata-sp-pop-grow"
+      ],
+      "ranked_documents": [
+        "population-methodology-growth",
+        "population-metadata-sp-pop-grow",
+        "population-methodology-units",
+        "population-metadata-sp-pop-grow",
+        "population-metadata-sp-pop-totl"
+      ],
+      "chunks": [
+        "ffaf3760ca8044b555cd841e",
+        "84aef70c47b970a8c774cb0d",
+        "58826ffcb31fffceed38b128",
+        "de225fbcdf5efa55c04dbc52",
+        "16385c8233637efe288548d9"
+      ]
+    },
+    {
+      "id": "rag-044",
+      "domain": "population",
+      "revision": "80c6966f11b02978845271fd531d97a1b9e9ccc5ee1b00bfb60905d6fbd23eae",
+      "mode": "rerank",
+      "required_documents": [
+        "population-methodology-growth",
+        "population-metadata-sp-pop-grow"
+      ],
+      "ranked_documents": [
+        "population-methodology-growth",
+        "population-metadata-sp-pop-grow",
+        "population-methodology-units",
+        "population-metadata-sp-pop-totl",
+        "population-metadata-en-pop-dnst"
+      ],
+      "chunks": [
+        "ffaf3760ca8044b555cd841e",
+        "84aef70c47b970a8c774cb0d",
+        "58826ffcb31fffceed38b128",
+        "6278c344792aac0c8fa193d7",
+        "e3e864fc1716d1f61fa05dce"
+      ]
+    },
+    {
+      "id": "rag-057",
+      "domain": "population",
+      "revision": "0149748c7bd0baf453c58e82d062838bb07b7e0be756398b21da0d14b53b6174",
+      "mode": "bm25",
+      "required_documents": [
+        "population-audit-amber"
+      ],
+      "ranked_documents": [
+        "population-audit-amber"
+      ],
+      "chunks": [
+        "09b9f9c2e82b5751b94dfe93"
+      ]
+    },
+    {
+      "id": "rag-057",
+      "domain": "population",
+      "revision": "0149748c7bd0baf453c58e82d062838bb07b7e0be756398b21da0d14b53b6174",
+      "mode": "dense",
+      "required_documents": [
+        "population-audit-amber"
+      ],
+      "ranked_documents": [
+        "population-audit-amber",
+        "filing-microsoft-2024",
+        "filing-microsoft-2022",
+        "filing-alphabet-2024",
+        "filing-microsoft-2023"
+      ],
+      "chunks": [
+        "09b9f9c2e82b5751b94dfe93",
+        "c0bc7fd8c1d3f0b46e5cb00d",
+        "02eedabcd251d4ed8f98868d",
+        "37d4bbe8549f63aa8d0faac6",
+        "cb80a27f43fb3f66e6dce08e"
+      ]
+    },
+    {
+      "id": "rag-057",
+      "domain": "population",
+      "revision": "0149748c7bd0baf453c58e82d062838bb07b7e0be756398b21da0d14b53b6174",
+      "mode": "hybrid",
+      "required_documents": [
+        "population-audit-amber"
+      ],
+      "ranked_documents": [
+        "population-audit-amber",
+        "filing-microsoft-2024",
+        "filing-microsoft-2022",
+        "filing-alphabet-2024",
+        "filing-microsoft-2023"
+      ],
+      "chunks": [
+        "09b9f9c2e82b5751b94dfe93",
+        "c0bc7fd8c1d3f0b46e5cb00d",
+        "02eedabcd251d4ed8f98868d",
+        "37d4bbe8549f63aa8d0faac6",
+        "cb80a27f43fb3f66e6dce08e"
+      ]
+    },
+    {
+      "id": "rag-057",
+      "domain": "population",
+      "revision": "0149748c7bd0baf453c58e82d062838bb07b7e0be756398b21da0d14b53b6174",
+      "mode": "rerank",
+      "required_documents": [
+        "population-audit-amber"
+      ],
+      "ranked_documents": [
+        "population-audit-amber",
+        "filing-microsoft-2024",
+        "filing-microsoft-2022",
+        "filing-alphabet-2024",
+        "filing-microsoft-2023"
+      ],
+      "chunks": [
+        "09b9f9c2e82b5751b94dfe93",
+        "c0bc7fd8c1d3f0b46e5cb00d",
+        "02eedabcd251d4ed8f98868d",
+        "37d4bbe8549f63aa8d0faac6",
+        "cb80a27f43fb3f66e6dce08e"
+      ]
+    },
+    {
+      "id": "rag-058",
+      "domain": "population",
+      "revision": "68891e3356076df0698262d5ae49f45fdd3e0ca1e1676feaff4e974754f4117c",
+      "mode": "bm25",
+      "required_documents": [
+        "population-audit-violet"
+      ],
+      "ranked_documents": [
+        "population-audit-violet"
+      ],
+      "chunks": [
+        "3fb137a8f1f7dc3f5c7a0cc1"
+      ]
+    },
+    {
+      "id": "rag-058",
+      "domain": "population",
+      "revision": "68891e3356076df0698262d5ae49f45fdd3e0ca1e1676feaff4e974754f4117c",
+      "mode": "dense",
+      "required_documents": [
+        "population-audit-violet"
+      ],
+      "ranked_documents": [
+        "population-audit-violet",
+        "population-metadata-en-pop-dnst",
+        "filing-microsoft-2024",
+        "filing-microsoft-2023",
+        "filing-microsoft-2022"
+      ],
+      "chunks": [
+        "3fb137a8f1f7dc3f5c7a0cc1",
+        "8bc1f57ba97832d78fd10a39",
+        "c0bc7fd8c1d3f0b46e5cb00d",
+        "cb80a27f43fb3f66e6dce08e",
+        "02eedabcd251d4ed8f98868d"
+      ]
+    },
+    {
+      "id": "rag-058",
+      "domain": "population",
+      "revision": "68891e3356076df0698262d5ae49f45fdd3e0ca1e1676feaff4e974754f4117c",
+      "mode": "hybrid",
+      "required_documents": [
+        "population-audit-violet"
+      ],
+      "ranked_documents": [
+        "population-audit-violet",
+        "population-metadata-en-pop-dnst",
+        "filing-microsoft-2024",
+        "filing-microsoft-2023",
+        "filing-microsoft-2022"
+      ],
+      "chunks": [
+        "3fb137a8f1f7dc3f5c7a0cc1",
+        "8bc1f57ba97832d78fd10a39",
+        "c0bc7fd8c1d3f0b46e5cb00d",
+        "cb80a27f43fb3f66e6dce08e",
+        "02eedabcd251d4ed8f98868d"
+      ]
+    },
+    {
+      "id": "rag-058",
+      "domain": "population",
+      "revision": "68891e3356076df0698262d5ae49f45fdd3e0ca1e1676feaff4e974754f4117c",
+      "mode": "rerank",
+      "required_documents": [
+        "population-audit-violet"
+      ],
+      "ranked_documents": [
+        "population-audit-violet",
+        "population-metadata-en-pop-dnst",
+        "filing-microsoft-2024",
+        "filing-microsoft-2023",
+        "filing-microsoft-2022"
+      ],
+      "chunks": [
+        "3fb137a8f1f7dc3f5c7a0cc1",
+        "8bc1f57ba97832d78fd10a39",
+        "c0bc7fd8c1d3f0b46e5cb00d",
+        "cb80a27f43fb3f66e6dce08e",
+        "02eedabcd251d4ed8f98868d"
+      ]
+    },
+    {
+      "id": "fin-001",
+      "domain": "filings",
+      "revision": "80c6966f11b02978845271fd531d97a1b9e9ccc5ee1b00bfb60905d6fbd23eae",
+      "mode": "bm25",
+      "required_documents": [
+        "filing-apple-2024"
+      ],
+      "ranked_documents": [
+        "filing-apple-2024",
+        "filing-apple-2022",
+        "filing-apple-2023",
+        "filing-alphabet-2024",
+        "filing-microsoft-2024"
+      ],
+      "chunks": [
+        "25d50fad4a4d165d285dbcaf",
+        "635b22e0ea60a2874fc0ef05",
+        "7dc490469990d31e32786dbb",
+        "37d4bbe8549f63aa8d0faac6",
+        "c0bc7fd8c1d3f0b46e5cb00d"
+      ]
+    },
+    {
+      "id": "fin-001",
+      "domain": "filings",
+      "revision": "80c6966f11b02978845271fd531d97a1b9e9ccc5ee1b00bfb60905d6fbd23eae",
+      "mode": "dense",
+      "required_documents": [
+        "filing-apple-2024"
+      ],
+      "ranked_documents": [
+        "filing-apple-2024",
+        "filing-apple-2023",
+        "filing-apple-2022",
+        "filing-microsoft-2024",
+        "filing-microsoft-2022"
+      ],
+      "chunks": [
+        "25d50fad4a4d165d285dbcaf",
+        "7dc490469990d31e32786dbb",
+        "635b22e0ea60a2874fc0ef05",
+        "c0bc7fd8c1d3f0b46e5cb00d",
+        "02eedabcd251d4ed8f98868d"
+      ]
+    },
+    {
+      "id": "fin-001",
+      "domain": "filings",
+      "revision": "80c6966f11b02978845271fd531d97a1b9e9ccc5ee1b00bfb60905d6fbd23eae",
+      "mode": "hybrid",
+      "required_documents": [
+        "filing-apple-2024"
+      ],
+      "ranked_documents": [
+        "filing-apple-2024",
+        "filing-apple-2022",
+        "filing-apple-2023",
+        "filing-microsoft-2024",
+        "filing-alphabet-2024"
+      ],
+      "chunks": [
+        "25d50fad4a4d165d285dbcaf",
+        "635b22e0ea60a2874fc0ef05",
+        "7dc490469990d31e32786dbb",
+        "c0bc7fd8c1d3f0b46e5cb00d",
+        "37d4bbe8549f63aa8d0faac6"
+      ]
+    },
+    {
+      "id": "fin-001",
+      "domain": "filings",
+      "revision": "80c6966f11b02978845271fd531d97a1b9e9ccc5ee1b00bfb60905d6fbd23eae",
+      "mode": "rerank",
+      "required_documents": [
+        "filing-apple-2024"
+      ],
+      "ranked_documents": [
+        "filing-apple-2024",
+        "filing-apple-2022",
+        "filing-apple-2023",
+        "filing-microsoft-2024",
+        "filing-alphabet-2024"
+      ],
+      "chunks": [
+        "25d50fad4a4d165d285dbcaf",
+        "635b22e0ea60a2874fc0ef05",
+        "7dc490469990d31e32786dbb",
+        "c0bc7fd8c1d3f0b46e5cb00d",
+        "37d4bbe8549f63aa8d0faac6"
+      ]
+    },
+    {
+      "id": "fin-002",
+      "domain": "filings",
+      "revision": "80c6966f11b02978845271fd531d97a1b9e9ccc5ee1b00bfb60905d6fbd23eae",
+      "mode": "bm25",
+      "required_documents": [
+        "filing-microsoft-2023"
+      ],
+      "ranked_documents": [
+        "filing-microsoft-2023",
+        "filing-microsoft-2022",
+        "filing-microsoft-2024",
+        "filing-alphabet-2023",
+        "filing-apple-2023"
+      ],
+      "chunks": [
+        "cb80a27f43fb3f66e6dce08e",
+        "02eedabcd251d4ed8f98868d",
+        "c0bc7fd8c1d3f0b46e5cb00d",
+        "eebebaba538901bcb63f532c",
+        "7dc490469990d31e32786dbb"
+      ]
+    },
+    {
+      "id": "fin-002",
+      "domain": "filings",
+      "revision": "80c6966f11b02978845271fd531d97a1b9e9ccc5ee1b00bfb60905d6fbd23eae",
+      "mode": "dense",
+      "required_documents": [
+        "filing-microsoft-2023"
+      ],
+      "ranked_documents": [
+        "filing-microsoft-2023",
+        "filing-microsoft-2022",
+        "filing-microsoft-2024",
+        "filing-alphabet-2023",
+        "filing-apple-2023"
+      ],
+      "chunks": [
+        "cb80a27f43fb3f66e6dce08e",
+        "02eedabcd251d4ed8f98868d",
+        "c0bc7fd8c1d3f0b46e5cb00d",
+        "eebebaba538901bcb63f532c",
+        "7dc490469990d31e32786dbb"
+      ]
+    },
+    {
+      "id": "fin-002",
+      "domain": "filings",
+      "revision": "80c6966f11b02978845271fd531d97a1b9e9ccc5ee1b00bfb60905d6fbd23eae",
+      "mode": "hybrid",
+      "required_documents": [
+        "filing-microsoft-2023"
+      ],
+      "ranked_documents": [
+        "filing-microsoft-2023",
+        "filing-microsoft-2022",
+        "filing-microsoft-2024",
+        "filing-alphabet-2023",
+        "filing-apple-2023"
+      ],
+      "chunks": [
+        "cb80a27f43fb3f66e6dce08e",
+        "02eedabcd251d4ed8f98868d",
+        "c0bc7fd8c1d3f0b46e5cb00d",
+        "eebebaba538901bcb63f532c",
+        "7dc490469990d31e32786dbb"
+      ]
+    },
+    {
+      "id": "fin-002",
+      "domain": "filings",
+      "revision": "80c6966f11b02978845271fd531d97a1b9e9ccc5ee1b00bfb60905d6fbd23eae",
+      "mode": "rerank",
+      "required_documents": [
+        "filing-microsoft-2023"
+      ],
+      "ranked_documents": [
+        "filing-microsoft-2023",
+        "filing-microsoft-2022",
+        "filing-microsoft-2024",
+        "filing-alphabet-2023",
+        "filing-apple-2023"
+      ],
+      "chunks": [
+        "cb80a27f43fb3f66e6dce08e",
+        "02eedabcd251d4ed8f98868d",
+        "c0bc7fd8c1d3f0b46e5cb00d",
+        "eebebaba538901bcb63f532c",
+        "7dc490469990d31e32786dbb"
+      ]
+    },
+    {
+      "id": "fin-003",
+      "domain": "filings",
+      "revision": "80c6966f11b02978845271fd531d97a1b9e9ccc5ee1b00bfb60905d6fbd23eae",
+      "mode": "bm25",
+      "required_documents": [
+        "filing-alphabet-2022"
+      ],
+      "ranked_documents": [
+        "filing-alphabet-2022",
+        "filing-alphabet-2024",
+        "filing-alphabet-2023",
+        "filing-microsoft-2022",
+        "filing-apple-2022"
+      ],
+      "chunks": [
+        "c7a297e1dc84cbdb7f3b7ebd",
+        "37d4bbe8549f63aa8d0faac6",
+        "eebebaba538901bcb63f532c",
+        "02eedabcd251d4ed8f98868d",
+        "635b22e0ea60a2874fc0ef05"
+      ]
+    },
+    {
+      "id": "fin-003",
+      "domain": "filings",
+      "revision": "80c6966f11b02978845271fd531d97a1b9e9ccc5ee1b00bfb60905d6fbd23eae",
+      "mode": "dense",
+      "required_documents": [
+        "filing-alphabet-2022"
+      ],
+      "ranked_documents": [
+        "filing-alphabet-2022",
+        "filing-alphabet-2023",
+        "filing-alphabet-2024",
+        "filing-apple-2022",
+        "filing-apple-2023"
+      ],
+      "chunks": [
+        "c7a297e1dc84cbdb7f3b7ebd",
+        "eebebaba538901bcb63f532c",
+        "37d4bbe8549f63aa8d0faac6",
+        "635b22e0ea60a2874fc0ef05",
+        "7dc490469990d31e32786dbb"
+      ]
+    },
+    {
+      "id": "fin-003",
+      "domain": "filings",
+      "revision": "80c6966f11b02978845271fd531d97a1b9e9ccc5ee1b00bfb60905d6fbd23eae",
+      "mode": "hybrid",
+      "required_documents": [
+        "filing-alphabet-2022"
+      ],
+      "ranked_documents": [
+        "filing-alphabet-2022",
+        "filing-alphabet-2024",
+        "filing-alphabet-2023",
+        "filing-apple-2022",
+        "filing-microsoft-2022"
+      ],
+      "chunks": [
+        "c7a297e1dc84cbdb7f3b7ebd",
+        "37d4bbe8549f63aa8d0faac6",
+        "eebebaba538901bcb63f532c",
+        "635b22e0ea60a2874fc0ef05",
+        "02eedabcd251d4ed8f98868d"
+      ]
+    },
+    {
+      "id": "fin-003",
+      "domain": "filings",
+      "revision": "80c6966f11b02978845271fd531d97a1b9e9ccc5ee1b00bfb60905d6fbd23eae",
+      "mode": "rerank",
+      "required_documents": [
+        "filing-alphabet-2022"
+      ],
+      "ranked_documents": [
+        "filing-alphabet-2022",
+        "filing-alphabet-2024",
+        "filing-alphabet-2023",
+        "filing-apple-2022",
+        "filing-microsoft-2022"
+      ],
+      "chunks": [
+        "c7a297e1dc84cbdb7f3b7ebd",
+        "37d4bbe8549f63aa8d0faac6",
+        "eebebaba538901bcb63f532c",
+        "635b22e0ea60a2874fc0ef05",
+        "02eedabcd251d4ed8f98868d"
+      ]
+    },
+    {
+      "id": "fin-004",
+      "domain": "filings",
+      "revision": "80c6966f11b02978845271fd531d97a1b9e9ccc5ee1b00bfb60905d6fbd23eae",
+      "mode": "bm25",
+      "required_documents": [
+        "filing-microsoft-2024"
+      ],
+      "ranked_documents": [
+        "filing-microsoft-2024",
+        "filing-microsoft-2022",
+        "filing-microsoft-2023",
+        "filing-alphabet-2024",
+        "filing-apple-2024"
+      ],
+      "chunks": [
+        "c0bc7fd8c1d3f0b46e5cb00d",
+        "02eedabcd251d4ed8f98868d",
+        "cb80a27f43fb3f66e6dce08e",
+        "37d4bbe8549f63aa8d0faac6",
+        "25d50fad4a4d165d285dbcaf"
+      ]
+    },
+    {
+      "id": "fin-004",
+      "domain": "filings",
+      "revision": "80c6966f11b02978845271fd531d97a1b9e9ccc5ee1b00bfb60905d6fbd23eae",
+      "mode": "dense",
+      "required_documents": [
+        "filing-microsoft-2024"
+      ],
+      "ranked_documents": [
+        "filing-microsoft-2024",
+        "filing-microsoft-2023",
+        "filing-microsoft-2022",
+        "filing-apple-2024",
+        "filing-apple-2023"
+      ],
+      "chunks": [
+        "c0bc7fd8c1d3f0b46e5cb00d",
+        "cb80a27f43fb3f66e6dce08e",
+        "02eedabcd251d4ed8f98868d",
+        "25d50fad4a4d165d285dbcaf",
+        "7dc490469990d31e32786dbb"
+      ]
+    },
+    {
+      "id": "fin-004",
+      "domain": "filings",
+      "revision": "80c6966f11b02978845271fd531d97a1b9e9ccc5ee1b00bfb60905d6fbd23eae",
+      "mode": "hybrid",
+      "required_documents": [
+        "filing-microsoft-2024"
+      ],
+      "ranked_documents": [
+        "filing-microsoft-2024",
+        "filing-microsoft-2022",
+        "filing-microsoft-2023",
+        "filing-apple-2024",
+        "filing-alphabet-2024"
+      ],
+      "chunks": [
+        "c0bc7fd8c1d3f0b46e5cb00d",
+        "02eedabcd251d4ed8f98868d",
+        "cb80a27f43fb3f66e6dce08e",
+        "25d50fad4a4d165d285dbcaf",
+        "37d4bbe8549f63aa8d0faac6"
+      ]
+    },
+    {
+      "id": "fin-004",
+      "domain": "filings",
+      "revision": "80c6966f11b02978845271fd531d97a1b9e9ccc5ee1b00bfb60905d6fbd23eae",
+      "mode": "rerank",
+      "required_documents": [
+        "filing-microsoft-2024"
+      ],
+      "ranked_documents": [
+        "filing-microsoft-2024",
+        "filing-microsoft-2022",
+        "filing-microsoft-2023",
+        "filing-apple-2024",
+        "filing-alphabet-2024"
+      ],
+      "chunks": [
+        "c0bc7fd8c1d3f0b46e5cb00d",
+        "02eedabcd251d4ed8f98868d",
+        "cb80a27f43fb3f66e6dce08e",
+        "25d50fad4a4d165d285dbcaf",
+        "37d4bbe8549f63aa8d0faac6"
+      ]
+    },
+    {
+      "id": "fin-005",
+      "domain": "filings",
+      "revision": "80c6966f11b02978845271fd531d97a1b9e9ccc5ee1b00bfb60905d6fbd23eae",
+      "mode": "bm25",
+      "required_documents": [
+        "filing-alphabet-2024"
+      ],
+      "ranked_documents": [
+        "filing-alphabet-2024",
+        "filing-apple-2024",
+        "filing-alphabet-2022",
+        "filing-alphabet-2023",
+        "filing-microsoft-2024"
+      ],
+      "chunks": [
+        "37d4bbe8549f63aa8d0faac6",
+        "25d50fad4a4d165d285dbcaf",
+        "c7a297e1dc84cbdb7f3b7ebd",
+        "eebebaba538901bcb63f532c",
+        "c0bc7fd8c1d3f0b46e5cb00d"
+      ]
+    },
+    {
+      "id": "fin-005",
+      "domain": "filings",
+      "revision": "80c6966f11b02978845271fd531d97a1b9e9ccc5ee1b00bfb60905d6fbd23eae",
+      "mode": "dense",
+      "required_documents": [
+        "filing-alphabet-2024"
+      ],
+      "ranked_documents": [
+        "filing-alphabet-2024",
+        "filing-alphabet-2023",
+        "filing-alphabet-2022",
+        "filing-microsoft-2024",
+        "filing-microsoft-2023"
+      ],
+      "chunks": [
+        "37d4bbe8549f63aa8d0faac6",
+        "eebebaba538901bcb63f532c",
+        "c7a297e1dc84cbdb7f3b7ebd",
+        "c0bc7fd8c1d3f0b46e5cb00d",
+        "cb80a27f43fb3f66e6dce08e"
+      ]
+    },
+    {
+      "id": "fin-005",
+      "domain": "filings",
+      "revision": "80c6966f11b02978845271fd531d97a1b9e9ccc5ee1b00bfb60905d6fbd23eae",
+      "mode": "hybrid",
+      "required_documents": [
+        "filing-alphabet-2024"
+      ],
+      "ranked_documents": [
+        "filing-alphabet-2024",
+        "filing-alphabet-2023",
+        "filing-alphabet-2022",
+        "filing-apple-2024",
+        "filing-microsoft-2024"
+      ],
+      "chunks": [
+        "37d4bbe8549f63aa8d0faac6",
+        "eebebaba538901bcb63f532c",
+        "c7a297e1dc84cbdb7f3b7ebd",
+        "25d50fad4a4d165d285dbcaf",
+        "c0bc7fd8c1d3f0b46e5cb00d"
+      ]
+    },
+    {
+      "id": "fin-005",
+      "domain": "filings",
+      "revision": "80c6966f11b02978845271fd531d97a1b9e9ccc5ee1b00bfb60905d6fbd23eae",
+      "mode": "rerank",
+      "required_documents": [
+        "filing-alphabet-2024"
+      ],
+      "ranked_documents": [
+        "filing-alphabet-2024",
+        "filing-alphabet-2023",
+        "filing-alphabet-2022",
+        "filing-apple-2024",
+        "filing-microsoft-2024"
+      ],
+      "chunks": [
+        "37d4bbe8549f63aa8d0faac6",
+        "eebebaba538901bcb63f532c",
+        "c7a297e1dc84cbdb7f3b7ebd",
+        "25d50fad4a4d165d285dbcaf",
+        "c0bc7fd8c1d3f0b46e5cb00d"
+      ]
+    },
+    {
+      "id": "fin-006",
+      "domain": "filings",
+      "revision": "80c6966f11b02978845271fd531d97a1b9e9ccc5ee1b00bfb60905d6fbd23eae",
+      "mode": "bm25",
+      "required_documents": [
+        "filing-apple-2022"
+      ],
+      "ranked_documents": [
+        "filing-apple-2022",
+        "filing-microsoft-2022",
+        "filing-alphabet-2022",
+        "filing-apple-2024",
+        "filing-apple-2023"
+      ],
+      "chunks": [
+        "635b22e0ea60a2874fc0ef05",
+        "02eedabcd251d4ed8f98868d",
+        "c7a297e1dc84cbdb7f3b7ebd",
+        "25d50fad4a4d165d285dbcaf",
+        "7dc490469990d31e32786dbb"
+      ]
+    },
+    {
+      "id": "fin-006",
+      "domain": "filings",
+      "revision": "80c6966f11b02978845271fd531d97a1b9e9ccc5ee1b00bfb60905d6fbd23eae",
+      "mode": "dense",
+      "required_documents": [
+        "filing-apple-2022"
+      ],
+      "ranked_documents": [
+        "filing-apple-2023",
+        "filing-apple-2022",
+        "filing-apple-2024",
+        "filing-alphabet-2022",
+        "filing-alphabet-2023"
+      ],
+      "chunks": [
+        "7dc490469990d31e32786dbb",
+        "635b22e0ea60a2874fc0ef05",
+        "25d50fad4a4d165d285dbcaf",
+        "c7a297e1dc84cbdb7f3b7ebd",
+        "eebebaba538901bcb63f532c"
+      ]
+    },
+    {
+      "id": "fin-006",
+      "domain": "filings",
+      "revision": "80c6966f11b02978845271fd531d97a1b9e9ccc5ee1b00bfb60905d6fbd23eae",
+      "mode": "hybrid",
+      "required_documents": [
+        "filing-apple-2022"
+      ],
+      "ranked_documents": [
+        "filing-apple-2022",
+        "filing-apple-2023",
+        "filing-apple-2024",
+        "filing-alphabet-2022",
+        "filing-microsoft-2022"
+      ],
+      "chunks": [
+        "635b22e0ea60a2874fc0ef05",
+        "7dc490469990d31e32786dbb",
+        "25d50fad4a4d165d285dbcaf",
+        "c7a297e1dc84cbdb7f3b7ebd",
+        "02eedabcd251d4ed8f98868d"
+      ]
+    },
+    {
+      "id": "fin-006",
+      "domain": "filings",
+      "revision": "80c6966f11b02978845271fd531d97a1b9e9ccc5ee1b00bfb60905d6fbd23eae",
+      "mode": "rerank",
+      "required_documents": [
+        "filing-apple-2022"
+      ],
+      "ranked_documents": [
+        "filing-apple-2022",
+        "filing-apple-2023",
+        "filing-apple-2024",
+        "filing-alphabet-2022",
+        "filing-microsoft-2022"
+      ],
+      "chunks": [
+        "635b22e0ea60a2874fc0ef05",
+        "7dc490469990d31e32786dbb",
+        "25d50fad4a4d165d285dbcaf",
+        "c7a297e1dc84cbdb7f3b7ebd",
+        "02eedabcd251d4ed8f98868d"
+      ]
+    },
+    {
+      "id": "fin-007",
+      "domain": "filings",
+      "revision": "80c6966f11b02978845271fd531d97a1b9e9ccc5ee1b00bfb60905d6fbd23eae",
+      "mode": "bm25",
+      "required_documents": [
+        "filing-alphabet-2023"
+      ],
+      "ranked_documents": [
+        "filing-alphabet-2023",
+        "filing-alphabet-2024",
+        "filing-alphabet-2022",
+        "filing-microsoft-2023",
+        "filing-apple-2023"
+      ],
+      "chunks": [
+        "eebebaba538901bcb63f532c",
+        "37d4bbe8549f63aa8d0faac6",
+        "c7a297e1dc84cbdb7f3b7ebd",
+        "cb80a27f43fb3f66e6dce08e",
+        "7dc490469990d31e32786dbb"
+      ]
+    },
+    {
+      "id": "fin-007",
+      "domain": "filings",
+      "revision": "80c6966f11b02978845271fd531d97a1b9e9ccc5ee1b00bfb60905d6fbd23eae",
+      "mode": "dense",
+      "required_documents": [
+        "filing-alphabet-2023"
+      ],
+      "ranked_documents": [
+        "filing-alphabet-2023",
+        "filing-alphabet-2022",
+        "filing-alphabet-2024",
+        "filing-apple-2023",
+        "filing-microsoft-2023"
+      ],
+      "chunks": [
+        "eebebaba538901bcb63f532c",
+        "c7a297e1dc84cbdb7f3b7ebd",
+        "37d4bbe8549f63aa8d0faac6",
+        "7dc490469990d31e32786dbb",
+        "cb80a27f43fb3f66e6dce08e"
+      ]
+    },
+    {
+      "id": "fin-007",
+      "domain": "filings",
+      "revision": "80c6966f11b02978845271fd531d97a1b9e9ccc5ee1b00bfb60905d6fbd23eae",
+      "mode": "hybrid",
+      "required_documents": [
+        "filing-alphabet-2023"
+      ],
+      "ranked_documents": [
+        "filing-alphabet-2023",
+        "filing-alphabet-2024",
+        "filing-alphabet-2022",
+        "filing-apple-2023",
+        "filing-microsoft-2023"
+      ],
+      "chunks": [
+        "eebebaba538901bcb63f532c",
+        "37d4bbe8549f63aa8d0faac6",
+        "c7a297e1dc84cbdb7f3b7ebd",
+        "7dc490469990d31e32786dbb",
+        "cb80a27f43fb3f66e6dce08e"
+      ]
+    },
+    {
+      "id": "fin-007",
+      "domain": "filings",
+      "revision": "80c6966f11b02978845271fd531d97a1b9e9ccc5ee1b00bfb60905d6fbd23eae",
+      "mode": "rerank",
+      "required_documents": [
+        "filing-alphabet-2023"
+      ],
+      "ranked_documents": [
+        "filing-alphabet-2023",
+        "filing-alphabet-2024",
+        "filing-alphabet-2022",
+        "filing-microsoft-2023",
+        "filing-apple-2023"
+      ],
+      "chunks": [
+        "eebebaba538901bcb63f532c",
+        "37d4bbe8549f63aa8d0faac6",
+        "c7a297e1dc84cbdb7f3b7ebd",
+        "cb80a27f43fb3f66e6dce08e",
+        "7dc490469990d31e32786dbb"
+      ]
+    },
+    {
+      "id": "fin-008",
+      "domain": "filings",
+      "revision": "80c6966f11b02978845271fd531d97a1b9e9ccc5ee1b00bfb60905d6fbd23eae",
+      "mode": "bm25",
+      "required_documents": [
+        "filing-microsoft-2022"
+      ],
+      "ranked_documents": [
+        "filing-microsoft-2022",
+        "filing-microsoft-2024",
+        "filing-microsoft-2023",
+        "filing-alphabet-2022",
+        "filing-apple-2022"
+      ],
+      "chunks": [
+        "02eedabcd251d4ed8f98868d",
+        "c0bc7fd8c1d3f0b46e5cb00d",
+        "cb80a27f43fb3f66e6dce08e",
+        "c7a297e1dc84cbdb7f3b7ebd",
+        "635b22e0ea60a2874fc0ef05"
+      ]
+    },
+    {
+      "id": "fin-008",
+      "domain": "filings",
+      "revision": "80c6966f11b02978845271fd531d97a1b9e9ccc5ee1b00bfb60905d6fbd23eae",
+      "mode": "dense",
+      "required_documents": [
+        "filing-microsoft-2022"
+      ],
+      "ranked_documents": [
+        "filing-microsoft-2022",
+        "filing-microsoft-2023",
+        "filing-microsoft-2024",
+        "filing-alphabet-2022",
+        "filing-alphabet-2023"
+      ],
+      "chunks": [
+        "02eedabcd251d4ed8f98868d",
+        "cb80a27f43fb3f66e6dce08e",
+        "c0bc7fd8c1d3f0b46e5cb00d",
+        "c7a297e1dc84cbdb7f3b7ebd",
+        "eebebaba538901bcb63f532c"
+      ]
+    },
+    {
+      "id": "fin-008",
+      "domain": "filings",
+      "revision": "80c6966f11b02978845271fd531d97a1b9e9ccc5ee1b00bfb60905d6fbd23eae",
+      "mode": "hybrid",
+      "required_documents": [
+        "filing-microsoft-2022"
+      ],
+      "ranked_documents": [
+        "filing-microsoft-2022",
+        "filing-microsoft-2024",
+        "filing-microsoft-2023",
+        "filing-alphabet-2022",
+        "filing-apple-2022"
+      ],
+      "chunks": [
+        "02eedabcd251d4ed8f98868d",
+        "c0bc7fd8c1d3f0b46e5cb00d",
+        "cb80a27f43fb3f66e6dce08e",
+        "c7a297e1dc84cbdb7f3b7ebd",
+        "635b22e0ea60a2874fc0ef05"
+      ]
+    },
+    {
+      "id": "fin-008",
+      "domain": "filings",
+      "revision": "80c6966f11b02978845271fd531d97a1b9e9ccc5ee1b00bfb60905d6fbd23eae",
+      "mode": "rerank",
+      "required_documents": [
+        "filing-microsoft-2022"
+      ],
+      "ranked_documents": [
+        "filing-microsoft-2022",
+        "filing-microsoft-2024",
+        "filing-microsoft-2023",
+        "filing-alphabet-2022",
+        "filing-apple-2022"
+      ],
+      "chunks": [
+        "02eedabcd251d4ed8f98868d",
+        "c0bc7fd8c1d3f0b46e5cb00d",
+        "cb80a27f43fb3f66e6dce08e",
+        "c7a297e1dc84cbdb7f3b7ebd",
+        "635b22e0ea60a2874fc0ef05"
+      ]
+    },
+    {
+      "id": "fin-009",
+      "domain": "filings",
+      "revision": "80c6966f11b02978845271fd531d97a1b9e9ccc5ee1b00bfb60905d6fbd23eae",
+      "mode": "bm25",
+      "required_documents": [
+        "filing-apple-2023"
+      ],
+      "ranked_documents": [
+        "filing-apple-2023",
+        "filing-microsoft-2023",
+        "filing-alphabet-2023",
+        "filing-apple-2024",
+        "filing-apple-2022"
+      ],
+      "chunks": [
+        "7dc490469990d31e32786dbb",
+        "cb80a27f43fb3f66e6dce08e",
+        "eebebaba538901bcb63f532c",
+        "25d50fad4a4d165d285dbcaf",
+        "635b22e0ea60a2874fc0ef05"
+      ]
+    },
+    {
+      "id": "fin-009",
+      "domain": "filings",
+      "revision": "80c6966f11b02978845271fd531d97a1b9e9ccc5ee1b00bfb60905d6fbd23eae",
+      "mode": "dense",
+      "required_documents": [
+        "filing-apple-2023"
+      ],
+      "ranked_documents": [
+        "filing-apple-2023",
+        "filing-apple-2024",
+        "filing-apple-2022",
+        "filing-microsoft-2023",
+        "filing-microsoft-2024"
+      ],
+      "chunks": [
+        "7dc490469990d31e32786dbb",
+        "25d50fad4a4d165d285dbcaf",
+        "635b22e0ea60a2874fc0ef05",
+        "cb80a27f43fb3f66e6dce08e",
+        "c0bc7fd8c1d3f0b46e5cb00d"
+      ]
+    },
+    {
+      "id": "fin-009",
+      "domain": "filings",
+      "revision": "80c6966f11b02978845271fd531d97a1b9e9ccc5ee1b00bfb60905d6fbd23eae",
+      "mode": "hybrid",
+      "required_documents": [
+        "filing-apple-2023"
+      ],
+      "ranked_documents": [
+        "filing-apple-2023",
+        "filing-apple-2024",
+        "filing-microsoft-2023",
+        "filing-apple-2022",
+        "filing-alphabet-2023"
+      ],
+      "chunks": [
+        "7dc490469990d31e32786dbb",
+        "25d50fad4a4d165d285dbcaf",
+        "cb80a27f43fb3f66e6dce08e",
+        "635b22e0ea60a2874fc0ef05",
+        "eebebaba538901bcb63f532c"
+      ]
+    },
+    {
+      "id": "fin-009",
+      "domain": "filings",
+      "revision": "80c6966f11b02978845271fd531d97a1b9e9ccc5ee1b00bfb60905d6fbd23eae",
+      "mode": "rerank",
+      "required_documents": [
+        "filing-apple-2023"
+      ],
+      "ranked_documents": [
+        "filing-apple-2023",
+        "filing-apple-2024",
+        "filing-microsoft-2023",
+        "filing-apple-2022",
+        "filing-alphabet-2023"
+      ],
+      "chunks": [
+        "7dc490469990d31e32786dbb",
+        "25d50fad4a4d165d285dbcaf",
+        "cb80a27f43fb3f66e6dce08e",
+        "635b22e0ea60a2874fc0ef05",
+        "eebebaba538901bcb63f532c"
+      ]
+    },
+    {
+      "id": "fin-010",
+      "domain": "filings",
+      "revision": "80c6966f11b02978845271fd531d97a1b9e9ccc5ee1b00bfb60905d6fbd23eae",
+      "mode": "bm25",
+      "required_documents": [
+        "filing-alphabet-2024",
+        "filing-microsoft-2024"
+      ],
+      "ranked_documents": [
+        "filing-alphabet-2024",
+        "filing-microsoft-2024",
+        "filing-microsoft-2022",
+        "filing-alphabet-2022",
+        "filing-microsoft-2023"
+      ],
+      "chunks": [
+        "37d4bbe8549f63aa8d0faac6",
+        "c0bc7fd8c1d3f0b46e5cb00d",
+        "02eedabcd251d4ed8f98868d",
+        "c7a297e1dc84cbdb7f3b7ebd",
+        "cb80a27f43fb3f66e6dce08e"
+      ]
+    },
+    {
+      "id": "fin-010",
+      "domain": "filings",
+      "revision": "80c6966f11b02978845271fd531d97a1b9e9ccc5ee1b00bfb60905d6fbd23eae",
+      "mode": "dense",
+      "required_documents": [
+        "filing-alphabet-2024",
+        "filing-microsoft-2024"
+      ],
+      "ranked_documents": [
+        "filing-microsoft-2024",
+        "filing-alphabet-2023",
+        "filing-alphabet-2022",
+        "filing-microsoft-2022",
+        "filing-microsoft-2023"
+      ],
+      "chunks": [
+        "c0bc7fd8c1d3f0b46e5cb00d",
+        "eebebaba538901bcb63f532c",
+        "c7a297e1dc84cbdb7f3b7ebd",
+        "02eedabcd251d4ed8f98868d",
+        "cb80a27f43fb3f66e6dce08e"
+      ]
+    },
+    {
+      "id": "fin-010",
+      "domain": "filings",
+      "revision": "80c6966f11b02978845271fd531d97a1b9e9ccc5ee1b00bfb60905d6fbd23eae",
+      "mode": "hybrid",
+      "required_documents": [
+        "filing-alphabet-2024",
+        "filing-microsoft-2024"
+      ],
+      "ranked_documents": [
+        "filing-alphabet-2024",
+        "filing-microsoft-2024",
+        "filing-microsoft-2022",
+        "filing-alphabet-2022",
+        "filing-alphabet-2023"
+      ],
+      "chunks": [
+        "37d4bbe8549f63aa8d0faac6",
+        "c0bc7fd8c1d3f0b46e5cb00d",
+        "02eedabcd251d4ed8f98868d",
+        "c7a297e1dc84cbdb7f3b7ebd",
+        "eebebaba538901bcb63f532c"
+      ]
+    },
+    {
+      "id": "fin-010",
+      "domain": "filings",
+      "revision": "80c6966f11b02978845271fd531d97a1b9e9ccc5ee1b00bfb60905d6fbd23eae",
+      "mode": "rerank",
+      "required_documents": [
+        "filing-alphabet-2024",
+        "filing-microsoft-2024"
+      ],
+      "ranked_documents": [
+        "filing-alphabet-2024",
+        "filing-microsoft-2024",
+        "filing-microsoft-2022",
+        "filing-alphabet-2022",
+        "filing-alphabet-2023"
+      ],
+      "chunks": [
+        "37d4bbe8549f63aa8d0faac6",
+        "c0bc7fd8c1d3f0b46e5cb00d",
+        "02eedabcd251d4ed8f98868d",
+        "c7a297e1dc84cbdb7f3b7ebd",
+        "eebebaba538901bcb63f532c"
+      ]
+    },
+    {
+      "id": "fin-011",
+      "domain": "filings",
+      "revision": "80c6966f11b02978845271fd531d97a1b9e9ccc5ee1b00bfb60905d6fbd23eae",
+      "mode": "bm25",
+      "required_documents": [
+        "filing-apple-2022",
+        "filing-apple-2023"
+      ],
+      "ranked_documents": [
+        "filing-apple-2022",
+        "filing-apple-2023",
+        "filing-microsoft-2022",
+        "filing-alphabet-2022",
+        "filing-microsoft-2023"
+      ],
+      "chunks": [
+        "635b22e0ea60a2874fc0ef05",
+        "7dc490469990d31e32786dbb",
+        "02eedabcd251d4ed8f98868d",
+        "c7a297e1dc84cbdb7f3b7ebd",
+        "cb80a27f43fb3f66e6dce08e"
+      ]
+    },
+    {
+      "id": "fin-011",
+      "domain": "filings",
+      "revision": "80c6966f11b02978845271fd531d97a1b9e9ccc5ee1b00bfb60905d6fbd23eae",
+      "mode": "dense",
+      "required_documents": [
+        "filing-apple-2022",
+        "filing-apple-2023"
+      ],
+      "ranked_documents": [
+        "filing-apple-2023",
+        "filing-apple-2022",
+        "filing-apple-2024",
+        "filing-alphabet-2022",
+        "filing-alphabet-2023"
+      ],
+      "chunks": [
+        "7dc490469990d31e32786dbb",
+        "635b22e0ea60a2874fc0ef05",
+        "25d50fad4a4d165d285dbcaf",
+        "c7a297e1dc84cbdb7f3b7ebd",
+        "eebebaba538901bcb63f532c"
+      ]
+    },
+    {
+      "id": "fin-011",
+      "domain": "filings",
+      "revision": "80c6966f11b02978845271fd531d97a1b9e9ccc5ee1b00bfb60905d6fbd23eae",
+      "mode": "hybrid",
+      "required_documents": [
+        "filing-apple-2022",
+        "filing-apple-2023"
+      ],
+      "ranked_documents": [
+        "filing-apple-2022",
+        "filing-apple-2023",
+        "filing-alphabet-2022",
+        "filing-microsoft-2022",
+        "filing-apple-2024"
+      ],
+      "chunks": [
+        "635b22e0ea60a2874fc0ef05",
+        "7dc490469990d31e32786dbb",
+        "c7a297e1dc84cbdb7f3b7ebd",
+        "02eedabcd251d4ed8f98868d",
+        "25d50fad4a4d165d285dbcaf"
+      ]
+    },
+    {
+      "id": "fin-011",
+      "domain": "filings",
+      "revision": "80c6966f11b02978845271fd531d97a1b9e9ccc5ee1b00bfb60905d6fbd23eae",
+      "mode": "rerank",
+      "required_documents": [
+        "filing-apple-2022",
+        "filing-apple-2023"
+      ],
+      "ranked_documents": [
+        "filing-apple-2022",
+        "filing-apple-2023",
+        "filing-apple-2024",
+        "filing-alphabet-2022",
+        "filing-microsoft-2022"
+      ],
+      "chunks": [
+        "635b22e0ea60a2874fc0ef05",
+        "7dc490469990d31e32786dbb",
+        "25d50fad4a4d165d285dbcaf",
+        "c7a297e1dc84cbdb7f3b7ebd",
+        "02eedabcd251d4ed8f98868d"
+      ]
+    },
+    {
+      "id": "fin-012",
+      "domain": "filings",
+      "revision": "80c6966f11b02978845271fd531d97a1b9e9ccc5ee1b00bfb60905d6fbd23eae",
+      "mode": "bm25",
+      "required_documents": [
+        "filing-microsoft-2022",
+        "filing-microsoft-2023",
+        "filing-microsoft-2024"
+      ],
+      "ranked_documents": [
+        "filing-microsoft-2022",
+        "filing-microsoft-2024",
+        "filing-microsoft-2023",
+        "filing-apple-2024",
+        "filing-apple-2022"
+      ],
+      "chunks": [
+        "02eedabcd251d4ed8f98868d",
+        "c0bc7fd8c1d3f0b46e5cb00d",
+        "cb80a27f43fb3f66e6dce08e",
+        "25d50fad4a4d165d285dbcaf",
+        "635b22e0ea60a2874fc0ef05"
+      ]
+    },
+    {
+      "id": "fin-012",
+      "domain": "filings",
+      "revision": "80c6966f11b02978845271fd531d97a1b9e9ccc5ee1b00bfb60905d6fbd23eae",
+      "mode": "dense",
+      "required_documents": [
+        "filing-microsoft-2022",
+        "filing-microsoft-2023",
+        "filing-microsoft-2024"
+      ],
+      "ranked_documents": [
+        "filing-microsoft-2023",
+        "filing-microsoft-2024",
+        "filing-microsoft-2022",
+        "filing-alphabet-2024",
+        "filing-apple-2024"
+      ],
+      "chunks": [
+        "cb80a27f43fb3f66e6dce08e",
+        "c0bc7fd8c1d3f0b46e5cb00d",
+        "02eedabcd251d4ed8f98868d",
+        "37d4bbe8549f63aa8d0faac6",
+        "25d50fad4a4d165d285dbcaf"
+      ]
+    },
+    {
+      "id": "fin-012",
+      "domain": "filings",
+      "revision": "80c6966f11b02978845271fd531d97a1b9e9ccc5ee1b00bfb60905d6fbd23eae",
+      "mode": "hybrid",
+      "required_documents": [
+        "filing-microsoft-2022",
+        "filing-microsoft-2023",
+        "filing-microsoft-2024"
+      ],
+      "ranked_documents": [
+        "filing-microsoft-2022",
+        "filing-microsoft-2023",
+        "filing-microsoft-2024",
+        "filing-apple-2024",
+        "filing-alphabet-2024"
+      ],
+      "chunks": [
+        "02eedabcd251d4ed8f98868d",
+        "cb80a27f43fb3f66e6dce08e",
+        "c0bc7fd8c1d3f0b46e5cb00d",
+        "25d50fad4a4d165d285dbcaf",
+        "37d4bbe8549f63aa8d0faac6"
+      ]
+    },
+    {
+      "id": "fin-012",
+      "domain": "filings",
+      "revision": "80c6966f11b02978845271fd531d97a1b9e9ccc5ee1b00bfb60905d6fbd23eae",
+      "mode": "rerank",
+      "required_documents": [
+        "filing-microsoft-2022",
+        "filing-microsoft-2023",
+        "filing-microsoft-2024"
+      ],
+      "ranked_documents": [
+        "filing-microsoft-2022",
+        "filing-microsoft-2023",
+        "filing-microsoft-2024",
+        "filing-apple-2024",
+        "filing-alphabet-2024"
+      ],
+      "chunks": [
+        "02eedabcd251d4ed8f98868d",
+        "cb80a27f43fb3f66e6dce08e",
+        "c0bc7fd8c1d3f0b46e5cb00d",
+        "25d50fad4a4d165d285dbcaf",
+        "37d4bbe8549f63aa8d0faac6"
+      ]
+    }
+  ],
+  "versions": {
+    "sentence-transformers": "6.3.0",
+    "numpy": "2.5.5",
+    "torch": "2.16.0"
+  }
+}

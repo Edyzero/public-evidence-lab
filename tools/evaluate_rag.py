@@ -81,7 +81,9 @@ def main():
     parser.add_argument("--model-config", type=Path, required=True)
     parser.add_argument("--semantic-directory", type=Path)
     parser.add_argument("--semantic-ledger", type=Path)
-    parser.add_argument("--retrieval", choices=["bm25", "dense", "hybrid"], default="bm25")
+    parser.add_argument(
+        "--retrieval", choices=["bm25", "dense", "hybrid", "rerank"], default="bm25"
+    )
     source = parser.add_mutually_exclusive_group()
     source.add_argument("--split", choices=["development", "heldout", "all"])
     source.add_argument("--external-frozen", type=Path)

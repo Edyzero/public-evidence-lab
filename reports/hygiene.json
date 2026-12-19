@@ -1,6 +1,6 @@
 {
   "status": "PASS",
-  "files_scanned": 189,
+  "files_scanned": 199,
   "scope": "explicit generated project release allowlist only",
   "limits": "Heuristics cannot certify absence of secrets, private concepts, vulnerabilities or legal issues.",
   "findings": []
