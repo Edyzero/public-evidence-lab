@@ -2,28 +2,30 @@
 
 [Documentation index](index.md) · [Third-party notices](../THIRD_PARTY_NOTICES.md)
 
-This repository was written from public principles and original fictional examples. ChatGPT
-Astra is the authoring-assistant attribution, not a runtime checkpoint. No employer/private
-repository or file was used as source material. The pasted task was read only as instructions.
+This repository uses public data and original fictional examples. No employer or private
+material was used. ChatGPT assisted with development and is not part of the running application.
+
+The [MIT license](../LICENSE) covers the code and project documentation. Original fixture data
+is dedicated separately under [CC0-1.0](../LICENSE-FIXTURES). Third-party materials keep their
+own licenses.
 
 ## License ledger
 
 | Artifact | Version / identity | Rights and verification |
 |---|---|---|
-| New Python, HTML, JavaScript and docs | 0.1.0; code hashes in reports | Proposed MIT; [license](../LICENSE) |
-| Original fictional documents and gold fixtures | original-v1; [frozen gold hash](../evaluation/frozen.json) | Proposed CC0-1.0; [dedication](../LICENSE-FIXTURES); newly authored |
+| New Python, HTML, JavaScript and docs | 0.1.0; code hashes in reports | MIT; [license](../LICENSE) |
+| Original fictional documents and gold fixtures | original-v1; [frozen gold hash](../evaluation/frozen.json) | CC0-1.0; [dedication](../LICENSE-FIXTURES); newly authored |
 | Original token-hash encoder | original-token-hash-v1-1024 | New MIT code; no downloaded model weights |
 | Python Tutorial control-flow chapter | CPython tag v3.12.8 + exact SHA-256 | VERIFIED for this exact selected chapter; PSF-2.0 documentation terms; examples additionally dual licensed 0BSD |
 | Python notices | Same tag + hashes | Full LICENSE, documentation license and copyright retained |
 | Installed dependencies | Resolved versions in uv.lock | Installed metadata/license-file inventory; independent dependency licenses, not corpus rights |
-| Generation checkpoint | None selected/downloaded | LICENSE_UNVERIFIED / NOT_TESTED |
-| Sentence embedding checkpoint | None selected/downloaded | LICENSE_UNVERIFIED / NOT_TESTED |
+| Generation checkpoint | Llama 3.2, digest in [ledger](../config/llama3.2-ledger.json) | Llama 3.2 Community License; weights not redistributed |
+| Sentence embedding checkpoint | all-MiniLM-L6-v2, revision in [ledger](../config/minilm-ledger.json) | Apache-2.0; weights not redistributed |
 | SQuAD 2.0 | No release selected or downloaded | LICENSE_UNVERIFIED; unavailable |
 | HotpotQA | No release selected or downloaded | LICENSE_UNVERIFIED; optional future multi-hop profile unavailable |
 | scikit-learn documentation | Not selected or downloaded | LICENSE_UNVERIFIED; unavailable |
 
-New-work licensing is a proposed release choice for the eventual maintainer. It does not
-relicense Python, package dependencies, or model weights.
+The project license does not relicense Python, package dependencies or model weights.
 
 ## Exact Python sample
 

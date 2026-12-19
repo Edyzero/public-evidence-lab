@@ -36,7 +36,5 @@ hashes but is not proof of safety. Optional semantic packages add a large depend
 License metadata collection is not a vulnerability scan. Review updates, run offline tests,
 and audit dependencies independently before any real release.
 
-For responsible reporting after a maintainer publishes this repository, prefer the hosting
-platform's private vulnerability-reporting channel if enabled. If none exists, request a private
-contact in an issue without exploit details or personal data. No reporting address or active
-security program is invented for this unpublished reference project.
+To report a vulnerability, open an issue asking for a private contact. Leave out exploit
+details and personal data.

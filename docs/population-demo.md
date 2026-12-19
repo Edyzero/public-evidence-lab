@@ -24,7 +24,7 @@ change, not an annual rate. All nine 2000 and 2024 endpoint pairs are present in
 ## RAG behavior
 
 Run `python tools/population_demo.py`. The isolated state/population-demo index contains
-227 short documents. The existing bounded graph executes real search_corpus/read_chunk
+230 short documents. The existing bounded graph executes real search_corpus/read_chunk
 calls, extracts matching numeric facts, validates exact citation membership/offsets/revision,
 and pauses for human review. Answers cannot be exported before approval. Evidence and
 source links remain inspectable. No LLM, model download, or runtime internet is needed.
@@ -33,7 +33,7 @@ Supported examples: `India population 2024`, `Nigeria population growth 2000 202
 `India China population difference 2024`. Unsupported causes, projections and unrepresented
 years abstain. The intent parser has a constrained vocabulary; it is not a general SQL agent. Country aliases
 and alternative year pairs are supported; every arithmetic operand is cited.
-Local-model generation remains an optional separately configured mode, tested in two development examples, not a general accuracy benchmark.
+Local-model generation is an optional mode with its own [evaluation](../reports/release-evaluation.md).
 
 ## Validation
 

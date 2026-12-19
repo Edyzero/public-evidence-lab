@@ -1,7 +1,7 @@
 # Independent validation and user feedback
 
-Status: NOT COMPLETED. The implementation assistant has not authored an independent test set
-or supplied human judgments. Existing assistant-authored questions are regression data.
+Status: not completed. The existing questions were written with the AI assistant used during
+development, so they count as regression data. This page describes how to collect independent evidence.
 
 ## Independent author task
 

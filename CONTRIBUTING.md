@@ -3,8 +3,8 @@
 [Documentation index](docs/index.md) · [Security](SECURITY.md)
 
 Keep contributions original or document exact third-party rights before adding data or weights.
-Never use employer/private source material. New code is proposed MIT; original fixtures are
-proposed CC0-1.0. Preserve third-party notices separately. Do not put models, credentials,
+Never use employer or private source material. New code is MIT; original fixtures are
+CC0-1.0. Preserve third-party notices separately. Do not put models, credentials,
 indexes, caches, environments, logs or runtime exports in git.
 
 Use Python 3.12, `uv sync --locked`, `ruff check .`, `pytest -q`,

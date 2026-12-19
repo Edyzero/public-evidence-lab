@@ -74,10 +74,11 @@ To use the already supplied public sample without downloading, copy the four ori
 artifact files from `third_party/python-3.12.8` into
 `state-python/downloads/python-3.12.8`, then run its rebuild command. Hash validation is identical.
 
-## Local model opt-in — unavailable until verified
+## Use a different local model
 
-No model is selected, downloaded, or licensed on the user's behalf. Before setup, review the
-**exact checkpoint** and source license, including quantization/conversion lineage and any
+The [README](../README.md#enable-local-generation-and-learned-retrieval) covers the tested Llama 3.2
+and MiniLM setup. This section is for other checkpoints. The app never downloads a generation
+model. Before setup, review the **exact checkpoint** and source license, including quantization/conversion lineage and any
 underlying model conditions. Record all required ledger fields from verified sources. Do not
 copy an example license identifier or pretend the runtime's license covers weights.
 
@@ -111,8 +112,7 @@ checks that tree, forces `HF_HUB_OFFLINE=1` and `TRANSFORMERS_OFFLINE=1`, and pa
 evidence-lab evaluate --split heldout --output reports/semantic-separate --semantic-directory models/selected --semantic-ledger state/embedding-ledger.json
 ```
 
-This optional command is **NOT_RUN** here; its paths refer to administrator-selected files,
-not a recommended or preverified checkpoint. Keep the ledger outside the hashed model tree.
+The paths in this example are placeholders for files you have selected and reviewed. Keep the ledger outside the hashed model tree.
 
 ## Rebuild, recovery and troubleshooting
 
@@ -177,8 +177,8 @@ embedding dependencies; `tools/setup_embeddings.py --allow-download` performs ex
 ## Container execution
 
 ```sh
-docker build --target runtime -t public-evidence-lab:portfolio .
-docker run --rm -p 127.0.0.1:8767:8766 public-evidence-lab:portfolio
+docker build --target runtime -t public-evidence-lab:local .
+docker run --rm -p 127.0.0.1:8767:8766 public-evidence-lab:local
 ```
 
 Open <http://127.0.0.1:8767>. The image uses a digest-pinned Python base, a non-root user,

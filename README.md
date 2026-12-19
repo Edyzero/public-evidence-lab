@@ -5,6 +5,8 @@
 
 **How many more people lived in India than China in 2024?** The bundled World Bank estimates give a difference of **41,960,791 people**. The app shows both source records and the calculation, `1,450,935,791 − 1,408,975,000`. Ask how population density is defined and the app takes a different path. It retrieves methodology passages and lets a local LLM draft an explanation with a citation for each claim.
 
+![The answer, the subtraction behind it, and the two World Bank records it cites](docs/assets/population-comparison.png)
+
 This single-user application combines **Python, FastAPI, LangGraph, SQLite, BM25, MiniLM and Ollama**. An analyst can inspect the exact evidence, review the draft and export a JSON or Markdown brief. Generated explanations are experimental and can be wrong even when every citation resolves.
 
 [See a successful answer and a failure](reports/release-evaluation.md#inspect-four-attempts) · [Architecture](docs/architecture.md) · [Engineering decisions](docs/portfolio-case-study.md) · [Source data](docs/population-demo.md)

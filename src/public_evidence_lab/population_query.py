@@ -152,9 +152,9 @@ def answer_population(query, evidence):
         change = after - before
         percent = Decimal(change) * 100 / Decimal(before)
         text = (
-            f"Population change {intent.years[0]}â€“{intent.years[1]}: {change:+,} people; "
+            f"Population change {intent.years[0]}–{intent.years[1]}: {change:+,} people; "
             f"{percent:+.2f}% total change (not annual growth). "
-            f"Derived: ({after:,} - {before:,}) / {before:,} Ã— 100."
+            f"Derived: ({after:,} - {before:,}) / {before:,} × 100."
         )
     else:
         left, right = values
