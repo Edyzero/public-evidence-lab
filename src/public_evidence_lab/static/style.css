@@ -1,0 +1,12 @@
+:root{font-family:system-ui,sans-serif;color:#23332e;background:#f3f5ef;font-size:16px}*{box-sizing:border-box}body{margin:0}header,main,footer{max-width:1080px;margin:auto;padding:32px 24px}header{padding-top:52px}h1{font-size:clamp(2rem,5vw,3.4rem);letter-spacing:-.05em;margin:12px 0}h2{font-size:1.15rem}h3{font-size:1rem}.badge{letter-spacing:.15em;font-size:.75rem;color:#416d53}main{display:grid;gap:22px;padding-top:0}section{background:white;border:1px solid #dce3d9;border-radius:14px;padding:26px}p{line-height:1.6}label{display:block;font-weight:600}input,select,button{font:inherit;border-radius:7px;padding:12px;border:1px solid #b7c6b8}input:not([type=checkbox]){width:100%;margin:8px 0}select{display:block;min-width:180px;margin-top:8px}.options{display:flex;gap:24px;flex-wrap:wrap}button{background:#255b46;color:white;border:0;cursor:pointer;margin:8px 8px 0 0}button:disabled{opacity:.45;cursor:default}.hint,.examples,footer{font-size:.85rem;color:#5c6c63}pre{white-space:pre-wrap;overflow-wrap:anywhere;line-height:1.6;font-size:.9rem}#answer{font-size:1.1rem}#metadata{font-size:.8rem;overflow-wrap:anywhere;white-space:pre-wrap}article{background:#f7f8f4;border-left:3px solid #79a689;padding:16px;margin:14px 0}article h3{margin-top:0}.citation{border-top:1px solid #dce3d9;padding-top:12px;color:#255b46}a{color:#255b46;margin-right:18px}details{margin-top:20px}.check{font-size:.9rem;margin:14px 0}#status{font-weight:600}footer{padding-top:0}
+#guided-examples{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 24px}
+#guided-examples button{background:#edf4ef;color:#21533d;border:1px solid #c1d6c8;font-size:.91rem;margin:0;padding:9px 13px}
+button:enabled:hover{filter:brightness(.92)}
+:focus-visible{outline:3px solid #11769a;outline-offset:3px}
+#answer:not(:empty){padding:18px;font:600 1.1rem/1.65 system-ui;background:#e9f4ee;border-radius:9px}
+#metadata{color:#52665c}.claim{padding:14px 0;border-bottom:1px solid #dde5de;color:#52665c;font-size:.88rem}
+.claim strong{color:#255b46}.claim p,article pre{font:1rem/1.6 system-ui;color:#23332e;margin:6px 0 12px}
+article{scroll-margin-top:20px}article.cited{border-color:#255b46}article:target{outline:3px solid #11769a}
+summary{cursor:pointer;color:#255b46}section,.options label,select{min-width:0}article,section{overflow-wrap:anywhere}
+select{max-width:100%}.options label{flex:1 1 290px}.options select{width:100%}
+@media(max-width:620px){header,main,footer{padding:16px}section{padding:16px}.options{gap:8px}article{padding:12px}}

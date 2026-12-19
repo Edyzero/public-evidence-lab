@@ -1,0 +1,9 @@
+{
+  "status": "PASS",
+  "starts": 2,
+  "numeric_http_queries": 2,
+  "methodology_searches": 2,
+  "restart_behavior": "Prior pending approvals rejected; corpus rebuilt from hashes.",
+  "python": "3.12.16",
+  "platform": "win32"
+}

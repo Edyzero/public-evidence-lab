@@ -1,0 +1,72 @@
+{
+  "profile": "python-tutorial-3.12.8-developer-onboarding",
+  "publisher": "Python Software Foundation and contributors",
+  "version": "v3.12.8",
+  "verification_status": "VERIFIED",
+  "license": "PSF-2.0",
+  "code_examples_license": "PSF-2.0 OR 0BSD",
+  "license_source": "https://raw.githubusercontent.com/python/cpython/v3.12.8/Doc/license.rst",
+  "rights_review": "Documentation explicitly covered by PSF agreement; chapter has no additional copyright/license notice. Incorporated-software notices retained separately, not assumed to license unrelated data.",
+  "copyright": "See retained Doc_copyright.rst and LICENSE, including PSF 2001-2023 and predecessor notices.",
+  "attribution": "Python Software Foundation and contributors; retain all supplied notices.",
+  "redistribution": "Retain license and copyright notices, summarize modifications; no endorsement.",
+  "changes": "Five selected Tutorial chapters; original bytes retained. Indexed view converts RST headings and normalizes whitespace.",
+  "artifacts": [
+    {
+      "path": "LICENSE",
+      "url": "https://raw.githubusercontent.com/python/cpython/v3.12.8/LICENSE",
+      "sha256": "3b2f81fe21d181c499c59a256c8e1968455d6689d269aa85373bfb6af41da3bf",
+      "bytes": 13936,
+      "retrieved_at": "2026-11-30T02:18:40.718127+00:00"
+    },
+    {
+      "path": "Doc/license.rst",
+      "url": "https://raw.githubusercontent.com/python/cpython/v3.12.8/Doc/license.rst",
+      "sha256": "bad93f2d7f71f6729b12cf0080951ace371acaf5e3fd6835118d53cd4bfd9120",
+      "bytes": 53905,
+      "retrieved_at": "2026-11-30T02:18:40.845745+00:00"
+    },
+    {
+      "path": "Doc/copyright.rst",
+      "url": "https://raw.githubusercontent.com/python/cpython/v3.12.8/Doc/copyright.rst",
+      "sha256": "9e5e6634a7f5444dd83da55ccb265bac825abf72ecddccf7e394f284636bd9df",
+      "bytes": 451,
+      "retrieved_at": "2026-11-30T02:18:40.957044+00:00"
+    },
+    {
+      "path": "Doc/tutorial/controlflow.rst",
+      "url": "https://raw.githubusercontent.com/python/cpython/v3.12.8/Doc/tutorial/controlflow.rst",
+      "sha256": "1e589edc233e3654a8a64073e1cce668304453c1d64e163955df8e08dec73f66",
+      "bytes": 40828,
+      "retrieved_at": "2026-11-30T02:18:41.071949+00:00"
+    },
+    {
+      "path": "Doc/tutorial/datastructures.rst",
+      "url": "https://raw.githubusercontent.com/python/cpython/v3.12.8/Doc/tutorial/datastructures.rst",
+      "sha256": "f54ef650be44719660b0d5f0f53c71a4b05a691c972e0748ac2889ec06f2fb47",
+      "bytes": 24839,
+      "retrieved_at": "2026-11-30T12:16:09.805339+00:00"
+    },
+    {
+      "path": "Doc/tutorial/errors.rst",
+      "url": "https://raw.githubusercontent.com/python/cpython/v3.12.8/Doc/tutorial/errors.rst",
+      "sha256": "4cce593562cb7cbd9352973bbb22686ded90e6f62fe1812f1a21374fb16252e7",
+      "bytes": 23104,
+      "retrieved_at": "2026-11-30T12:16:09.983174+00:00"
+    },
+    {
+      "path": "Doc/tutorial/modules.rst",
+      "url": "https://raw.githubusercontent.com/python/cpython/v3.12.8/Doc/tutorial/modules.rst",
+      "sha256": "5103a4f1a7571e79382299c36e77fddaffc6744c232616438f8678e123aaac03",
+      "bytes": 25544,
+      "retrieved_at": "2026-11-30T12:16:10.136011+00:00"
+    },
+    {
+      "path": "Doc/tutorial/inputoutput.rst",
+      "url": "https://raw.githubusercontent.com/python/cpython/v3.12.8/Doc/tutorial/inputoutput.rst",
+      "sha256": "210f867a77f007c622ca3b268c0962fb49550adec8bedea5f7bb2926a6443795",
+      "bytes": 20798,
+      "retrieved_at": "2026-11-30T12:16:10.294682+00:00"
+    }
+  ]
+}

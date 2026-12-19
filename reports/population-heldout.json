@@ -1,0 +1,434 @@
+{
+  "profile": "population-frozen-regression-v1",
+  "gold_sha256": "6c3a3bd5f8a85ed4337a39ead274862eb21dec7bc651b22af42cb0e60b0e75ef",
+  "hardware": {
+    "os": "Windows",
+    "cpu": "AMD64 Family 25 Model 97 Stepping 2, AuthenticAMD"
+  },
+  "n": 16,
+  "status_correct": 16,
+  "numeric_correct": 10,
+  "numeric_denominator": 10,
+  "mean_total_ms": 6.837893750002877,
+  "encoder": "original-token-hash-v1-1024",
+  "cases": [
+    {
+      "query": "Brazil population 2012",
+      "status": "OK",
+      "status_correct": true,
+      "numeric_correct": true,
+      "total_ms": 13.041400000020076,
+      "exact_operands_cited": true,
+      "retrieval": {
+        "bm25": {
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ms": 2.3038999997879728
+        },
+        "dense": {
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ms": 65.96189999982016
+        },
+        "hybrid": {
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ms": 69.46209999978237
+        }
+      }
+    },
+    {
+      "query": "How many people lived in Pakistan in 2016?",
+      "status": "OK",
+      "status_correct": true,
+      "numeric_correct": true,
+      "total_ms": 7.066399999985151,
+      "exact_operands_cited": true,
+      "retrieval": {
+        "bm25": {
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ms": 2.261899999666639
+        },
+        "dense": {
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ms": 57.54240000032951
+        },
+        "hybrid": {
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ms": 64.25880000006146
+        }
+      }
+    },
+    {
+      "query": "What was the population of Japan in 2018?",
+      "status": "OK",
+      "status_correct": true,
+      "numeric_correct": true,
+      "total_ms": 6.708699999762757,
+      "exact_operands_cited": true,
+      "retrieval": {
+        "bm25": {
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ms": 2.184500000112166
+        },
+        "dense": {
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ms": 56.50229999992007
+        },
+        "hybrid": {
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ms": 62.43629999971745
+        }
+      }
+    },
+    {
+      "query": "Population of the USA in 2019",
+      "status": "OK",
+      "status_correct": true,
+      "numeric_correct": true,
+      "total_ms": 6.897799999933341,
+      "exact_operands_cited": true,
+      "retrieval": {
+        "bm25": {
+          "recall_at_5": 0.0,
+          "mrr_at_5": 0,
+          "ms": 2.158300000246527
+        },
+        "dense": {
+          "recall_at_5": 0.0,
+          "mrr_at_5": 0,
+          "ms": 58.855100000073435
+        },
+        "hybrid": {
+          "recall_at_5": 0.0,
+          "mrr_at_5": 0,
+          "ms": 65.31160000031377
+        }
+      }
+    },
+    {
+      "query": "How much did Indonesia grow between 2004 and 2015?",
+      "status": "OK",
+      "status_correct": true,
+      "numeric_correct": true,
+      "total_ms": 7.773499999984779,
+      "exact_operands_cited": true,
+      "retrieval": {
+        "bm25": {
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ms": 2.119100000072649
+        },
+        "dense": {
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ms": 59.09029999975246
+        },
+        "hybrid": {
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ms": 64.4561000003705
+        }
+      }
+    },
+    {
+      "query": "Nigeria population change from 2005 to 2021",
+      "status": "OK",
+      "status_correct": true,
+      "numeric_correct": true,
+      "total_ms": 7.794200000262208,
+      "exact_operands_cited": true,
+      "retrieval": {
+        "bm25": {
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ms": 2.203699999881792
+        },
+        "dense": {
+          "recall_at_5": 1.0,
+          "mrr_at_5": 0.5,
+          "ms": 58.558599999742
+        },
+        "hybrid": {
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ms": 63.90109999983906
+        }
+      }
+    },
+    {
+      "query": "Japan population growth 2003 2017",
+      "status": "OK",
+      "status_correct": true,
+      "numeric_correct": true,
+      "total_ms": 7.636000000275089,
+      "exact_operands_cited": true,
+      "retrieval": {
+        "bm25": {
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ms": 2.2441999999500695
+        },
+        "dense": {
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ms": 58.58669999997801
+        },
+        "hybrid": {
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ms": 63.115599999946426
+        }
+      }
+    },
+    {
+      "query": "Compare Brazil and Pakistan in 2014",
+      "status": "OK",
+      "status_correct": true,
+      "numeric_correct": true,
+      "total_ms": 7.479300000341027,
+      "exact_operands_cited": true,
+      "retrieval": {
+        "bm25": {
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ms": 1.975299999685376
+        },
+        "dense": {
+          "recall_at_5": 1.0,
+          "mrr_at_5": 0.5,
+          "ms": 57.281500000044616
+        },
+        "hybrid": {
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ms": 66.11500000008164
+        }
+      }
+    },
+    {
+      "query": "China versus India population 2022",
+      "status": "OK",
+      "status_correct": true,
+      "numeric_correct": true,
+      "total_ms": 7.647500000075524,
+      "exact_operands_cited": true,
+      "retrieval": {
+        "bm25": {
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ms": 2.3012999999991735
+        },
+        "dense": {
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ms": 58.626600000025064
+        },
+        "hybrid": {
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ms": 65.24829999989379
+        }
+      }
+    },
+    {
+      "query": "World population 2013",
+      "status": "OK",
+      "status_correct": true,
+      "numeric_correct": true,
+      "total_ms": 7.395399999950314,
+      "exact_operands_cited": true,
+      "retrieval": {
+        "bm25": {
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ms": 2.307100000052742
+        },
+        "dense": {
+          "recall_at_5": 1.0,
+          "mrr_at_5": 0.3333333333333333,
+          "ms": 61.40330000016547
+        },
+        "hybrid": {
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ms": 63.03470000011657
+        }
+      }
+    },
+    {
+      "query": "India population 2050",
+      "status": "ABSTAIN",
+      "status_correct": true,
+      "numeric_correct": null,
+      "total_ms": 5.166799999642535,
+      "exact_operands_cited": true,
+      "retrieval": {
+        "bm25": {
+          "recall_at_5": null,
+          "mrr_at_5": null,
+          "ms": 2.275100000133534
+        },
+        "dense": {
+          "recall_at_5": null,
+          "mrr_at_5": null,
+          "ms": 57.87119999968127
+        },
+        "hybrid": {
+          "recall_at_5": null,
+          "mrr_at_5": null,
+          "ms": 62.89890000016385
+        }
+      }
+    },
+    {
+      "query": "Why did Nigeria grow in 2014?",
+      "status": "ABSTAIN",
+      "status_correct": true,
+      "numeric_correct": null,
+      "total_ms": 5.00289999990855,
+      "exact_operands_cited": true,
+      "retrieval": {
+        "bm25": {
+          "recall_at_5": null,
+          "mrr_at_5": null,
+          "ms": 2.1277000000736734
+        },
+        "dense": {
+          "recall_at_5": null,
+          "mrr_at_5": null,
+          "ms": 57.3962999997093
+        },
+        "hybrid": {
+          "recall_at_5": null,
+          "mrr_at_5": null,
+          "ms": 63.120599999820115
+        }
+      }
+    },
+    {
+      "query": "France population 2018",
+      "status": "ABSTAIN",
+      "status_correct": true,
+      "numeric_correct": null,
+      "total_ms": 5.036699999891425,
+      "exact_operands_cited": true,
+      "retrieval": {
+        "bm25": {
+          "recall_at_5": null,
+          "mrr_at_5": null,
+          "ms": 2.2004000002198154
+        },
+        "dense": {
+          "recall_at_5": null,
+          "mrr_at_5": null,
+          "ms": 58.10329999985697
+        },
+        "hybrid": {
+          "recall_at_5": null,
+          "mrr_at_5": null,
+          "ms": 64.37389999973675
+        }
+      }
+    },
+    {
+      "query": "India annual growth 2000 2024",
+      "status": "ABSTAIN",
+      "status_correct": true,
+      "numeric_correct": null,
+      "total_ms": 4.8415000001114095,
+      "exact_operands_cited": true,
+      "retrieval": {
+        "bm25": {
+          "recall_at_5": null,
+          "mrr_at_5": null,
+          "ms": 2.3105000000214204
+        },
+        "dense": {
+          "recall_at_5": null,
+          "mrr_at_5": null,
+          "ms": 58.0816000001505
+        },
+        "hybrid": {
+          "recall_at_5": null,
+          "mrr_at_5": null,
+          "ms": 62.567699999817705
+        }
+      }
+    },
+    {
+      "query": "World and India and China population 2020",
+      "status": "ABSTAIN",
+      "status_correct": true,
+      "numeric_correct": null,
+      "total_ms": 4.70099999984086,
+      "exact_operands_cited": true,
+      "retrieval": {
+        "bm25": {
+          "recall_at_5": null,
+          "mrr_at_5": null,
+          "ms": 2.154499999960535
+        },
+        "dense": {
+          "recall_at_5": null,
+          "mrr_at_5": null,
+          "ms": 56.26910000000862
+        },
+        "hybrid": {
+          "recall_at_5": null,
+          "mrr_at_5": null,
+          "ms": 60.97060000001875
+        }
+      }
+    },
+    {
+      "query": "Japan GDP 2015",
+      "status": "ABSTAIN",
+      "status_correct": true,
+      "numeric_correct": null,
+      "total_ms": 5.217200000060984,
+      "exact_operands_cited": true,
+      "retrieval": {
+        "bm25": {
+          "recall_at_5": null,
+          "mrr_at_5": null,
+          "ms": 2.364899999975023
+        },
+        "dense": {
+          "recall_at_5": null,
+          "mrr_at_5": null,
+          "ms": 75.37109999975655
+        },
+        "hybrid": {
+          "recall_at_5": null,
+          "mrr_at_5": null,
+          "ms": 84.80420000023514
+        }
+      }
+    }
+  ],
+  "retrieval_summary": {
+    "bm25": {
+      "n": 10,
+      "recall_at_5": 0.9,
+      "mrr_at_5": 0.9
+    },
+    "dense": {
+      "n": 10,
+      "recall_at_5": 0.9,
+      "mrr_at_5": 0.7333333333333333
+    },
+    "hybrid": {
+      "n": 10,
+      "recall_at_5": 0.9,
+      "mrr_at_5": 0.9
+    }
+  },
+  "limitation": "Frozen before first run, but includes a previously seen unsupported-year case; not an independent held-out benchmark. No tuning on results."
+}

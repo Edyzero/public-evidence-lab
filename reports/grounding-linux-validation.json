@@ -1,0 +1,30 @@
+[
+  {
+    "command": [
+      "docker",
+      "run",
+      "--rm",
+      "--network",
+      "none",
+      "public-evidence-lab:verification"
+    ],
+    "exit_code": 0,
+    "output": "........................................................................ [ 34%]\n........................................................................ [ 69%]\n...................................s...........................          [100%]\n206 passed, 1 skipped in 11.35s\n"
+  },
+  {
+    "command": [
+      "docker",
+      "run",
+      "--rm",
+      "--network",
+      "none",
+      "public-evidence-lab:verification",
+      "/app/.venv/bin/python",
+      "tools/smoke_demo.py",
+      "--output",
+      "/tmp/startup.json"
+    ],
+    "exit_code": 0,
+    "output": "{\"status\": \"PASS\", \"starts\": 2, \"numeric_http_queries\": 2, \"restart_behavior\": \"Prior pending approvals rejected; corpus rebuilt from hashes.\", \"python\": \"3.12.16\", \"platform\": \"linux\"}\n"
+  }
+]

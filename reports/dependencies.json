@@ -1,0 +1,1606 @@
+{
+  "recorded_at": "2026-11-30T02:31:06.061375+00:00",
+  "packages": [
+    {
+      "name": "annotated-doc",
+      "version": "0.0.7",
+      "publisher_metadata": "Sebasti\u00e1n Ram\u00edrez <tiangolo@gmail.com>",
+      "original_project_urls": [
+        "Homepage, https://github.com/fastapi/annotated-doc",
+        "Documentation, https://github.com/fastapi/annotated-doc",
+        "Repository, https://github.com/fastapi/annotated-doc",
+        "Issues, https://github.com/fastapi/annotated-doc/issues",
+        "Changelog, https://github.com/fastapi/annotated-doc/release-notes.md"
+      ],
+      "license_expression": "MIT",
+      "license_classifiers": [],
+      "license_files": [
+        {
+          "path_in_distribution": "annotated_doc-0.0.7.dist-info/licenses/LICENSE",
+          "sha256": "fff170779a6acbf65abdb405c087f1cee1786691e4a96a4034517e4a504a0cdf"
+        }
+      ],
+      "metadata_sha256": "7b36072110a2525e9689d3acf2d2e88876cfe231a44512ceb584ca06267c0276",
+      "source_artifact": {
+        "url": "https://files.pythonhosted.org/packages/0b/7d/bdbf3062e5dae31da8b3de1e3269110beb93d268df4a7f6d22b167c6cee0/annotated_doc-0.0.7.tar.gz",
+        "hash": "sha256:0a30ef8f5322a4173720ae6712dc9a5e58f5a19868f3f167b4b5778db066c2b5",
+        "size": 10764,
+        "upload-time": "2026-11-18T11:06:55.181Z"
+      },
+      "verification_status": "INSTALLED_METADATA_RECORDED_NOT_FULL_SOURCE_AUDIT",
+      "redistribution": "Not vendored. Consult complete upstream distribution notices before redistribution."
+    },
+    {
+      "name": "annotated-types",
+      "version": "0.8.0",
+      "publisher_metadata": "Adrian Garcia Badaracco <1755071+adriangb@users.noreply.github.com>, Samuel Colvin <s@muelcolvin.com>, Zac Hatfield-Dodds <zac@zhd.dev>",
+      "original_project_urls": [
+        "Homepage, https://github.com/annotated-types/annotated-types",
+        "Source, https://github.com/annotated-types/annotated-types",
+        "Changelog, https://github.com/annotated-types/annotated-types/releases"
+      ],
+      "license_expression": "MIT",
+      "license_classifiers": [
+        "License :: OSI Approved :: MIT License"
+      ],
+      "license_files": [
+        {
+          "path_in_distribution": "annotated_types-0.8.0.dist-info/licenses/LICENSE",
+          "sha256": "fe1049884b1a0d9342901e88e07f32925d24b3121d9972b6a6805fb9824b095d"
+        }
+      ],
+      "metadata_sha256": "614985b278f601b8ef863f82783b991cc3ada4b89f592eb71c7c48c5f2ef2298",
+      "source_artifact": {
+        "url": "https://files.pythonhosted.org/packages/5f/56/a8120250d128bed162cd73c76d45f6ef9991f3e068f62a8ee060afa3104a/annotated_types-0.8.0.tar.gz",
+        "hash": "sha256:13b2beaad985e05e2d6407ee4c4f35590b11f8d693a258a561055cac8f64cab7",
+        "size": 15893,
+        "upload-time": "2026-07-23T20:16:13.995Z"
+      },
+      "verification_status": "INSTALLED_METADATA_RECORDED_NOT_FULL_SOURCE_AUDIT",
+      "redistribution": "Not vendored. Consult complete upstream distribution notices before redistribution."
+    },
+    {
+      "name": "anyio",
+      "version": "4.16.0",
+      "publisher_metadata": "Alex Gr\u00f6nholm <alex.gronholm@nextday.fi>",
+      "original_project_urls": [
+        "Documentation, https://anyio.readthedocs.io/en/latest/",
+        "Changelog, https://anyio.readthedocs.io/en/stable/versionhistory.html",
+        "Source code, https://github.com/agronholm/anyio",
+        "Issue tracker, https://github.com/agronholm/anyio/issues"
+      ],
+      "license_expression": "MIT",
+      "license_classifiers": [],
+      "license_files": [
+        {
+          "path_in_distribution": "anyio-4.16.0.dist-info/licenses/LICENSE",
+          "sha256": "5361ac9dc58f2ef5fd2e9b09c68297c17f04950909bbc8023bdb82eacf22c2b0"
+        }
+      ],
+      "metadata_sha256": "b184ac9cd097e2bb7f90d42799346cc91c276095d000d95d7f7ddd407d0c887e",
+      "source_artifact": {
+        "url": "https://files.pythonhosted.org/packages/a1/98/7e457a3b014976887a050561955c0b76e1e7e2d6e27b78ecef2ef80518f2/anyio-4.16.0.tar.gz",
+        "hash": "sha256:59bb03251907983d1603d27c3087ddb1e93299ea2163adcdba37899a4fb12ffb",
+        "size": 310971,
+        "upload-time": "2026-11-01T11:20:07.282Z"
+      },
+      "verification_status": "INSTALLED_METADATA_RECORDED_NOT_FULL_SOURCE_AUDIT",
+      "redistribution": "Not vendored. Consult complete upstream distribution notices before redistribution."
+    },
+    {
+      "name": "build",
+      "version": "1.6.1",
+      "publisher_metadata": "Filipe La\u00edns <lains@riseup.net>, Bern\u00e1t G\u00e1bor <gaborjbernat@gmail.com>, layday <layday@protonmail.com>, Henry Schreiner <henryschreineriii@gmail.com>",
+      "original_project_urls": [
+        "changelog, https://build.pypa.io/en/stable/changelog.html",
+        "homepage, https://build.pypa.io",
+        "issues, https://github.com/pypa/build/issues",
+        "source, https://github.com/pypa/build"
+      ],
+      "license_expression": "MIT",
+      "license_classifiers": [],
+      "license_files": [
+        {
+          "path_in_distribution": "build-1.6.1.dist-info/licenses/LICENSE",
+          "sha256": "aaf9a29ca5907971ccf07de025375db34539a8d5eeebce20b46099805722106f"
+        }
+      ],
+      "metadata_sha256": "f3623590844a25dcf308a71a988c73e293b7ef779a1f43acb83ad1be218d61a0",
+      "source_artifact": {
+        "url": "https://files.pythonhosted.org/packages/bd/67/4898a44ea4f3f8e213b0954ec0aa0a16971d62a6212d6ea3931e97115b99/build-1.6.1.tar.gz",
+        "hash": "sha256:51cc11666391ab6f092070437ac747002ff46f3e4113a3622177ee6b488bfc53",
+        "size": 113427,
+        "upload-time": "2026-09-10T07:56:00.417Z"
+      },
+      "verification_status": "INSTALLED_METADATA_RECORDED_NOT_FULL_SOURCE_AUDIT",
+      "redistribution": "Not vendored. Consult complete upstream distribution notices before redistribution."
+    },
+    {
+      "name": "certifi",
+      "version": "2026.11.20",
+      "publisher_metadata": "Kenneth Reitz",
+      "original_project_urls": [
+        "Source, https://github.com/certifi/python-certifi"
+      ],
+      "license_expression": "MPL-2.0",
+      "license_classifiers": [
+        "License :: OSI Approved :: Mozilla Public License 2.0 (MPL 2.0)"
+      ],
+      "license_files": [
+        {
+          "path_in_distribution": "certifi-2026.11.20.dist-info/licenses/LICENSE",
+          "sha256": "e93716da6b9c0d5a4a1df60fe695b370f0695603d21f6f83f053e42cfc10caf7"
+        }
+      ],
+      "metadata_sha256": "940f90089b8c6f2bbd0fa6e93a66634289853a5bc1453e9f9b88ae53859a2553",
+      "source_artifact": {
+        "url": "https://files.pythonhosted.org/packages/51/33/4cd27639502f010084bcef7a2036391dd637439901341ce1a530f36f6e51/certifi-2026.11.20.tar.gz",
+        "hash": "sha256:af1cb240a8133f105aa52684a3a3258339d7f2fd0bd4e2812698ff5cf5588c4e",
+        "size": 128901,
+        "upload-time": "2026-11-20T23:37:49.522Z"
+      },
+      "verification_status": "INSTALLED_METADATA_RECORDED_NOT_FULL_SOURCE_AUDIT",
+      "redistribution": "Not vendored. Consult complete upstream distribution notices before redistribution."
+    },
+    {
+      "name": "charset-normalizer",
+      "version": "3.5.3",
+      "publisher_metadata": "\"Ahmed R. TAHRI\" <tahri.ahmed@proton.me>",
+      "original_project_urls": [
+        "Changelog, https://github.com/jawah/charset_normalizer/blob/master/CHANGELOG.md",
+        "Documentation, https://charset-normalizer.readthedocs.io/",
+        "Code, https://github.com/jawah/charset_normalizer",
+        "Issue tracker, https://github.com/jawah/charset_normalizer/issues"
+      ],
+      "license_expression": "MIT",
+      "license_classifiers": [],
+      "license_files": [
+        {
+          "path_in_distribution": "charset_normalizer-3.5.3.dist-info/licenses/LICENSE",
+          "sha256": "18577485d3704f1a479ded8e573c0976cfed315fd2fd17983fa988da4c2f70d1"
+        }
+      ],
+      "metadata_sha256": "e2670ffc491022ebfae4daab957be0b54fdde29dabbdfea1e104c58d664f98e3",
+      "source_artifact": {
+        "url": "https://files.pythonhosted.org/packages/c2/c3/cae6d3bdefd96a941ffc247c714ac4babc488a69012e11c058f6c17c6c47/charset_normalizer-3.5.3.tar.gz",
+        "hash": "sha256:a250888753faa289e2997962fbb17c4960cbdb58575533ca6fceee68c224bdff",
+        "size": 189359,
+        "upload-time": "2026-11-23T02:46:51.755Z"
+      },
+      "verification_status": "INSTALLED_METADATA_RECORDED_NOT_FULL_SOURCE_AUDIT",
+      "redistribution": "Not vendored. Consult complete upstream distribution notices before redistribution."
+    },
+    {
+      "name": "click",
+      "version": "8.5.1",
+      "publisher_metadata": null,
+      "original_project_urls": [
+        "Changes, https://click.palletsprojects.com/page/changes/",
+        "Chat, https://discord.gg/pallets",
+        "Documentation, https://click.palletsprojects.com/",
+        "Donate, https://palletsprojects.com/donate",
+        "Source, https://github.com/pallets/click/"
+      ],
+      "license_expression": "BSD-3-Clause",
+      "license_classifiers": [],
+      "license_files": [
+        {
+          "path_in_distribution": "click-8.5.1.dist-info/licenses/LICENSE.txt",
+          "sha256": "9a8ad106a394e853bfe21f42f4e72d592819a22805d991b5f3275029292b658d"
+        }
+      ],
+      "metadata_sha256": "63d23e734a4c63191d956c85a399291729141377c9af847dcd2b4b450e0b81cc",
+      "source_artifact": {
+        "url": "https://files.pythonhosted.org/packages/45/37/edbf1b0707709013c0cf2e8317e03d97ed29bf4cac709fe328904ae92a38/click-8.5.1.tar.gz",
+        "hash": "sha256:9bbfada76703fd1d784b83eea012e3e8c6a001a876543ef104fa56aaaeb072b4",
+        "size": 399151,
+        "upload-time": "2026-11-06T17:37:01.021Z"
+      },
+      "verification_status": "INSTALLED_METADATA_RECORDED_NOT_FULL_SOURCE_AUDIT",
+      "redistribution": "Not vendored. Consult complete upstream distribution notices before redistribution."
+    },
+    {
+      "name": "colorama",
+      "version": "0.4.6",
+      "publisher_metadata": "Jonathan Hartley <tartley@tartley.com>",
+      "original_project_urls": [
+        "Homepage, https://github.com/tartley/colorama"
+      ],
+      "license_expression": "",
+      "license_classifiers": [
+        "License :: OSI Approved :: BSD License"
+      ],
+      "license_files": [
+        {
+          "path_in_distribution": "colorama-0.4.6.dist-info/licenses/LICENSE.txt",
+          "sha256": "cac35c02686e5d04a5a7140bfb3b36e73aed496656e891102e428886d7930318"
+        }
+      ],
+      "metadata_sha256": "7baed29eb50c3b29bdb33ff84e3177bf1bc05784f7685ecdcaa4471c7dd810cc",
+      "source_artifact": {
+        "url": "https://files.pythonhosted.org/packages/d8/53/6f443c9a4a8358a93a6792e2acffb9d9d5cb0a5cfd8802644b7b1c9a02e4/colorama-0.4.6.tar.gz",
+        "hash": "sha256:08695f5cb7ed6e0531a20572697297273c47b8cae5a63ffc6d6ed5c201be6e44",
+        "size": 27697,
+        "upload-time": "2022-10-25T02:36:22.414Z"
+      },
+      "verification_status": "INSTALLED_METADATA_RECORDED_NOT_FULL_SOURCE_AUDIT",
+      "redistribution": "Not vendored. Consult complete upstream distribution notices before redistribution."
+    },
+    {
+      "name": "distro",
+      "version": "1.9.0",
+      "publisher_metadata": "Nir Cohen",
+      "original_project_urls": [],
+      "license_expression": "Apache License, Version 2.0",
+      "license_classifiers": [
+        "License :: OSI Approved :: Apache Software License"
+      ],
+      "license_files": [
+        {
+          "path_in_distribution": "distro-1.9.0.dist-info/LICENSE",
+          "sha256": "cb5e8e7e5f4a3988e1063c142c60dc2df75605f4c46515e776e3aca6df976e14"
+        }
+      ],
+      "metadata_sha256": "31632ab2de5591131091b3397bdcdf797718579d85a75186f06839dd0c09e81d",
+      "source_artifact": {
+        "url": "https://files.pythonhosted.org/packages/fc/f8/98eea607f65de6527f8a2e8885fc8015d3e6f5775df186e443e0964a11c3/distro-1.9.0.tar.gz",
+        "hash": "sha256:2fa77c6fd8940f116ee1d6b94a2f90b13b5ea8d019b98bc8bafdcabcdd9bdbed",
+        "size": 60722,
+        "upload-time": "2023-12-24T09:54:32.31Z"
+      },
+      "verification_status": "INSTALLED_METADATA_RECORDED_NOT_FULL_SOURCE_AUDIT",
+      "redistribution": "Not vendored. Consult complete upstream distribution notices before redistribution."
+    },
+    {
+      "name": "fastapi",
+      "version": "0.165.0",
+      "publisher_metadata": "Sebasti\u00e1n Ram\u00edrez <tiangolo@gmail.com>",
+      "original_project_urls": [
+        "Homepage, https://github.com/fastapi/fastapi",
+        "Documentation, https://fastapi.tiangolo.com/",
+        "Repository, https://github.com/fastapi/fastapi",
+        "Issues, https://github.com/fastapi/fastapi/issues",
+        "Changelog, https://fastapi.tiangolo.com/release-notes/"
+      ],
+      "license_expression": "MIT",
+      "license_classifiers": [],
+      "license_files": [
+        {
+          "path_in_distribution": "fastapi-0.165.0.dist-info/licenses/LICENSE",
+          "sha256": "4ec89ffc81485b97fec584b2d4a961032eeffe834453894fd9c1274906cc744e"
+        }
+      ],
+      "metadata_sha256": "db3959068d80abd178a31cc99ce9398d38abad7960d95458b7dde2c82b37cb9d",
+      "source_artifact": {
+        "url": "https://files.pythonhosted.org/packages/27/f9/e7820ef181026fea100bde02d811445bf8e883362d7092b6928767147056/fastapi-0.165.0.tar.gz",
+        "hash": "sha256:dd94d4128319c1e1d50535ab023ab698f850a4d2822f0e181747b46f4ff3c0ab",
+        "size": 557984,
+        "upload-time": "2026-11-18T19:15:37.076Z"
+      },
+      "verification_status": "INSTALLED_METADATA_RECORDED_NOT_FULL_SOURCE_AUDIT",
+      "redistribution": "Not vendored. Consult complete upstream distribution notices before redistribution."
+    },
+    {
+      "name": "h11",
+      "version": "0.16.0",
+      "publisher_metadata": "Nathaniel J. Smith",
+      "original_project_urls": [],
+      "license_expression": "MIT",
+      "license_classifiers": [
+        "License :: OSI Approved :: MIT License"
+      ],
+      "license_files": [
+        {
+          "path_in_distribution": "h11-0.16.0.dist-info/licenses/LICENSE.txt",
+          "sha256": "37db5bb85926db28a427a25867f10b1232003aea1be69ccb851138adb8e6f361"
+        }
+      ],
+      "metadata_sha256": "28f326098ac09fcba79b8f180f96087c841fe2456215cb7b872a9c7d5cd19d64",
+      "source_artifact": {
+        "url": "https://files.pythonhosted.org/packages/01/ee/02a2c011bdab74c6fb3c75474d40b3052059d95df7e73351460c8588d963/h11-0.16.0.tar.gz",
+        "hash": "sha256:4e35b956cf45792e4caa5885e69fba00bdbc6ffafbfa020300e549b208ee5ff1",
+        "size": 101250,
+        "upload-time": "2025-04-24T03:35:25.427Z"
+      },
+      "verification_status": "INSTALLED_METADATA_RECORDED_NOT_FULL_SOURCE_AUDIT",
+      "redistribution": "Not vendored. Consult complete upstream distribution notices before redistribution."
+    },
+    {
+      "name": "httpcore",
+      "version": "1.0.9",
+      "publisher_metadata": "Tom Christie <tom@tomchristie.com>",
+      "original_project_urls": [
+        "Documentation, https://www.encode.io/httpcore",
+        "Homepage, https://www.encode.io/httpcore/",
+        "Source, https://github.com/encode/httpcore"
+      ],
+      "license_expression": "BSD-3-Clause",
+      "license_classifiers": [
+        "License :: OSI Approved :: BSD License"
+      ],
+      "license_files": [
+        {
+          "path_in_distribution": "httpcore-1.0.9.dist-info/licenses/LICENSE.md",
+          "sha256": "fdcb59154c74cbaba16a11242f7740bea9f23d6feb5547917d8c5f94a80392a5"
+        }
+      ],
+      "metadata_sha256": "fe2d4fda6199128978779e0cf27f3c045c531863fcdd987eacc74f3a18d41c21",
+      "source_artifact": {
+        "url": "https://files.pythonhosted.org/packages/06/94/82699a10bca87a5556c9c59b5963f2d039dbd239f25bc2a63907a05a14cb/httpcore-1.0.9.tar.gz",
+        "hash": "sha256:6e34463af53fd2ab5d807f399a9b45ea31c3dfa2276f15a2c3f00afff6e176e8",
+        "size": 85484,
+        "upload-time": "2025-04-24T22:06:22.219Z"
+      },
+      "verification_status": "INSTALLED_METADATA_RECORDED_NOT_FULL_SOURCE_AUDIT",
+      "redistribution": "Not vendored. Consult complete upstream distribution notices before redistribution."
+    },
+    {
+      "name": "httpcore2",
+      "version": "2.16.2",
+      "publisher_metadata": "Tom Christie <tom@tomchristie.com>",
+      "original_project_urls": [
+        "Changelog, https://github.com/pydantic/httpx2/blob/main/src/httpcore2/CHANGELOG.md",
+        "Homepage, https://github.com/pydantic/httpx2",
+        "Source, https://github.com/pydantic/httpx2/blob/main/src/httpcore2"
+      ],
+      "license_expression": "BSD-3-Clause",
+      "license_classifiers": [
+        "License :: OSI Approved :: BSD License"
+      ],
+      "license_files": [
+        {
+          "path_in_distribution": "httpcore2-2.16.2.dist-info/licenses/LICENSE.md",
+          "sha256": "c4df125c807b0613501e943a5c92496dd11d2c16604ce396097a8dde396304d9"
+        }
+      ],
+      "metadata_sha256": "e4d540d65e346c24d66fb268a60ac769260667aca77f0261a5e8dd864ac3a51d",
+      "source_artifact": {
+        "url": "https://files.pythonhosted.org/packages/92/9d/df40b41f7db0370f82019820709244e7b660c52aa3da3c9e5c4e8141f6e6/httpcore2-2.16.2.tar.gz",
+        "hash": "sha256:6c519d0f7b44f7269fa9bbb4d2763db395a4a2370f046d8e8e0a4b38227815d2",
+        "size": 70064,
+        "upload-time": "2026-11-16T10:12:19.491Z"
+      },
+      "verification_status": "INSTALLED_METADATA_RECORDED_NOT_FULL_SOURCE_AUDIT",
+      "redistribution": "Not vendored. Consult complete upstream distribution notices before redistribution."
+    },
+    {
+      "name": "httpx",
+      "version": "0.29.0",
+      "publisher_metadata": "Tom Christie <tom@tomchristie.com>",
+      "original_project_urls": [
+        "Changelog, https://github.com/encode/httpx/blob/master/CHANGELOG.md",
+        "Documentation, https://www.python-httpx.org",
+        "Homepage, https://github.com/encode/httpx",
+        "Source, https://github.com/encode/httpx"
+      ],
+      "license_expression": "BSD-3-Clause",
+      "license_classifiers": [
+        "License :: OSI Approved :: BSD License"
+      ],
+      "license_files": [
+        {
+          "path_in_distribution": "httpx-0.29.0.dist-info/licenses/LICENSE.md",
+          "sha256": "4ec59d544f12b5f539a3a716fd321ac58ccd8030b465221f2c880200cdf28d8d"
+        }
+      ],
+      "metadata_sha256": "913e53018d89da3a9fd45ff4184940fc975902054997cc11768c2cb23f6da783",
+      "source_artifact": {
+        "url": "https://files.pythonhosted.org/packages/9a/d5/b4d2c4d397b7c0222635cd069098f232fb5cba31f6749e77b339e263b52c/httpx-0.29.0.tar.gz",
+        "hash": "sha256:700928ee6c1f4213795e67c47eba8f8553639069fea89199f71d654e38edc593",
+        "size": 141642,
+        "upload-time": "2026-11-26T15:58:37.028Z"
+      },
+      "verification_status": "INSTALLED_METADATA_RECORDED_NOT_FULL_SOURCE_AUDIT",
+      "redistribution": "Not vendored. Consult complete upstream distribution notices before redistribution."
+    },
+    {
+      "name": "httpx2",
+      "version": "2.16.2",
+      "publisher_metadata": "Tom Christie <tom@tomchristie.com>",
+      "original_project_urls": [
+        "Changelog, https://github.com/pydantic/httpx2/blob/main/src/httpx2/CHANGELOG.md",
+        "Homepage, https://github.com/pydantic/httpx2",
+        "Source, https://github.com/pydantic/httpx2"
+      ],
+      "license_expression": "BSD-3-Clause",
+      "license_classifiers": [
+        "License :: OSI Approved :: BSD License"
+      ],
+      "license_files": [
+        {
+          "path_in_distribution": "httpx2-2.16.2.dist-info/licenses/LICENSE.md",
+          "sha256": "7e7d6dbaf7fe160d39fd6e84fd02c33cab96bcbea34d36998d545bceb4a19c30"
+        }
+      ],
+      "metadata_sha256": "5d8b261ace858b47c77fa37baaa8a9c3e75ea58e1eb7a5cc08947c95218fa221",
+      "source_artifact": {
+        "url": "https://files.pythonhosted.org/packages/1c/77/6515121dc5ac3c743ad1bff5afe635bcd1a3f23cc40db3c5c89f7d02917d/httpx2-2.16.2.tar.gz",
+        "hash": "sha256:748b615678f07d8e3b183efe81ad13b655ca88bfc56ce4589219b2d442860574",
+        "size": 103370,
+        "upload-time": "2026-11-16T10:12:20.49Z"
+      },
+      "verification_status": "INSTALLED_METADATA_RECORDED_NOT_FULL_SOURCE_AUDIT",
+      "redistribution": "Not vendored. Consult complete upstream distribution notices before redistribution."
+    },
+    {
+      "name": "idna",
+      "version": "3.20",
+      "publisher_metadata": "Kim Davies <kim+pypi@gumleaf.org>",
+      "original_project_urls": [
+        "Changelog, https://github.com/kjd/idna/blob/master/HISTORY.md",
+        "Issue tracker, https://github.com/kjd/idna/issues",
+        "Source, https://github.com/kjd/idna"
+      ],
+      "license_expression": "BSD-3-Clause",
+      "license_classifiers": [],
+      "license_files": [
+        {
+          "path_in_distribution": "idna-3.20.dist-info/licenses/LICENSE.md",
+          "sha256": "1a9a4f0e3d479a27240ddd59a9137a66ab4a0f9dfdc8ca6188cc0bfd85187f04"
+        }
+      ],
+      "metadata_sha256": "dbd8c14c1e4ca1e0c9824a6dbc7cbbf78884f38eb52d91148cd3025f671e4b85",
+      "source_artifact": {
+        "url": "https://files.pythonhosted.org/packages/f5/08/8eea9d4b8302028f3abb2c0813953f7aec26d33b7a8960ed760e65ff29fa/idna-3.20.tar.gz",
+        "hash": "sha256:a7db850025b95ded1eae8a46181a1a6c56c92c96f0e2b005d9ff8dc0210cab44",
+        "size": 216463,
+        "upload-time": "2026-09-17T14:11:04.752Z"
+      },
+      "verification_status": "INSTALLED_METADATA_RECORDED_NOT_FULL_SOURCE_AUDIT",
+      "redistribution": "Not vendored. Consult complete upstream distribution notices before redistribution."
+    },
+    {
+      "name": "iniconfig",
+      "version": "2.3.1",
+      "publisher_metadata": "Ronny Pfannschmidt <opensource@ronnypfannschmidt.de>, Holger Krekel <holger.krekel@gmail.com>",
+      "original_project_urls": [
+        "Homepage, https://github.com/pytest-dev/iniconfig"
+      ],
+      "license_expression": "MIT",
+      "license_classifiers": [],
+      "license_files": [
+        {
+          "path_in_distribution": "iniconfig-2.3.1.dist-info/licenses/LICENSE",
+          "sha256": "3409fa91f7ace557894632676656e32264fe5ef7581535725dc9a23774551bd4"
+        }
+      ],
+      "metadata_sha256": "47c2c35d936f5c649d8074c6464719a42966a67b5cebad01e3e5784cf090cfb6",
+      "source_artifact": {
+        "url": "https://files.pythonhosted.org/packages/01/e1/2069291243c926a2ff1cd706c7f3eeb9b62144bf60f77c9fb9ff2fb26bd3/iniconfig-2.3.1.tar.gz",
+        "hash": "sha256:67f4b9c50da0dedf52af349e7749a80a9057a5031199791b906c3bb3ae878960",
+        "size": 21209,
+        "upload-time": "2026-10-06T22:48:38.076Z"
+      },
+      "verification_status": "INSTALLED_METADATA_RECORDED_NOT_FULL_SOURCE_AUDIT",
+      "redistribution": "Not vendored. Consult complete upstream distribution notices before redistribution."
+    },
+    {
+      "name": "jsonpatch",
+      "version": "1.48",
+      "publisher_metadata": "Stefan K\u00f6gl",
+      "original_project_urls": [
+        "Website, https://github.com/stefankoegl/python-json-patch",
+        "Repository, https://github.com/stefankoegl/python-json-patch.git",
+        "Documentation, https://python-json-patch.readthedocs.io/",
+        "PyPI, https://pypi.org/pypi/jsonpatch",
+        "Tests, https://github.com/stefankoegl/python-json-patch/actions",
+        "Test Coverage, https://coveralls.io/github/stefankoegl/python-json-patch"
+      ],
+      "license_expression": "BSD-3-Clause",
+      "license_classifiers": [],
+      "license_files": [
+        {
+          "path_in_distribution": "jsonpatch-1.48.dist-info/licenses/LICENSE",
+          "sha256": "4393eb6733fa1e367f41769b382f4f1be7bf0daeb1e243ed92b3f5d8bafd236f"
+        }
+      ],
+      "metadata_sha256": "8c901f8f5b60824e8d8d513ed23a397b0d1bf2d762ac85c5dbc71c616dc727ea",
+      "source_artifact": {
+        "url": "https://files.pythonhosted.org/packages/9c/b5/0236966b8a3d5b9bf147ea81932c0cd59358a77497bdb95d137e5ee3f080/jsonpatch-1.48.tar.gz",
+        "hash": "sha256:81e9a03754137a1201d9b534ddd599cc0eb5983fe941bce238dc8a76e442bb94",
+        "size": 85549,
+        "upload-time": "2026-11-19T21:16:43.769Z"
+      },
+      "verification_status": "INSTALLED_METADATA_RECORDED_NOT_FULL_SOURCE_AUDIT",
+      "redistribution": "Not vendored. Consult complete upstream distribution notices before redistribution."
+    },
+    {
+      "name": "jsonpointer",
+      "version": "3.12",
+      "publisher_metadata": "Stefan K\u00f6gl",
+      "original_project_urls": [],
+      "license_expression": "BSD-3-Clause",
+      "license_classifiers": [],
+      "license_files": [
+        {
+          "path_in_distribution": "jsonpointer-3.12.dist-info/licenses/LICENSE.txt",
+          "sha256": "d8b24f15d472885f788a2d6e985850f264627b86012a17bb242c83f310d907e5"
+        }
+      ],
+      "metadata_sha256": "a164bc304cf06acb32574452e945445dc697ca0a9008e956a690e68271539ffb",
+      "source_artifact": {
+        "url": "https://files.pythonhosted.org/packages/46/cb/2c3112a061a718d93866c2555dad1e9d53865e4703d0f3be550d252b277b/jsonpointer-3.12.tar.gz",
+        "hash": "sha256:7a3dcc11b64053eaa9c549e85e413f8d40a075215f793a331bed9182a14251ae",
+        "size": 23217,
+        "upload-time": "2026-11-11T09:34:22.894Z"
+      },
+      "verification_status": "INSTALLED_METADATA_RECORDED_NOT_FULL_SOURCE_AUDIT",
+      "redistribution": "Not vendored. Consult complete upstream distribution notices before redistribution."
+    },
+    {
+      "name": "langchain-core",
+      "version": "1.8.5",
+      "publisher_metadata": null,
+      "original_project_urls": [
+        "Homepage, https://docs.langchain.com/",
+        "Documentation, https://reference.langchain.com/python/langchain_core/",
+        "Repository, https://github.com/langchain-ai/langchain",
+        "Issues, https://github.com/langchain-ai/langchain/issues",
+        "Changelog, https://github.com/langchain-ai/langchain/releases?q=%22langchain-core%3D%3D1%22",
+        "Twitter, https://x.com/langchain_oss",
+        "Slack, https://www.langchain.com/join-community",
+        "Reddit, https://www.reddit.com/r/LangChain/"
+      ],
+      "license_expression": "MIT",
+      "license_classifiers": [
+        "License :: OSI Approved :: MIT License"
+      ],
+      "license_files": [
+        {
+          "path_in_distribution": "langchain_core-1.8.5.dist-info/licenses/LICENSE",
+          "sha256": "4ec67e4ca6e6721dba849b2ca82261597c86a61ee214bbf21416006b7b2d0478"
+        }
+      ],
+      "metadata_sha256": "fc390a566558a12d70762df403e60013e5d16c5abb77c9f078441193360c4cc1",
+      "source_artifact": {
+        "url": "https://files.pythonhosted.org/packages/8d/6c/467e7f073aa29d8b9338f699545b8618ec6fd221ec838711dea902455246/langchain_core-1.8.5.tar.gz",
+        "hash": "sha256:f0391367c1058ccec34dc248238415d8fccfa42db1727b937357888ff1da75cb",
+        "size": 1026333,
+        "upload-time": "2026-11-25T21:52:26.149Z"
+      },
+      "verification_status": "INSTALLED_METADATA_RECORDED_NOT_FULL_SOURCE_AUDIT",
+      "redistribution": "Not vendored. Consult complete upstream distribution notices before redistribution."
+    },
+    {
+      "name": "langchain-protocol",
+      "version": "0.0.22",
+      "publisher_metadata": null,
+      "original_project_urls": [
+        "Homepage, https://github.com/langchain-ai/agent-protocol/tree/main/streaming",
+        "Repository, https://github.com/langchain-ai/agent-protocol",
+        "Issues, https://github.com/langchain-ai/agent-protocol/issues"
+      ],
+      "license_expression": "MIT",
+      "license_classifiers": [
+        "License :: OSI Approved :: MIT License"
+      ],
+      "license_files": [
+        {
+          "path_in_distribution": "langchain_protocol-0.0.22.dist-info/licenses/LICENSE",
+          "sha256": "893e6e30275896912c21c77f9f7c112aba85fd985d05b26a29424cf7e511d177"
+        }
+      ],
+      "metadata_sha256": "b9020b94e3a972722dc29a674b1cb4a3a15f3e0fdff3f3f0a30758b3f39cf5a5",
+      "source_artifact": {
+        "url": "https://files.pythonhosted.org/packages/a2/5c/94ffa0c0b9445ac284bf7c0aebf2fa3a32bdf27c20aaf2f061746375b670/langchain_protocol-0.0.22.tar.gz",
+        "hash": "sha256:61267bc9f478c9df35ccdafd9fdf556b2698435232d59def54b3809bb02585bb",
+        "size": 6508,
+        "upload-time": "2026-11-19T15:47:56.068Z"
+      },
+      "verification_status": "INSTALLED_METADATA_RECORDED_NOT_FULL_SOURCE_AUDIT",
+      "redistribution": "Not vendored. Consult complete upstream distribution notices before redistribution."
+    },
+    {
+      "name": "langgraph",
+      "version": "1.2.24",
+      "publisher_metadata": null,
+      "original_project_urls": [
+        "Homepage, https://docs.langchain.com/oss/python/langgraph/overview",
+        "Documentation, https://reference.langchain.com/python/langgraph/",
+        "Source, https://github.com/langchain-ai/langgraph/tree/main/libs/langgraph",
+        "Changelog, https://github.com/langchain-ai/langgraph/releases",
+        "Twitter, https://x.com/langchain_oss",
+        "Slack, https://www.langchain.com/join-community",
+        "Reddit, https://www.reddit.com/r/LangChain/"
+      ],
+      "license_expression": "MIT",
+      "license_classifiers": [],
+      "license_files": [
+        {
+          "path_in_distribution": "langgraph-1.2.24.dist-info/licenses/LICENSE",
+          "sha256": "d9bb52f2e3540d60ff50d8f0f5b6ba649b7fd346948c4c3d086c8afb120763c7"
+        }
+      ],
+      "metadata_sha256": "71dff603384ea28305f32fefbe2aca7b9dea48e0cf9648c09a088fb24b38ae0a",
+      "source_artifact": {
+        "url": "https://files.pythonhosted.org/packages/dd/78/cfe1c6601ae7f6c95c29faae1f884b7eaa5eb1ae624d2d89f4b57ac91dfb/langgraph-1.2.24.tar.gz",
+        "hash": "sha256:86b0dd611b7201cb393da2de0e064029c1bef520f11a5e6ee04be53c2a815bc7",
+        "size": 801064,
+        "upload-time": "2026-11-20T01:10:14.129Z"
+      },
+      "verification_status": "INSTALLED_METADATA_RECORDED_NOT_FULL_SOURCE_AUDIT",
+      "redistribution": "Not vendored. Consult complete upstream distribution notices before redistribution."
+    },
+    {
+      "name": "langgraph-checkpoint",
+      "version": "4.3.2",
+      "publisher_metadata": null,
+      "original_project_urls": [
+        "Source, https://github.com/langchain-ai/langgraph/tree/main/libs/checkpoint",
+        "Twitter, https://x.com/langchain_oss",
+        "Slack, https://www.langchain.com/join-community",
+        "Reddit, https://www.reddit.com/r/LangChain/"
+      ],
+      "license_expression": "MIT",
+      "license_classifiers": [],
+      "license_files": [
+        {
+          "path_in_distribution": "langgraph_checkpoint-4.3.2.dist-info/licenses/LICENSE",
+          "sha256": "d9bb52f2e3540d60ff50d8f0f5b6ba649b7fd346948c4c3d086c8afb120763c7"
+        }
+      ],
+      "metadata_sha256": "5b121008b7cd227f549caf971920904ed2431fbe22d885bff9a8866e4db1053e",
+      "source_artifact": {
+        "url": "https://files.pythonhosted.org/packages/27/1e/8c885180ba6a57bff177b9ecb2e273aa32d9d29a093ba0a5214ef8f5136f/langgraph_checkpoint-4.3.2.tar.gz",
+        "hash": "sha256:fcab8468c7e965d7055e2a35c253d73a145624ef4728b150ca7c361f4afca286",
+        "size": 185401,
+        "upload-time": "2026-11-14T01:31:05.25Z"
+      },
+      "verification_status": "INSTALLED_METADATA_RECORDED_NOT_FULL_SOURCE_AUDIT",
+      "redistribution": "Not vendored. Consult complete upstream distribution notices before redistribution."
+    },
+    {
+      "name": "langgraph-prebuilt",
+      "version": "1.1.3",
+      "publisher_metadata": null,
+      "original_project_urls": [
+        "Source, https://github.com/langchain-ai/langgraph/tree/main/libs/prebuilt",
+        "Twitter, https://x.com/langchain_oss",
+        "Slack, https://www.langchain.com/join-community",
+        "Reddit, https://www.reddit.com/r/LangChain/"
+      ],
+      "license_expression": "MIT",
+      "license_classifiers": [],
+      "license_files": [
+        {
+          "path_in_distribution": "langgraph_prebuilt-1.1.3.dist-info/licenses/LICENSE",
+          "sha256": "d9bb52f2e3540d60ff50d8f0f5b6ba649b7fd346948c4c3d086c8afb120763c7"
+        }
+      ],
+      "metadata_sha256": "b9ff4b4569d9783b74dfda2bf2c3463b5c1fc43511043ddb57d7b0d6910831d2",
+      "source_artifact": {
+        "url": "https://files.pythonhosted.org/packages/b5/51/e44110cba9383391e5fd41ff3a5832712f988bb9152a95f6ccb8e7b89bba/langgraph_prebuilt-1.1.3.tar.gz",
+        "hash": "sha256:7ee72332e925000e3d24d2d491dd0ebb9d3a44dbffe650185943b730a832cf6d",
+        "size": 183612,
+        "upload-time": "2026-11-19T05:26:06.632Z"
+      },
+      "verification_status": "INSTALLED_METADATA_RECORDED_NOT_FULL_SOURCE_AUDIT",
+      "redistribution": "Not vendored. Consult complete upstream distribution notices before redistribution."
+    },
+    {
+      "name": "langgraph-sdk",
+      "version": "0.4.14",
+      "publisher_metadata": null,
+      "original_project_urls": [
+        "Source, https://github.com/langchain-ai/langgraph/tree/main/libs/sdk-py",
+        "Twitter, https://x.com/langchain_oss",
+        "Slack, https://www.langchain.com/join-community",
+        "Reddit, https://www.reddit.com/r/LangChain/"
+      ],
+      "license_expression": "MIT",
+      "license_classifiers": [],
+      "license_files": [
+        {
+          "path_in_distribution": "langgraph_sdk-0.4.14.dist-info/licenses/LICENSE",
+          "sha256": "d9bb52f2e3540d60ff50d8f0f5b6ba649b7fd346948c4c3d086c8afb120763c7"
+        }
+      ],
+      "metadata_sha256": "747454eb316e87f31165e2d9e491d2dc72743e25940b3589e89d91e0203b6f7f",
+      "source_artifact": {
+        "url": "https://files.pythonhosted.org/packages/28/4d/d26d0393fa9a305199ebc4fbc2550b9b5b4fd33603bd8bd149ad6b84616f/langgraph_sdk-0.4.14.tar.gz",
+        "hash": "sha256:13eb1fee92504d87c1f0f43c8e213e7ba0a46bd23a07e3198e413d48efac5833",
+        "size": 371481,
+        "upload-time": "2026-11-06T03:03:23.191Z"
+      },
+      "verification_status": "INSTALLED_METADATA_RECORDED_NOT_FULL_SOURCE_AUDIT",
+      "redistribution": "Not vendored. Consult complete upstream distribution notices before redistribution."
+    },
+    {
+      "name": "langsmith",
+      "version": "0.16.3",
+      "publisher_metadata": "LangChain",
+      "original_project_urls": [
+        "Homepage, https://github.com/langchain-ai/langsmith-python",
+        "Repository, https://github.com/langchain-ai/langsmith-python"
+      ],
+      "license_expression": "MIT",
+      "license_classifiers": [
+        "License :: OSI Approved :: MIT License"
+      ],
+      "license_files": [
+        {
+          "path_in_distribution": "langsmith-0.16.3.dist-info/licenses/LICENSE",
+          "sha256": "b309deba813e5bef2c128236a105d0eb74197aaf4ede3861730bdc0e5c5edfbb"
+        }
+      ],
+      "metadata_sha256": "c1fcf4779f00808df09a83b1a7820d543789d8001a1737cb67b894bb401b7c89",
+      "source_artifact": {
+        "url": "https://files.pythonhosted.org/packages/03/46/3904adfe4d30a4f20a585650c394467755769f222d1933833146601ddb62/langsmith-0.16.3.tar.gz",
+        "hash": "sha256:d0e269f95686130670259929d00a99e5a1b94f660ba750098c9eab60b97a772a",
+        "size": 5141405,
+        "upload-time": "2026-11-29T17:51:50.243Z"
+      },
+      "verification_status": "INSTALLED_METADATA_RECORDED_NOT_FULL_SOURCE_AUDIT",
+      "redistribution": "Not vendored. Consult complete upstream distribution notices before redistribution."
+    },
+    {
+      "name": "numpy",
+      "version": "2.5.5",
+      "publisher_metadata": "Travis E. Oliphant et al.",
+      "original_project_urls": [
+        "homepage, https://numpy.org",
+        "documentation, https://numpy.org/doc/",
+        "source, https://github.com/numpy/numpy",
+        "download, https://pypi.org/project/numpy/#files",
+        "tracker, https://github.com/numpy/numpy/issues",
+        "release notes, https://numpy.org/doc/stable/release"
+      ],
+      "license_expression": "BSD-3-Clause AND 0BSD AND MIT AND Zlib AND CC0-1.0",
+      "license_classifiers": [],
+      "license_files": [
+        {
+          "path_in_distribution": "numpy-2.5.5.dist-info/licenses/LICENSE.txt",
+          "sha256": "a804dff0ead9fadc5293456410bcbfc32bf024be9c4513459663fb7b442d2341"
+        },
+        {
+          "path_in_distribution": "numpy-2.5.5.dist-info/licenses/numpy/_core/include/numpy/libdivide/LICENSE.txt",
+          "sha256": "d544761558b510866c21f7e8a2d5716fca76e0b98117e3b6b86314db7244d150"
+        },
+        {
+          "path_in_distribution": "numpy-2.5.5.dist-info/licenses/numpy/_core/src/common/pythoncapi-compat/COPYING",
+          "sha256": "aea41976c720f91bd19725c16916a1ace40eb1ea42620d340e587a5de4bbcea0"
+        },
+        {
+          "path_in_distribution": "numpy-2.5.5.dist-info/licenses/numpy/_core/src/highway/LICENSE",
+          "sha256": "d208152e2777ffd0126eacc1bd21c0320d69e4e6b622d21a2a12a47e8ef73763"
+        },
+        {
+          "path_in_distribution": "numpy-2.5.5.dist-info/licenses/numpy/_core/src/npysort/x86-simd-sort/LICENSE.md",
+          "sha256": "a732977853530066790c42817087f4829b518dd98d340c916acbfd227e39d3cb"
+        },
+        {
+          "path_in_distribution": "numpy-2.5.5.dist-info/licenses/numpy/_core/src/umath/svml/LICENSE",
+          "sha256": "585483905b13d4b42f800c55ba99e89d6e2e33ccd5f503e201c07531d148ff41"
+        },
+        {
+          "path_in_distribution": "numpy-2.5.5.dist-info/licenses/numpy/fft/pocketfft/LICENSE.md",
+          "sha256": "8db000e158c162e7249787852d8c69764706502ccee725c06641b31c1e95c8af"
+        },
+        {
+          "path_in_distribution": "numpy-2.5.5.dist-info/licenses/numpy/linalg/lapack_lite/LICENSE.txt",
+          "sha256": "19060ef465e1797d682ee0fc3081bd25ab1395e995e43d25c9d13c95d9a3cd6b"
+        },
+        {
+          "path_in_distribution": "numpy-2.5.5.dist-info/licenses/numpy/ma/LICENSE",
+          "sha256": "d78dbb208b80d92b4d333e41a4baae50d12444f46e53199fa7726a91de6e2da7"
+        },
+        {
+          "path_in_distribution": "numpy-2.5.5.dist-info/licenses/numpy/random/LICENSE.md",
+          "sha256": "b4bc2f4fa1c95778f1ed3dd8f14706bece399475b978f9f34b5d3cd72521b48a"
+        },
+        {
+          "path_in_distribution": "numpy-2.5.5.dist-info/licenses/numpy/random/src/distributions/LICENSE.md",
+          "sha256": "cf5619f25b112d5ce7c896efffc8e610bcb345dfadcc19f2c1460aa48fff2c9e"
+        },
+        {
+          "path_in_distribution": "numpy-2.5.5.dist-info/licenses/numpy/random/src/mt19937/LICENSE.md",
+          "sha256": "92c10699884321f1c2947fe2a70ab23b0fbf1507f756d89dd08f38c61fc3d4fa"
+        },
+        {
+          "path_in_distribution": "numpy-2.5.5.dist-info/licenses/numpy/random/src/pcg64/LICENSE.md",
+          "sha256": "41190663b77bee5302386495a07b7eabfbfa571aa0ae2f11da6764162062fc4f"
+        },
+        {
+          "path_in_distribution": "numpy-2.5.5.dist-info/licenses/numpy/random/src/philox/LICENSE.md",
+          "sha256": "322ac46d870c8aeead6c53adcccc839296fb3c8e456eae155081297daf7f8013"
+        },
+        {
+          "path_in_distribution": "numpy-2.5.5.dist-info/licenses/numpy/random/src/sfc64/LICENSE.md",
+          "sha256": "28cad82ce1379dc529df30da78ec012d7d0d1d576b03ddcb93388aee53659f59"
+        },
+        {
+          "path_in_distribution": "numpy-2.5.5.dist-info/licenses/numpy/random/src/splitmix64/LICENSE.md",
+          "sha256": "454ec7350e478e037061850b67395753b425b1cb0a34bbc26290b020bf89d763"
+        },
+        {
+          "path_in_distribution": "numpy/_core/include/numpy/random/LICENSE.txt",
+          "sha256": "d544761558b510866c21f7e8a2d5716fca76e0b98117e3b6b86314db7244d150"
+        },
+        {
+          "path_in_distribution": "numpy/ma/LICENSE",
+          "sha256": "d78dbb208b80d92b4d333e41a4baae50d12444f46e53199fa7726a91de6e2da7"
+        },
+        {
+          "path_in_distribution": "numpy/random/LICENSE.md",
+          "sha256": "b4bc2f4fa1c95778f1ed3dd8f14706bece399475b978f9f34b5d3cd72521b48a"
+        }
+      ],
+      "metadata_sha256": "b184c8d5951f32a8b8b080ff80744e0b80523783061402446a5dcaf52dc40bff",
+      "source_artifact": {
+        "url": "https://files.pythonhosted.org/packages/4e/3a/8770c288c47f0b5c2a786d3c20e79f66fd245f2d42cd232d7cd5e00e83e5/numpy-2.5.5.tar.gz",
+        "hash": "sha256:5cddc243c75114ba845f01b1f87aca1572dbf7b6c2d88636ed3e1d2bccd7f1bf",
+        "size": 20873892,
+        "upload-time": "2026-11-15T21:32:28.607Z"
+      },
+      "verification_status": "INSTALLED_METADATA_RECORDED_NOT_FULL_SOURCE_AUDIT",
+      "redistribution": "Not vendored. Consult complete upstream distribution notices before redistribution."
+    },
+    {
+      "name": "opentelemetry-api",
+      "version": "1.45.2",
+      "publisher_metadata": "OpenTelemetry Authors <cncf-opentelemetry-contributors@lists.cncf.io>",
+      "original_project_urls": [
+        "Homepage, https://github.com/open-telemetry/opentelemetry-python/tree/main/opentelemetry-api",
+        "Repository, https://github.com/open-telemetry/opentelemetry-python"
+      ],
+      "license_expression": "Apache-2.0",
+      "license_classifiers": [],
+      "license_files": [
+        {
+          "path_in_distribution": "opentelemetry_api-1.45.2.dist-info/licenses/LICENSE",
+          "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+        }
+      ],
+      "metadata_sha256": "aa93f63be0d6d1f662966e67b22a77c0d9966752e3a32ad87c1347f595cea7cb",
+      "source_artifact": {
+        "url": "https://files.pythonhosted.org/packages/19/14/cf3a6b6448849656e1e5f4e2101f3988dc6789724050096aba1bc5ccf592/opentelemetry_api-1.45.2.tar.gz",
+        "hash": "sha256:d7b0008e21e5fd61cbe7a7f34ca3b6905a78ab677d9bc395e299359c75cda6b4",
+        "size": 73277,
+        "upload-time": "2026-10-29T17:29:37.888Z"
+      },
+      "verification_status": "INSTALLED_METADATA_RECORDED_NOT_FULL_SOURCE_AUDIT",
+      "redistribution": "Not vendored. Consult complete upstream distribution notices before redistribution."
+    },
+    {
+      "name": "orjson",
+      "version": "3.13.0",
+      "publisher_metadata": null,
+      "original_project_urls": [
+        "changelog, https://github.com/ijl/orjson/blob/master/CHANGELOG.md",
+        "documentation, https://github.com/ijl/orjson",
+        "source, https://github.com/ijl/orjson"
+      ],
+      "license_expression": "MPL-2.0 AND (Apache-2.0 OR MIT)",
+      "license_classifiers": [
+        "License :: OSI Approved :: Apache Software License",
+        "License :: OSI Approved :: MIT License",
+        "License :: OSI Approved :: Mozilla Public License 2.0 (MPL 2.0)"
+      ],
+      "license_files": [
+        {
+          "path_in_distribution": "orjson-3.13.0.dist-info/licenses/LICENSE-APACHE",
+          "sha256": "7cfd738c53d61c79f07e348f622bf7707c9084237054d37fbe07788a75f5881c"
+        },
+        {
+          "path_in_distribution": "orjson-3.13.0.dist-info/licenses/LICENSE-MIT",
+          "sha256": "36516aefdc84c5d5a1e7485425913a22dbda69eb1930c5e84d6ae4972b5194b9"
+        },
+        {
+          "path_in_distribution": "orjson-3.13.0.dist-info/licenses/LICENSE-MPL-2.0",
+          "sha256": "9303ea1cfbf049945652668089d753fb1a7e1f2e52c680615c3d2cea7515c118"
+        }
+      ],
+      "metadata_sha256": "4b64a33cb3c47299ae9afe9919c67fb5159e89d086857a4fe74c727044c98612",
+      "source_artifact": {
+        "url": "https://files.pythonhosted.org/packages/f2/72/380b97dc45bd162d23afe5194721ef678d9eac7cfaa549fe2873f7f0a518/orjson-3.13.0.tar.gz",
+        "hash": "sha256:d1de5eb04485110c5da4c657e49168995d55e076b1ce60f1a042e254f4186c4f",
+        "size": 2732604,
+        "upload-time": "2026-10-07T14:09:25.719Z"
+      },
+      "verification_status": "INSTALLED_METADATA_RECORDED_NOT_FULL_SOURCE_AUDIT",
+      "redistribution": "Not vendored. Consult complete upstream distribution notices before redistribution."
+    },
+    {
+      "name": "ormsgpack",
+      "version": "1.13.1",
+      "publisher_metadata": "Aviram Hassan <aviramyhassan@gmail.com>, Emanuele Giaquinta <emanuele.giaquinta@gmail.com>",
+      "original_project_urls": [
+        "Homepage, https://github.com/ormsgpack/ormsgpack"
+      ],
+      "license_expression": "Apache-2.0 OR MIT",
+      "license_classifiers": [
+        "License :: OSI Approved :: Apache Software License",
+        "License :: OSI Approved :: MIT License"
+      ],
+      "license_files": [
+        {
+          "path_in_distribution": "ormsgpack-1.13.1.dist-info/licenses/LICENSE-APACHE",
+          "sha256": "7cfd738c53d61c79f07e348f622bf7707c9084237054d37fbe07788a75f5881c"
+        },
+        {
+          "path_in_distribution": "ormsgpack-1.13.1.dist-info/licenses/LICENSE-MIT",
+          "sha256": "36516aefdc84c5d5a1e7485425913a22dbda69eb1930c5e84d6ae4972b5194b9"
+        }
+      ],
+      "metadata_sha256": "55478f0e5d44f5b02d6852b1d1d4e649f319527ce8e5bb122cdda850e77fd1d2",
+      "source_artifact": {
+        "url": "https://files.pythonhosted.org/packages/aa/cf/6fc4c892122f46d0660fa99e9a07514511bb6b33865e1629af88d7534ed9/ormsgpack-1.13.1.tar.gz",
+        "hash": "sha256:803143ae0ab68e55baa14967595332e5c372b7f27f1ddf1b5b115329b17ccc41",
+        "size": 45002,
+        "upload-time": "2026-11-08T19:30:36.83Z"
+      },
+      "verification_status": "INSTALLED_METADATA_RECORDED_NOT_FULL_SOURCE_AUDIT",
+      "redistribution": "Not vendored. Consult complete upstream distribution notices before redistribution."
+    },
+    {
+      "name": "packaging",
+      "version": "26.4",
+      "publisher_metadata": "Donald Stufft <donald@stufft.io>",
+      "original_project_urls": [
+        "Documentation, https://packaging.pypa.io/",
+        "Source, https://github.com/pypa/packaging"
+      ],
+      "license_expression": "Apache-2.0 OR BSD-2-Clause",
+      "license_classifiers": [],
+      "license_files": [
+        {
+          "path_in_distribution": "packaging-26.4.dist-info/licenses/LICENSE",
+          "sha256": "cad1ef5bd340d73e074ba614d26f7deaca5c7940c3d8c34852e65c4909686c48"
+        },
+        {
+          "path_in_distribution": "packaging-26.4.dist-info/licenses/LICENSE.APACHE",
+          "sha256": "0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594"
+        },
+        {
+          "path_in_distribution": "packaging-26.4.dist-info/licenses/LICENSE.BSD",
+          "sha256": "b70e7e9b742f1cc6f948b34c16aa39ffece94196364bc88ff0d2180f0028fac5"
+        }
+      ],
+      "metadata_sha256": "f2fe7a3440ed0e67f703ec9cf0275c9f9b27be0eae3844258606caa7b0c56d62",
+      "source_artifact": {
+        "url": "https://files.pythonhosted.org/packages/c3/75/ffb1dc0ed12352139fb4ca0e3fde4325a23e3d0f3f40efe89717bc4f557b/packaging-26.4.tar.gz",
+        "hash": "sha256:c4b671c41ddb9bf26e543c37723610d28fb6bf7affc4da17cf048d419d2c062a",
+        "size": 355877,
+        "upload-time": "2026-11-23T21:44:11.152Z"
+      },
+      "verification_status": "INSTALLED_METADATA_RECORDED_NOT_FULL_SOURCE_AUDIT",
+      "redistribution": "Not vendored. Consult complete upstream distribution notices before redistribution."
+    },
+    {
+      "name": "pluggy",
+      "version": "1.7.0",
+      "publisher_metadata": "Holger Krekel",
+      "original_project_urls": [
+        "Homepage, https://github.com/pytest-dev/pluggy",
+        "Documentation, https://pluggy.readthedocs.io/",
+        "Changelog, https://pluggy.readthedocs.io/en/latest/changelog.html",
+        "Repository, https://github.com/pytest-dev/pluggy",
+        "Issues, https://github.com/pytest-dev/pluggy/issues",
+        "Funding, https://tidelift.com/subscription/pkg/pypi-pluggy"
+      ],
+      "license_expression": "MIT",
+      "license_classifiers": [
+        "License :: OSI Approved :: MIT License"
+      ],
+      "license_files": [
+        {
+          "path_in_distribution": "pluggy-1.7.0.dist-info/licenses/LICENSE",
+          "sha256": "d6b65e6c213a5d0b577911d34d6e5949b9f59d76c238c5071a2f3fc16cfb2606"
+        }
+      ],
+      "metadata_sha256": "20ac8237e37f1d6e7e75500cd663015177ba80c1a1a595ff6bae18a539ff8a2c",
+      "source_artifact": {
+        "url": "https://files.pythonhosted.org/packages/bf/db/7fc19e6f2dc92a966727031389fc2e08b558f0f25eb7403c1119ad4713cd/pluggy-1.7.0.tar.gz",
+        "hash": "sha256:d1eaa46ebb595891b860ab086b4d09c8588af65ebd4361b8e8f4bb8920b90ba8",
+        "size": 123304,
+        "upload-time": "2026-10-15T09:50:58.343Z"
+      },
+      "verification_status": "INSTALLED_METADATA_RECORDED_NOT_FULL_SOURCE_AUDIT",
+      "redistribution": "Not vendored. Consult complete upstream distribution notices before redistribution."
+    },
+    {
+      "name": "pydantic",
+      "version": "2.14.4",
+      "publisher_metadata": "Samuel Colvin <s@muelcolvin.com>, Eric Jolibois <em.jolibois@gmail.com>, Hasan Ramezani <hasan.r67@gmail.com>, Adrian Garcia Badaracco <1755071+adriangb@users.noreply.github.com>, Terrence Dorsey <terry@pydantic.dev>, David Montague <david@pydantic.dev>, Serge Matveenko <lig@countzero.co>, Marcelo Trylesinski <marcelotryle@gmail.com>, Sydney Runkle <sydneymarierunkle@gmail.com>, David Hewitt <mail@davidhewitt.dev>, Alex Hall <alex.mojaki@gmail.com>, Victorien Plot <contact@vctrn.dev>",
+      "original_project_urls": [
+        "Homepage, https://github.com/pydantic/pydantic",
+        "Documentation, https://pydantic.dev/docs/validation/latest/get-started/",
+        "Funding, https://github.com/sponsors/samuelcolvin",
+        "Source, https://github.com/pydantic/pydantic",
+        "Changelog, https://pydantic.dev/docs/validation/latest/get-started/changelog/"
+      ],
+      "license_expression": "MIT",
+      "license_classifiers": [],
+      "license_files": [
+        {
+          "path_in_distribution": "pydantic-2.14.4.dist-info/licenses/LICENSE",
+          "sha256": "a9e186f3ca16b5eef84318e7a701721351a00cb7b8ae3a4394b67b49e3529ef3"
+        }
+      ],
+      "metadata_sha256": "8f5e54d1880bfcdd9a002ae23f584484f73347b8e67b9c0697fd2a450dc2baae",
+      "source_artifact": {
+        "url": "https://files.pythonhosted.org/packages/8e/25/3ec212432a6031b65f043eaca9c820ddf87c0d0aa330023e64f79fcb5db6/pydantic-2.14.4.tar.gz",
+        "hash": "sha256:7c19f1d46f8accf55a4617a6116e1ade64840870f397b846a2c53fb9019414ba",
+        "size": 927354,
+        "upload-time": "2026-11-19T12:57:39.767Z"
+      },
+      "verification_status": "INSTALLED_METADATA_RECORDED_NOT_FULL_SOURCE_AUDIT",
+      "redistribution": "Not vendored. Consult complete upstream distribution notices before redistribution."
+    },
+    {
+      "name": "pydantic_core",
+      "version": "2.50.5",
+      "publisher_metadata": "Samuel Colvin <s@muelcolvin.com>, Adrian Garcia Badaracco <1755071+adriangb@users.noreply.github.com>, David Montague <david@pydantic.dev>, David Hewitt <mail@davidhewitt.dev>, Sydney Runkle <sydneymarierunkle@gmail.com>, Victorien Plot <contact@vctrn.dev>",
+      "original_project_urls": [
+        "Funding, https://github.com/sponsors/samuelcolvin",
+        "Homepage, https://github.com/pydantic",
+        "Source, https://github.com/pydantic/pydantic/tree/main/pydantic-core"
+      ],
+      "license_expression": "MIT",
+      "license_classifiers": [],
+      "license_files": [
+        {
+          "path_in_distribution": "pydantic_core-2.50.5.dist-info/licenses/LICENSE",
+          "sha256": "fbe7f615f18d135c07000e5a86325db27f42c7729699ef166ac1f7a3f4586bf4"
+        }
+      ],
+      "metadata_sha256": "e2974df53f117ed0aa9af6b0ca3de6ee75ec50e774cf8a7499c8f80eaca07b75",
+      "source_artifact": {
+        "url": "https://files.pythonhosted.org/packages/fb/63/0ceb815a7762576027ce388544c573d440574f95afb1302a2496b96db548/pydantic_core-2.50.5.tar.gz",
+        "hash": "sha256:1e740886083ff95530d694e6a3f09ed914bcf92a496d16acd307c6c3484fc36d",
+        "size": 523285,
+        "upload-time": "2026-11-19T12:56:38.067Z"
+      },
+      "verification_status": "INSTALLED_METADATA_RECORDED_NOT_FULL_SOURCE_AUDIT",
+      "redistribution": "Not vendored. Consult complete upstream distribution notices before redistribution."
+    },
+    {
+      "name": "Pygments",
+      "version": "2.21.0",
+      "publisher_metadata": "Georg Brandl <georg@python.org>",
+      "original_project_urls": [
+        "Homepage, https://pygments.org",
+        "Documentation, https://pygments.org/docs",
+        "Source, https://github.com/pygments/pygments",
+        "Bug Tracker, https://github.com/pygments/pygments/issues",
+        "Changelog, https://github.com/pygments/pygments/blob/master/CHANGES"
+      ],
+      "license_expression": "BSD-2-Clause",
+      "license_classifiers": [],
+      "license_files": [
+        {
+          "path_in_distribution": "pygments-2.21.0.dist-info/licenses/LICENSE",
+          "sha256": "a9d66f1d526df02e29dce73436d34e56e8632f46c275bbdffc70569e882f9f17"
+        }
+      ],
+      "metadata_sha256": "1dde075570136774c706bf0009183a793fe0ee262e4a5590cc6eff8453eedd43",
+      "source_artifact": {
+        "url": "https://files.pythonhosted.org/packages/49/2e/ced460408999b33da6b31b0021b0f37d329e202d4169aeb164493778f25b/pygments-2.21.0.tar.gz",
+        "hash": "sha256:610ca751c9bc2492b38eb9a38a7fbc93edbbb2d7182edaf34e66ae493dee5c8c",
+        "size": 5005329,
+        "upload-time": "2026-08-17T08:02:48.824Z"
+      },
+      "verification_status": "INSTALLED_METADATA_RECORDED_NOT_FULL_SOURCE_AUDIT",
+      "redistribution": "Not vendored. Consult complete upstream distribution notices before redistribution."
+    },
+    {
+      "name": "pyproject_hooks",
+      "version": "1.3.3",
+      "publisher_metadata": "Thomas Kluyver <thomas@kluyver.me.uk>",
+      "original_project_urls": [
+        "Changelog, https://pyproject-hooks.readthedocs.io/en/latest/changelog.html",
+        "Documentation, https://pyproject-hooks.readthedocs.io/",
+        "Source, https://github.com/pypa/pyproject-hooks"
+      ],
+      "license_expression": "MIT",
+      "license_classifiers": [],
+      "license_files": [
+        {
+          "path_in_distribution": "pyproject_hooks-1.3.3.dist-info/licenses/LICENSE",
+          "sha256": "1b22b049b5267d6dfc23a67bf4a84d8ec04b9fdfb1a51d360e42b4342c8b4154"
+        }
+      ],
+      "metadata_sha256": "844e375bb28dcbe42a0502fbd9428d9ba4669db25028ee7a7afaa8dd7ada2e00",
+      "source_artifact": {
+        "url": "https://files.pythonhosted.org/packages/6d/5d/f2ddeef4a855a102aaae5e97826a0260007522ab504421b75addfdb1517c/pyproject_hooks-1.3.3.tar.gz",
+        "hash": "sha256:defda19b854fa0d3bd4f76ea4ddcba8abd7dcfcdd585a6690ade050744fc5f43",
+        "size": 21013,
+        "upload-time": "2026-09-16T08:58:03.999Z"
+      },
+      "verification_status": "INSTALLED_METADATA_RECORDED_NOT_FULL_SOURCE_AUDIT",
+      "redistribution": "Not vendored. Consult complete upstream distribution notices before redistribution."
+    },
+    {
+      "name": "pytest",
+      "version": "9.2.0",
+      "publisher_metadata": "Brianna Laugher, Bruno Oliveira, Floris Bruynooghe, Freya Bruhin, Holger Krekel, Others (See AUTHORS), Ronny Pfannschmidt",
+      "original_project_urls": [
+        "Changelog, https://docs.pytest.org/en/stable/changelog.html",
+        "Contact, https://docs.pytest.org/en/stable/contact.html",
+        "Funding, https://docs.pytest.org/en/stable/sponsor.html",
+        "Homepage, https://docs.pytest.org/en/latest/",
+        "Source, https://github.com/pytest-dev/pytest",
+        "Tracker, https://github.com/pytest-dev/pytest/issues"
+      ],
+      "license_expression": "MIT",
+      "license_classifiers": [],
+      "license_files": [
+        {
+          "path_in_distribution": "pytest-9.2.0.dist-info/licenses/LICENSE",
+          "sha256": "ca836a5f9ecca3b2f350230faa20a48fb8b145653b5568d784862df864706b9b"
+        }
+      ],
+      "metadata_sha256": "006823d1759e40b4546ff4296945eda3f0692e799f724bb235edd0512d42eead",
+      "source_artifact": {
+        "url": "https://files.pythonhosted.org/packages/79/42/bb4641652e58dedeac2ec51abc1f8cae4fee4ec63899a0999016229a0f2a/pytest-9.2.0.tar.gz",
+        "hash": "sha256:97c4f3b1f3c7414aa36465e09b8220f1d03627993bd51b1282e193753c80557b",
+        "size": 1797555,
+        "upload-time": "2026-10-27T21:30:20.728Z"
+      },
+      "verification_status": "INSTALLED_METADATA_RECORDED_NOT_FULL_SOURCE_AUDIT",
+      "redistribution": "Not vendored. Consult complete upstream distribution notices before redistribution."
+    },
+    {
+      "name": "PyYAML",
+      "version": "6.0.4",
+      "publisher_metadata": "Kirill Simonov",
+      "original_project_urls": [
+        "Bug Tracker, https://github.com/yaml/pyyaml/issues",
+        "CI, https://github.com/yaml/pyyaml/actions",
+        "Documentation, https://pyyaml.org/wiki/PyYAMLDocumentation",
+        "Mailing lists, http://lists.sourceforge.net/lists/listinfo/yaml-core",
+        "Source Code, https://github.com/yaml/pyyaml"
+      ],
+      "license_expression": "MIT",
+      "license_classifiers": [
+        "License :: OSI Approved :: MIT License"
+      ],
+      "license_files": [
+        {
+          "path_in_distribution": "pyyaml-6.0.4.dist-info/licenses/LICENSE",
+          "sha256": "8d3928f9dc4490fd635707cb88eb26bd764102a7282954307d3e5167a577e8a4"
+        }
+      ],
+      "metadata_sha256": "ad52ca347a4edcd0d4e10b51cd2e6e7107842313fa10c9206a70ce44ed65a760",
+      "source_artifact": {
+        "url": "https://files.pythonhosted.org/packages/76/b8/c0b780928e2fb1c87e9e375818c6f121da2398b071012d1747be300b83f4/pyyaml-6.0.4.tar.gz",
+        "hash": "sha256:e24bf71af8a432d7808fabff134d38dfe16d3cbb41f2873bb4b1e42422de0a1a",
+        "size": 136336,
+        "upload-time": "2026-11-20T23:37:05.977Z"
+      },
+      "verification_status": "INSTALLED_METADATA_RECORDED_NOT_FULL_SOURCE_AUDIT",
+      "redistribution": "Not vendored. Consult complete upstream distribution notices before redistribution."
+    },
+    {
+      "name": "requests",
+      "version": "2.34.2",
+      "publisher_metadata": "Kenneth Reitz <me@kennethreitz.org>",
+      "original_project_urls": [
+        "Documentation, https://requests.readthedocs.io",
+        "Source, https://github.com/psf/requests"
+      ],
+      "license_expression": "Apache-2.0",
+      "license_classifiers": [
+        "License :: OSI Approved :: Apache Software License"
+      ],
+      "license_files": [
+        {
+          "path_in_distribution": "requests-2.34.2.dist-info/licenses/LICENSE",
+          "sha256": "09e8a9bcec8067104652c168685ab0931e7868f9c8284b66f5ae6edae5f1130b"
+        },
+        {
+          "path_in_distribution": "requests-2.34.2.dist-info/licenses/NOTICE",
+          "sha256": "f5110972dedad2b4e9d314518daf3b7d72d6e02e499acd802181de6f74571dcc"
+        }
+      ],
+      "metadata_sha256": "8c384ba3e979480faae2859d3c5e6c1276dd2c3616e322e124d52c8cfc556f27",
+      "source_artifact": {
+        "url": "https://files.pythonhosted.org/packages/ac/c3/e2a2b89f2d3e2179abd6d00ebd70bff6273f37fb3e0cc209f48b39d00cbf/requests-2.34.2.tar.gz",
+        "hash": "sha256:f288924cae4e29463698d6d60bc6a4da69c89185ad1e0bcc4104f584e960b9ed",
+        "size": 142856,
+        "upload-time": "2026-05-14T19:25:27.735Z"
+      },
+      "verification_status": "INSTALLED_METADATA_RECORDED_NOT_FULL_SOURCE_AUDIT",
+      "redistribution": "Not vendored. Consult complete upstream distribution notices before redistribution."
+    },
+    {
+      "name": "requests-toolbelt",
+      "version": "1.0.0",
+      "publisher_metadata": "Ian Cordasco, Cory Benfield",
+      "original_project_urls": [
+        "Changelog, https://github.com/requests/toolbelt/blob/master/HISTORY.rst",
+        "Source, https://github.com/requests/toolbelt"
+      ],
+      "license_expression": "Apache 2.0",
+      "license_classifiers": [
+        "License :: OSI Approved :: Apache Software License"
+      ],
+      "license_files": [
+        {
+          "path_in_distribution": "requests_toolbelt-1.0.0.dist-info/LICENSE",
+          "sha256": "1f8cf8bdacd98ed6d36d0fec0c07f7765acebd6e81205962ab5146023b3c858d"
+        }
+      ],
+      "metadata_sha256": "fa52f26237cc8d148d25c5746fdca499a56d0e765e69095cc3564a07cce23967",
+      "source_artifact": {
+        "url": "https://files.pythonhosted.org/packages/f3/61/d7545dafb7ac2230c70d38d31cbfe4cc64f7144dc41f6e4e4b78ecd9f5bb/requests-toolbelt-1.0.0.tar.gz",
+        "hash": "sha256:7681a0a3d047012b5bdc0ee37d7f8f07ebe76ab08caeccfc3921ce23c88d5bc6",
+        "size": 206888,
+        "upload-time": "2023-05-01T04:11:33.229Z"
+      },
+      "verification_status": "INSTALLED_METADATA_RECORDED_NOT_FULL_SOURCE_AUDIT",
+      "redistribution": "Not vendored. Consult complete upstream distribution notices before redistribution."
+    },
+    {
+      "name": "ruff",
+      "version": "0.17.6",
+      "publisher_metadata": "\"Astral Software Inc.\" <hey@astral.sh>",
+      "original_project_urls": [
+        "Changelog, https://github.com/astral-sh/ruff/blob/main/CHANGELOG.md",
+        "Documentation, https://docs.astral.sh/ruff/",
+        "Repository, https://github.com/astral-sh/ruff"
+      ],
+      "license_expression": "MIT",
+      "license_classifiers": [],
+      "license_files": [
+        {
+          "path_in_distribution": "ruff-0.17.6.dist-info/licenses/LICENSE",
+          "sha256": "2597d854122b77ddc71971564ca2350a37608575ce324adc5650a2b2051c8f18"
+        }
+      ],
+      "metadata_sha256": "1c69fd41fc379184e6a05c90249589cf7289fb6548219aba2ea5a53594bcdad8",
+      "source_artifact": {
+        "url": "https://files.pythonhosted.org/packages/df/8e/6929d337aa5380aafc7355f3149f3ccfe55cba5fdd34a045697ebaceb5a0/ruff-0.17.6.tar.gz",
+        "hash": "sha256:2b04276561331300325040bdca21460770029ec574d4c479099e39e8ad1ed43c",
+        "size": 5374388,
+        "upload-time": "2026-11-19T15:56:27.106Z"
+      },
+      "verification_status": "INSTALLED_METADATA_RECORDED_NOT_FULL_SOURCE_AUDIT",
+      "redistribution": "Not vendored. Consult complete upstream distribution notices before redistribution."
+    },
+    {
+      "name": "sniffio",
+      "version": "1.3.1",
+      "publisher_metadata": "\"Nathaniel J. Smith\" <njs@pobox.com>",
+      "original_project_urls": [
+        "Homepage, https://github.com/python-trio/sniffio",
+        "Documentation, https://sniffio.readthedocs.io/",
+        "Changelog, https://sniffio.readthedocs.io/en/latest/history.html"
+      ],
+      "license_expression": "MIT OR Apache-2.0",
+      "license_classifiers": [
+        "License :: OSI Approved :: MIT License",
+        "License :: OSI Approved :: Apache Software License"
+      ],
+      "license_files": [
+        {
+          "path_in_distribution": "sniffio-1.3.1.dist-info/LICENSE",
+          "sha256": "652c878488d1456361e08c3f8607fd7ba59892a14103d15cce4ff93c85b5cc8b"
+        },
+        {
+          "path_in_distribution": "sniffio-1.3.1.dist-info/LICENSE.APACHE2",
+          "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+        },
+        {
+          "path_in_distribution": "sniffio-1.3.1.dist-info/LICENSE.MIT",
+          "sha256": "3e6dae555eb92787fc82d1d48355677f454c7f65aeb38d3f9e72bf9a3daf034b"
+        }
+      ],
+      "metadata_sha256": "e87e83bd780638c08d4ae02ba8c36a89c6b55e2ea910d441aa20ad0b30e51fb6",
+      "source_artifact": {
+        "url": "https://files.pythonhosted.org/packages/a2/87/a6771e1546d97e7e041b6ae58d80074f81b7d5121207425c964ddf5cfdbd/sniffio-1.3.1.tar.gz",
+        "hash": "sha256:f4324edc670a0f49750a81b895f35c3adb843cca46f0530f79fc1babb23789dc",
+        "size": 20372,
+        "upload-time": "2024-02-25T23:20:04.057Z"
+      },
+      "verification_status": "INSTALLED_METADATA_RECORDED_NOT_FULL_SOURCE_AUDIT",
+      "redistribution": "Not vendored. Consult complete upstream distribution notices before redistribution."
+    },
+    {
+      "name": "starlette",
+      "version": "1.10.0",
+      "publisher_metadata": "Tom Christie <tom@tomchristie.com>",
+      "original_project_urls": [
+        "Homepage, https://github.com/Kludex/starlette",
+        "Documentation, https://starlette.dev/",
+        "Changelog, https://starlette.dev/release-notes/",
+        "Funding, https://github.com/sponsors/Kludex",
+        "Source, https://github.com/Kludex/starlette"
+      ],
+      "license_expression": "BSD-3-Clause",
+      "license_classifiers": [],
+      "license_files": [
+        {
+          "path_in_distribution": "starlette-1.10.0.dist-info/licenses/LICENSE.md",
+          "sha256": "dcb95677a02240243187e964f941847d19b17821cf99e5afae684fab328c19bf"
+        }
+      ],
+      "metadata_sha256": "82f72dde2c5c3c55d45d9461adce5e30973481f7f3e10b59e497bbc5b8abf598",
+      "source_artifact": {
+        "url": "https://files.pythonhosted.org/packages/48/bb/3d8757f21e9a53d9035c9eb039a777047139a16bfdbedfc7a58241c3d914/starlette-1.10.0.tar.gz",
+        "hash": "sha256:b8399098d4c1e3522734f7235dc79b1fc967f96cf139c81e0fa30479e0685f9b",
+        "size": 2734356,
+        "upload-time": "2026-10-24T15:04:12.342Z"
+      },
+      "verification_status": "INSTALLED_METADATA_RECORDED_NOT_FULL_SOURCE_AUDIT",
+      "redistribution": "Not vendored. Consult complete upstream distribution notices before redistribution."
+    },
+    {
+      "name": "tenacity",
+      "version": "9.2.1",
+      "publisher_metadata": "Julien Danjou <julien@danjou.info>",
+      "original_project_urls": [
+        "Homepage, https://github.com/jd/tenacity",
+        "Documentation, https://tenacity.readthedocs.io",
+        "Source, https://github.com/jd/tenacity",
+        "Issues, https://github.com/jd/tenacity/issues",
+        "Changelog, https://tenacity.readthedocs.io/en/latest/changelog.html"
+      ],
+      "license_expression": "Apache-2.0",
+      "license_classifiers": [],
+      "license_files": [
+        {
+          "path_in_distribution": "tenacity-9.2.1.dist-info/licenses/LICENSE",
+          "sha256": "58d1e17ffe5109a7ae296caafcadfdbe6a7d176f0bc4ab01e12a689b0499d8bd"
+        }
+      ],
+      "metadata_sha256": "1d30f0b4cd3cf1ad585400f9ea9c424e64c630ea63e57209a1f16fce72e68eb7",
+      "source_artifact": {
+        "url": "https://files.pythonhosted.org/packages/82/9e/497c1c8ebe5a5b5d1d4a7511aea22c0bb1a97e3170d98abdef0e1b34265a/tenacity-9.2.1.tar.gz",
+        "hash": "sha256:a606b5c808d0cded4a359d5b9932d867ff2a6a6b64d37350260fd01bbdf83839",
+        "size": 58261,
+        "upload-time": "2026-10-07T12:13:01.633Z"
+      },
+      "verification_status": "INSTALLED_METADATA_RECORDED_NOT_FULL_SOURCE_AUDIT",
+      "redistribution": "Not vendored. Consult complete upstream distribution notices before redistribution."
+    },
+    {
+      "name": "truststore",
+      "version": "0.10.5",
+      "publisher_metadata": "Seth Michael Larson <sethmichaellarson@gmail.com>, David Glick <david@glicksoftware.com>",
+      "original_project_urls": [
+        "Documentation, https://truststore.readthedocs.io",
+        "Source, https://github.com/sethmlarson/truststore"
+      ],
+      "license_expression": "MIT",
+      "license_classifiers": [],
+      "license_files": [
+        {
+          "path_in_distribution": "truststore-0.10.5.dist-info/licenses/LICENSE",
+          "sha256": "33be7b7e8fa4fd19b1760e1a8ed8a668bdab852c91b692dd41424bcb725a9fca"
+        }
+      ],
+      "metadata_sha256": "1fd496f290853214e630d96f7163d2dd916f84ebe634b58aa827d6853e8f8610",
+      "source_artifact": {
+        "url": "https://files.pythonhosted.org/packages/ee/9f/c5201d42a484c061e528825fc8e2d565f5abd50a4ced6fb7d29c4ec99b2b/truststore-0.10.5.tar.gz",
+        "hash": "sha256:30d36967ccaded5cbb38d602c433f53600036c79d502f4533a49b60a03bbefcd",
+        "size": 28091,
+        "upload-time": "2026-10-12T22:27:31.808Z"
+      },
+      "verification_status": "INSTALLED_METADATA_RECORDED_NOT_FULL_SOURCE_AUDIT",
+      "redistribution": "Not vendored. Consult complete upstream distribution notices before redistribution."
+    },
+    {
+      "name": "typing-inspection",
+      "version": "0.4.5",
+      "publisher_metadata": "Victorien Plot <contact@vctrn.dev>",
+      "original_project_urls": [
+        "Homepage, https://github.com/pydantic/typing-inspection",
+        "Documentation, https://pydantic.github.io/typing-inspection/dev/",
+        "Source, https://github.com/pydantic/typing-inspection",
+        "Changelog, https://github.com/pydantic/typing-inspection/blob/main/HISTORY.md"
+      ],
+      "license_expression": "MIT",
+      "license_classifiers": [],
+      "license_files": [
+        {
+          "path_in_distribution": "typing_inspection-0.4.5.dist-info/licenses/LICENSE",
+          "sha256": "804b59b25f2c31bd278f9202a19ae49a3945aa2664387e2d0a128c7cacc61ec3"
+        }
+      ],
+      "metadata_sha256": "7306933907768b0098784e56dfd678242f52383ff3e35c10a4c150539393d6ec",
+      "source_artifact": {
+        "url": "https://files.pythonhosted.org/packages/ff/50/0195198eb1d75bab716bb0a813abea4cc394bfa17a92a189f021a34859af/typing_inspection-0.4.5.tar.gz",
+        "hash": "sha256:7f16c411e7930dc79596d42ab44672a3fe5f60eb34b781a1647e7872363120c7",
+        "size": 81194,
+        "upload-time": "2026-11-04T14:13:23.774Z"
+      },
+      "verification_status": "INSTALLED_METADATA_RECORDED_NOT_FULL_SOURCE_AUDIT",
+      "redistribution": "Not vendored. Consult complete upstream distribution notices before redistribution."
+    },
+    {
+      "name": "typing_extensions",
+      "version": "4.16.0",
+      "publisher_metadata": "\"Guido van Rossum, Jukka Lehtosalo, \u0141ukasz Langa, Michael Lee\" <levkivskyi@gmail.com>",
+      "original_project_urls": [
+        "Bug Tracker, https://github.com/python/typing_extensions/issues",
+        "Changes, https://github.com/python/typing_extensions/blob/main/CHANGELOG.md",
+        "Documentation, https://typing-extensions.readthedocs.io/",
+        "Home, https://github.com/python/typing_extensions",
+        "Q & A, https://github.com/python/typing/discussions",
+        "Repository, https://github.com/python/typing_extensions"
+      ],
+      "license_expression": "PSF-2.0",
+      "license_classifiers": [],
+      "license_files": [
+        {
+          "path_in_distribution": "typing_extensions-4.16.0.dist-info/licenses/LICENSE",
+          "sha256": "3b2f81fe21d181c499c59a256c8e1968455d6689d269aa85373bfb6af41da3bf"
+        }
+      ],
+      "metadata_sha256": "b05084ca1d50879865178d9fff9fabeab61bdfb1f361bfbde95421ffc8f9be46",
+      "source_artifact": {
+        "url": "https://files.pythonhosted.org/packages/f6/cc/6253133b5bb138fc3306cebfbda2c520f545d36b5be2c7255cc528bb45d6/typing_extensions-4.16.0.tar.gz",
+        "hash": "sha256:dc983d19a509c94dba722ee6abd33940f7c05a89e243c47e907eb4db6f1a43e5",
+        "size": 113555,
+        "upload-time": "2026-07-02T08:40:05.92Z"
+      },
+      "verification_status": "INSTALLED_METADATA_RECORDED_NOT_FULL_SOURCE_AUDIT",
+      "redistribution": "Not vendored. Consult complete upstream distribution notices before redistribution."
+    },
+    {
+      "name": "urllib3",
+      "version": "2.8.0",
+      "publisher_metadata": "Andrey Petrov <andrey.petrov@shazow.net>",
+      "original_project_urls": [
+        "Changelog, https://github.com/urllib3/urllib3/blob/main/CHANGES.rst",
+        "Documentation, https://urllib3.readthedocs.io",
+        "Code, https://github.com/urllib3/urllib3",
+        "Issue tracker, https://github.com/urllib3/urllib3/issues",
+        "Security policy, https://urllib3.readthedocs.io/en/latest/security.html"
+      ],
+      "license_expression": "MIT",
+      "license_classifiers": [],
+      "license_files": [
+        {
+          "path_in_distribution": "urllib3-2.8.0.dist-info/licenses/LICENSE.txt",
+          "sha256": "130e3a64d5fdd5d096a752694634a7d9df284469de86e5732100268041e3d686"
+        }
+      ],
+      "metadata_sha256": "10898c620e8007c030e07fa5622b68358a43010025dfbd78a1cb797699de2bb4",
+      "source_artifact": {
+        "url": "https://files.pythonhosted.org/packages/e3/05/b17359e1cefb4f909b5e40b1b90a496d987258916dbbf88e842c729f510e/urllib3-2.8.0.tar.gz",
+        "hash": "sha256:63bf2ead4c879426ebf22ef2a781eeb4aa3b4ae798a0435506f8687fd5bb9b63",
+        "size": 458972,
+        "upload-time": "2026-09-15T19:29:36.253Z"
+      },
+      "verification_status": "INSTALLED_METADATA_RECORDED_NOT_FULL_SOURCE_AUDIT",
+      "redistribution": "Not vendored. Consult complete upstream distribution notices before redistribution."
+    },
+    {
+      "name": "uuid_utils",
+      "version": "0.20.0",
+      "publisher_metadata": "Amin Alaee <mohammadamin.alaee@gmail.com>",
+      "original_project_urls": [
+        "Documentation, https://github.com/aminalaee/uuid-utils",
+        "Issues, https://github.com/aminalaee/uuid-utils/issues",
+        "Source, https://github.com/aminalaee/uuid-utils"
+      ],
+      "license_expression": "BSD-3-Clause",
+      "license_classifiers": [],
+      "license_files": [
+        {
+          "path_in_distribution": "uuid_utils-0.20.0.dist-info/licenses/LICENSE.md",
+          "sha256": "209330e81d3a89860e9ec79e9bf894be705f0755a3869d77aa091fc4a2f91903"
+        }
+      ],
+      "metadata_sha256": "5337694c3f1e01ce46ea618c34aa314abfdb7f84bc70f1dc2c1519c8ad1fd4f8",
+      "source_artifact": {
+        "url": "https://files.pythonhosted.org/packages/17/3a/f84d9705d5023f2ac6006c57d35063e727e21ba12ce108a545e179965718/uuid_utils-0.20.0.tar.gz",
+        "hash": "sha256:754182d6fddcf2fca3ee4c9172c8f36a8b1ea42c0a17528c51cfeb2233afdfc1",
+        "size": 41968,
+        "upload-time": "2026-11-27T20:27:02.163Z"
+      },
+      "verification_status": "INSTALLED_METADATA_RECORDED_NOT_FULL_SOURCE_AUDIT",
+      "redistribution": "Not vendored. Consult complete upstream distribution notices before redistribution."
+    },
+    {
+      "name": "uvicorn",
+      "version": "0.55.0",
+      "publisher_metadata": "Tom Christie <tom@tomchristie.com>",
+      "original_project_urls": [
+        "Changelog, https://github.com/Kludex/uvicorn/releases",
+        "Funding, https://github.com/sponsors/Kludex",
+        "Homepage, https://uvicorn.dev/",
+        "Source, https://github.com/Kludex/uvicorn"
+      ],
+      "license_expression": "BSD-3-Clause",
+      "license_classifiers": [],
+      "license_files": [
+        {
+          "path_in_distribution": "uvicorn-0.55.0.dist-info/licenses/LICENSE.md",
+          "sha256": "efe1acf3e62fb99c288b0ec73e5a773b7268ef4320fe757ea994214e4b63c371"
+        }
+      ],
+      "metadata_sha256": "279504d2833e541c6b986545e254fd32e20b4251a08c470c020b80259143ba14",
+      "source_artifact": {
+        "url": "https://files.pythonhosted.org/packages/60/32/ed1b49f4eca183639f1048bc48494c8e24386c865dce1357cd108d5871ea/uvicorn-0.55.0.tar.gz",
+        "hash": "sha256:b65ae5f0f30cdcbc26a104b93d7d19723aa5f46fec3915a6c247d5795449331c",
+        "size": 114540,
+        "upload-time": "2026-11-28T13:03:51.048Z"
+      },
+      "verification_status": "INSTALLED_METADATA_RECORDED_NOT_FULL_SOURCE_AUDIT",
+      "redistribution": "Not vendored. Consult complete upstream distribution notices before redistribution."
+    },
+    {
+      "name": "websockets",
+      "version": "17.4",
+      "publisher_metadata": "Aymeric Augustin <aymeric.augustin@m4x.org>",
+      "original_project_urls": [
+        "Homepage, https://github.com/python-websockets/websockets",
+        "Changelog, https://websockets.readthedocs.io/en/stable/project/changelog.html",
+        "Documentation, https://websockets.readthedocs.io/",
+        "Funding, https://tidelift.com/subscription/pkg/pypi-websockets?utm_source=pypi-websockets&utm_medium=referral&utm_campaign=readme",
+        "Tracker, https://github.com/python-websockets/websockets/issues"
+      ],
+      "license_expression": "BSD-3-Clause",
+      "license_classifiers": [],
+      "license_files": [
+        {
+          "path_in_distribution": "websockets-17.4.dist-info/licenses/LICENSE",
+          "sha256": "0f44514998aca209d3482d10204a8adf2aa4296ff157a36a5c0922f2280632d3"
+        }
+      ],
+      "metadata_sha256": "09b83a3c9da174e7f309c9052c45c06907b8011be1f22bdf58b4a1e26221d669",
+      "source_artifact": {
+        "url": "https://files.pythonhosted.org/packages/75/79/590c5f0cc7d1661195aeefccb0e342b79f4c77d368d526d028821a390332/websockets-17.4.tar.gz",
+        "hash": "sha256:09d3939b70df0c8ad2da145ebd50978bccaee1d565e838b0e7921a34d38571eb",
+        "size": 191391,
+        "upload-time": "2026-10-30T15:10:35.873Z"
+      },
+      "verification_status": "INSTALLED_METADATA_RECORDED_NOT_FULL_SOURCE_AUDIT",
+      "redistribution": "Not vendored. Consult complete upstream distribution notices before redistribution."
+    },
+    {
+      "name": "xxhash",
+      "version": "4.1.0",
+      "publisher_metadata": "Yue Du",
+      "original_project_urls": [],
+      "license_expression": "BSD-2-Clause",
+      "license_classifiers": [],
+      "license_files": [
+        {
+          "path_in_distribution": "xxhash-4.1.0.dist-info/licenses/LICENSE",
+          "sha256": "b76e99529f3e47372029e11914a8f4b95d6313463ed5a1a5c9afe96c3e015114"
+        }
+      ],
+      "metadata_sha256": "e525b6bd2b5bbb49517999e638cf557374ee1e2e45cb0ec9b245b4be225706b4",
+      "source_artifact": {
+        "url": "https://files.pythonhosted.org/packages/c9/b5/3d11d3830ace56d67ea83136c24385c3b07da5a9bc62b73b0b94ac096da3/xxhash-4.1.0.tar.gz",
+        "hash": "sha256:c9b288e4c1f5dae54417bc8a05e6f6daf505783d916b4783f4dd2f2e7d5db486",
+        "size": 114122,
+        "upload-time": "2026-11-09T13:47:33.276Z"
+      },
+      "verification_status": "INSTALLED_METADATA_RECORDED_NOT_FULL_SOURCE_AUDIT",
+      "redistribution": "Not vendored. Consult complete upstream distribution notices before redistribution."
+    },
+    {
+      "name": "zstandard",
+      "version": "0.25.0",
+      "publisher_metadata": "Gregory Szorc <gregory.szorc@gmail.com>",
+      "original_project_urls": [
+        "Homepage, https://github.com/indygreg/python-zstandard",
+        "Documentation, https://python-zstandard.readthedocs.io/en/latest/"
+      ],
+      "license_expression": "BSD-3-Clause",
+      "license_classifiers": [],
+      "license_files": [
+        {
+          "path_in_distribution": "zstandard-0.25.0.dist-info/licenses/LICENSE",
+          "sha256": "c15b28f8866500bd3d607c739e87710aa5c47627aa30a0573948414564ff1da2"
+        }
+      ],
+      "metadata_sha256": "03d37736b26b9ae48451dd17026d93dffbd252fb708c1a2a9ae1be0c0966de92",
+      "source_artifact": {
+        "url": "https://files.pythonhosted.org/packages/fd/aa/3e0508d5a5dd96529cdc5a97011299056e14c6505b678fd58938792794b1/zstandard-0.25.0.tar.gz",
+        "hash": "sha256:7713e1179d162cf5c7906da876ec2ccb9c3a9dcbdffef0cc7f70c3667a205f0b",
+        "size": 711513,
+        "upload-time": "2025-09-14T22:15:54.002Z"
+      },
+      "verification_status": "INSTALLED_METADATA_RECORDED_NOT_FULL_SOURCE_AUDIT",
+      "redistribution": "Not vendored. Consult complete upstream distribution notices before redistribution."
+    }
+  ],
+  "optional_semantic_dependencies": "resolved in uv.lock, not installed or audited",
+  "note": "Package software licenses do not establish corpus, annotation, or model-weight rights."
+}

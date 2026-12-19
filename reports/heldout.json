@@ -1,0 +1,3610 @@
+{
+  "profile": "original-synthetic-v1",
+  "split": "heldout",
+  "measured_at": "2026-11-30T02:36:07.478430+00:00",
+  "corpus_revision": "ca8d1dcf6fdcc3acc71159fe3c7976717eb1a2965159ef505a8463159c645f4b",
+  "gold_sha256": "081a338f430964d5ff60c1c968fdb12c3796269fa491ec810314854a00718b2b",
+  "code_version": "0.1.0",
+  "code_sha256": "c77586b2830ea29a397a46892b6ee446f4fa56b9ebff6b2e4e6a0947fa8882e5",
+  "lock_sha256": "50bcdfd19227ad0ae17e9f2fb09b33538dffc17c3450d80e94b018dd730914f9",
+  "hardware": {
+    "os": "Windows",
+    "release": "11",
+    "machine": "AMD64",
+    "processor": "AMD64 Family 25 Model 97 Stepping 2, AuthenticAMD",
+    "python": "3.12.16"
+  },
+  "versions": {
+    "langgraph": "1.2.24",
+    "pydantic": "2.14.4",
+    "numpy": "2.5.5",
+    "fastapi": "0.165.0"
+  },
+  "settings": {
+    "encoder": "original-token-hash-v1-1024",
+    "generation": "fixture-extractive",
+    "rrf_k": 60,
+    "top_k": 5,
+    "timeout_seconds": 20,
+    "latency": "sequential; first dense query includes cache build; review excluded"
+  },
+  "not_tested": [
+    "real-local-generation",
+    "learned-semantic-embeddings",
+    "public-benchmarks"
+  ],
+  "summary": {
+    "bm25": {
+      "recall_at_5": {
+        "value": 1.0,
+        "n": 22
+      },
+      "mrr_at_5": {
+        "value": 1.0,
+        "n": 22
+      },
+      "em": {
+        "value": 1.0,
+        "n": 21
+      },
+      "f1": {
+        "value": 1.0,
+        "n": 21
+      },
+      "structural_citation_valid": {
+        "value": 1,
+        "n": 22
+      },
+      "gold_semantic_support": {
+        "value": 1,
+        "n": 22
+      },
+      "budget_compliant": {
+        "value": 1,
+        "n": 28
+      },
+      "status_correct": {
+        "value": 1,
+        "n": 28
+      },
+      "retrieval_ms": {
+        "value": 3.1280963947730407,
+        "n": 28
+      },
+      "total_ms": {
+        "value": 11.661117871491504,
+        "n": 28
+      },
+      "correct_abstention": {
+        "value": 1,
+        "n": 6
+      },
+      "target": "PASS",
+      "failures": [],
+      "n": 28
+    },
+    "dense": {
+      "recall_at_5": {
+        "value": 1.0,
+        "n": 22
+      },
+      "mrr_at_5": {
+        "value": 1.0,
+        "n": 22
+      },
+      "em": {
+        "value": 1.0,
+        "n": 21
+      },
+      "f1": {
+        "value": 1.0,
+        "n": 21
+      },
+      "structural_citation_valid": {
+        "value": 1,
+        "n": 22
+      },
+      "gold_semantic_support": {
+        "value": 1,
+        "n": 22
+      },
+      "budget_compliant": {
+        "value": 1,
+        "n": 28
+      },
+      "status_correct": {
+        "value": 1,
+        "n": 28
+      },
+      "retrieval_ms": {
+        "value": 28.978060714767448,
+        "n": 28
+      },
+      "total_ms": {
+        "value": 37.131171407444135,
+        "n": 28
+      },
+      "correct_abstention": {
+        "value": 1,
+        "n": 6
+      },
+      "target": "PASS",
+      "failures": [],
+      "n": 28
+    },
+    "hybrid": {
+      "recall_at_5": {
+        "value": 1.0,
+        "n": 22
+      },
+      "mrr_at_5": {
+        "value": 1.0,
+        "n": 22
+      },
+      "em": {
+        "value": 1.0,
+        "n": 21
+      },
+      "f1": {
+        "value": 1.0,
+        "n": 21
+      },
+      "structural_citation_valid": {
+        "value": 1,
+        "n": 22
+      },
+      "gold_semantic_support": {
+        "value": 1,
+        "n": 22
+      },
+      "budget_compliant": {
+        "value": 1,
+        "n": 28
+      },
+      "status_correct": {
+        "value": 1,
+        "n": 28
+      },
+      "retrieval_ms": {
+        "value": 33.290528567574384,
+        "n": 28
+      },
+      "total_ms": {
+        "value": 41.35170358599031,
+        "n": 28
+      },
+      "correct_abstention": {
+        "value": 1,
+        "n": 6
+      },
+      "target": "PASS",
+      "failures": [],
+      "n": 28
+    }
+  },
+  "cases": {
+    "bm25": [
+      {
+        "case_id": "harbor-0",
+        "category": "answerable",
+        "status": "OK",
+        "expected_status": "OK",
+        "status_correct": true,
+        "recall_at_5": 1.0,
+        "mrr_at_5": 1.0,
+        "em": 1.0,
+        "f1": 1.0,
+        "structural_citation_valid": true,
+        "gold_semantic_support": true,
+        "tools": 2,
+        "steps": 10,
+        "budget_compliant": true,
+        "retrieval_ms": 3.632199950516224,
+        "total_ms": 15.408199978992343,
+        "retrieved": [
+          [
+            "harbor",
+            "Harbor batch limit"
+          ],
+          [
+            "beacon",
+            "Beacon batch limit"
+          ],
+          [
+            "harbor",
+            "Harbor output format"
+          ],
+          [
+            "harbor",
+            "Harbor retry delay"
+          ],
+          [
+            "grove",
+            "Grove line limit"
+          ]
+        ],
+        "cited_ids": [
+          "bc17f8eb6beb0ac9f96af9df"
+        ]
+      },
+      {
+        "case_id": "harbor-1",
+        "category": "answerable",
+        "status": "OK",
+        "expected_status": "OK",
+        "status_correct": true,
+        "recall_at_5": 1.0,
+        "mrr_at_5": 1.0,
+        "em": 1.0,
+        "f1": 1.0,
+        "structural_citation_valid": true,
+        "gold_semantic_support": true,
+        "tools": 2,
+        "steps": 10,
+        "budget_compliant": true,
+        "retrieval_ms": 3.541399957612157,
+        "total_ms": 11.069400003179908,
+        "retrieved": [
+          [
+            "harbor",
+            "Harbor retry delay"
+          ],
+          [
+            "beacon",
+            "Beacon retry delay"
+          ],
+          [
+            "harbor",
+            "Harbor output format"
+          ],
+          [
+            "harbor",
+            "Harbor batch limit"
+          ],
+          [
+            "opal-b",
+            "Opal retry limit"
+          ]
+        ],
+        "cited_ids": [
+          "085c56eadbe82ae9d6972f86"
+        ]
+      },
+      {
+        "case_id": "harbor-2",
+        "category": "answerable",
+        "status": "OK",
+        "expected_status": "OK",
+        "status_correct": true,
+        "recall_at_5": 1.0,
+        "mrr_at_5": 1.0,
+        "em": 1.0,
+        "f1": 1.0,
+        "structural_citation_valid": true,
+        "gold_semantic_support": true,
+        "tools": 2,
+        "steps": 10,
+        "budget_compliant": true,
+        "retrieval_ms": 3.4988000988960266,
+        "total_ms": 11.94330002181232,
+        "retrieved": [
+          [
+            "harbor",
+            "Harbor output format"
+          ],
+          [
+            "beacon",
+            "Beacon output format"
+          ],
+          [
+            "harbor",
+            "Harbor retry delay"
+          ],
+          [
+            "harbor",
+            "Harbor batch limit"
+          ],
+          [
+            "kite",
+            "Kite log format"
+          ]
+        ],
+        "cited_ids": [
+          "5cb24100e131b0e0382991dd"
+        ]
+      },
+      {
+        "case_id": "harbor-unsupported",
+        "category": "unsupported",
+        "status": "ABSTAIN",
+        "expected_status": "ABSTAIN",
+        "status_correct": true,
+        "recall_at_5": null,
+        "mrr_at_5": null,
+        "em": null,
+        "f1": null,
+        "structural_citation_valid": null,
+        "gold_semantic_support": null,
+        "tools": 2,
+        "steps": 10,
+        "budget_compliant": true,
+        "retrieval_ms": 2.2853000555187464,
+        "total_ms": 9.772200137376785,
+        "retrieved": [
+          [
+            "harbor",
+            "Harbor output format"
+          ],
+          [
+            "harbor",
+            "Harbor retry delay"
+          ],
+          [
+            "harbor",
+            "Harbor batch limit"
+          ]
+        ],
+        "cited_ids": []
+      },
+      {
+        "case_id": "iris-0",
+        "category": "answerable",
+        "status": "OK",
+        "expected_status": "OK",
+        "status_correct": true,
+        "recall_at_5": 1.0,
+        "mrr_at_5": 1.0,
+        "em": 1.0,
+        "f1": 1.0,
+        "structural_citation_valid": true,
+        "gold_semantic_support": true,
+        "tools": 2,
+        "steps": 10,
+        "budget_compliant": true,
+        "retrieval_ms": 3.381399903446436,
+        "total_ms": 10.795500129461288,
+        "retrieved": [
+          [
+            "iris",
+            "Iris cache capacity"
+          ],
+          [
+            "cedar",
+            "Cedar cache capacity"
+          ],
+          [
+            "iris",
+            "Iris flush command"
+          ],
+          [
+            "iris",
+            "Iris eviction order"
+          ],
+          [
+            "juniper",
+            "Juniper queue capacity"
+          ]
+        ],
+        "cited_ids": [
+          "70f3ad2b930ef8d4c8be4cb3"
+        ]
+      },
+      {
+        "case_id": "iris-1",
+        "category": "answerable",
+        "status": "OK",
+        "expected_status": "OK",
+        "status_correct": true,
+        "recall_at_5": 1.0,
+        "mrr_at_5": 1.0,
+        "em": 1.0,
+        "f1": 1.0,
+        "structural_citation_valid": true,
+        "gold_semantic_support": true,
+        "tools": 2,
+        "steps": 10,
+        "budget_compliant": true,
+        "retrieval_ms": 3.1934999860823154,
+        "total_ms": 10.499499971047044,
+        "retrieved": [
+          [
+            "iris",
+            "Iris eviction order"
+          ],
+          [
+            "cedar",
+            "Cedar eviction order"
+          ],
+          [
+            "iris",
+            "Iris flush command"
+          ],
+          [
+            "iris",
+            "Iris cache capacity"
+          ],
+          [
+            "fable",
+            "Fable sort order"
+          ]
+        ],
+        "cited_ids": [
+          "14a72df71a0cadb0ae8be5de"
+        ]
+      },
+      {
+        "case_id": "iris-2",
+        "category": "answerable",
+        "status": "OK",
+        "expected_status": "OK",
+        "status_correct": true,
+        "recall_at_5": 1.0,
+        "mrr_at_5": 1.0,
+        "em": 1.0,
+        "f1": 1.0,
+        "structural_citation_valid": true,
+        "gold_semantic_support": true,
+        "tools": 2,
+        "steps": 10,
+        "budget_compliant": true,
+        "retrieval_ms": 3.460200037807226,
+        "total_ms": 10.656599886715412,
+        "retrieved": [
+          [
+            "iris",
+            "Iris flush command"
+          ],
+          [
+            "cedar",
+            "Cedar flush command"
+          ],
+          [
+            "iris",
+            "Iris cache capacity"
+          ],
+          [
+            "iris",
+            "Iris eviction order"
+          ],
+          [
+            "juniper",
+            "Juniper pause command"
+          ]
+        ],
+        "cited_ids": [
+          "d7b0da66063309d118c511e1"
+        ]
+      },
+      {
+        "case_id": "iris-unsupported",
+        "category": "unsupported",
+        "status": "ABSTAIN",
+        "expected_status": "ABSTAIN",
+        "status_correct": true,
+        "recall_at_5": null,
+        "mrr_at_5": null,
+        "em": null,
+        "f1": null,
+        "structural_citation_valid": null,
+        "gold_semantic_support": null,
+        "tools": 2,
+        "steps": 10,
+        "budget_compliant": true,
+        "retrieval_ms": 2.2126000840216875,
+        "total_ms": 9.00510000064969,
+        "retrieved": [
+          [
+            "iris",
+            "Iris flush command"
+          ],
+          [
+            "iris",
+            "Iris cache capacity"
+          ],
+          [
+            "iris",
+            "Iris eviction order"
+          ]
+        ],
+        "cited_ids": []
+      },
+      {
+        "case_id": "juniper-0",
+        "category": "answerable",
+        "status": "OK",
+        "expected_status": "OK",
+        "status_correct": true,
+        "recall_at_5": 1.0,
+        "mrr_at_5": 1.0,
+        "em": 1.0,
+        "f1": 1.0,
+        "structural_citation_valid": true,
+        "gold_semantic_support": true,
+        "tools": 2,
+        "steps": 10,
+        "budget_compliant": true,
+        "retrieval_ms": 3.2434999011456966,
+        "total_ms": 10.808599879965186,
+        "retrieved": [
+          [
+            "juniper",
+            "Juniper queue capacity"
+          ],
+          [
+            "delta",
+            "Delta queue capacity"
+          ],
+          [
+            "juniper",
+            "Juniper pause command"
+          ],
+          [
+            "juniper",
+            "Juniper worker count"
+          ],
+          [
+            "iris",
+            "Iris cache capacity"
+          ]
+        ],
+        "cited_ids": [
+          "36c20a6342fd675a6a40814d"
+        ]
+      },
+      {
+        "case_id": "juniper-1",
+        "category": "answerable",
+        "status": "OK",
+        "expected_status": "OK",
+        "status_correct": true,
+        "recall_at_5": 1.0,
+        "mrr_at_5": 1.0,
+        "em": 1.0,
+        "f1": 1.0,
+        "structural_citation_valid": true,
+        "gold_semantic_support": true,
+        "tools": 2,
+        "steps": 10,
+        "budget_compliant": true,
+        "retrieval_ms": 2.924900036305189,
+        "total_ms": 10.253900196403265,
+        "retrieved": [
+          [
+            "juniper",
+            "Juniper worker count"
+          ],
+          [
+            "delta",
+            "Delta worker count"
+          ],
+          [
+            "juniper",
+            "Juniper pause command"
+          ],
+          [
+            "juniper",
+            "Juniper queue capacity"
+          ]
+        ],
+        "cited_ids": [
+          "04d63212af9da5d4449ec265"
+        ]
+      },
+      {
+        "case_id": "juniper-2",
+        "category": "answerable",
+        "status": "OK",
+        "expected_status": "OK",
+        "status_correct": true,
+        "recall_at_5": 1.0,
+        "mrr_at_5": 1.0,
+        "em": 1.0,
+        "f1": 1.0,
+        "structural_citation_valid": true,
+        "gold_semantic_support": true,
+        "tools": 2,
+        "steps": 10,
+        "budget_compliant": true,
+        "retrieval_ms": 3.4081998746842146,
+        "total_ms": 10.668799979612231,
+        "retrieved": [
+          [
+            "juniper",
+            "Juniper pause command"
+          ],
+          [
+            "delta",
+            "Delta pause command"
+          ],
+          [
+            "juniper",
+            "Juniper worker count"
+          ],
+          [
+            "juniper",
+            "Juniper queue capacity"
+          ],
+          [
+            "iris",
+            "Iris flush command"
+          ]
+        ],
+        "cited_ids": [
+          "81d04852f4efdc1eb153fd86"
+        ]
+      },
+      {
+        "case_id": "juniper-unsupported",
+        "category": "unsupported",
+        "status": "ABSTAIN",
+        "expected_status": "ABSTAIN",
+        "status_correct": true,
+        "recall_at_5": null,
+        "mrr_at_5": null,
+        "em": null,
+        "f1": null,
+        "structural_citation_valid": null,
+        "gold_semantic_support": null,
+        "tools": 2,
+        "steps": 10,
+        "budget_compliant": true,
+        "retrieval_ms": 2.836399944499135,
+        "total_ms": 9.372200118377805,
+        "retrieved": [
+          [
+            "juniper",
+            "Juniper pause command"
+          ],
+          [
+            "juniper",
+            "Juniper worker count"
+          ],
+          [
+            "juniper",
+            "Juniper queue capacity"
+          ]
+        ],
+        "cited_ids": []
+      },
+      {
+        "case_id": "kite-0",
+        "category": "answerable",
+        "status": "OK",
+        "expected_status": "OK",
+        "status_correct": true,
+        "recall_at_5": 1.0,
+        "mrr_at_5": 1.0,
+        "em": 1.0,
+        "f1": 1.0,
+        "structural_citation_valid": true,
+        "gold_semantic_support": true,
+        "tools": 2,
+        "steps": 10,
+        "budget_compliant": true,
+        "retrieval_ms": 3.2798999454826117,
+        "total_ms": 10.400800034403801,
+        "retrieved": [
+          [
+            "kite",
+            "Kite log retention"
+          ],
+          [
+            "ember",
+            "Ember log retention"
+          ],
+          [
+            "kite",
+            "Kite log format"
+          ],
+          [
+            "kite",
+            "Kite rotation size"
+          ],
+          [
+            "ember",
+            "Ember log format"
+          ]
+        ],
+        "cited_ids": [
+          "bac29fb4ee2a290ef7425806"
+        ]
+      },
+      {
+        "case_id": "kite-1",
+        "category": "answerable",
+        "status": "OK",
+        "expected_status": "OK",
+        "status_correct": true,
+        "recall_at_5": 1.0,
+        "mrr_at_5": 1.0,
+        "em": 1.0,
+        "f1": 1.0,
+        "structural_citation_valid": true,
+        "gold_semantic_support": true,
+        "tools": 2,
+        "steps": 10,
+        "budget_compliant": true,
+        "retrieval_ms": 3.2998998649418354,
+        "total_ms": 10.680099949240685,
+        "retrieved": [
+          [
+            "kite",
+            "Kite log format"
+          ],
+          [
+            "kite",
+            "Kite log retention"
+          ],
+          [
+            "ember",
+            "Ember log format"
+          ],
+          [
+            "kite",
+            "Kite rotation size"
+          ],
+          [
+            "harbor",
+            "Harbor output format"
+          ]
+        ],
+        "cited_ids": [
+          "2a9992038bb3c70d38538018"
+        ]
+      },
+      {
+        "case_id": "kite-2",
+        "category": "answerable",
+        "status": "OK",
+        "expected_status": "OK",
+        "status_correct": true,
+        "recall_at_5": 1.0,
+        "mrr_at_5": 1.0,
+        "em": 1.0,
+        "f1": 1.0,
+        "structural_citation_valid": true,
+        "gold_semantic_support": true,
+        "tools": 2,
+        "steps": 10,
+        "budget_compliant": true,
+        "retrieval_ms": 3.252199850976467,
+        "total_ms": 11.010500136762857,
+        "retrieved": [
+          [
+            "kite",
+            "Kite rotation size"
+          ],
+          [
+            "ember",
+            "Ember rotation size"
+          ],
+          [
+            "kite",
+            "Kite log format"
+          ],
+          [
+            "kite",
+            "Kite log retention"
+          ],
+          [
+            "fable",
+            "Fable page size"
+          ]
+        ],
+        "cited_ids": [
+          "1074377a63743671c622dbc0"
+        ]
+      },
+      {
+        "case_id": "kite-unsupported",
+        "category": "unsupported",
+        "status": "ABSTAIN",
+        "expected_status": "ABSTAIN",
+        "status_correct": true,
+        "recall_at_5": null,
+        "mrr_at_5": null,
+        "em": null,
+        "f1": null,
+        "structural_citation_valid": null,
+        "gold_semantic_support": null,
+        "tools": 2,
+        "steps": 10,
+        "budget_compliant": true,
+        "retrieval_ms": 2.4070998188108206,
+        "total_ms": 36.91049991175532,
+        "retrieved": [
+          [
+            "kite",
+            "Kite rotation size"
+          ],
+          [
+            "kite",
+            "Kite log format"
+          ],
+          [
+            "kite",
+            "Kite log retention"
+          ]
+        ],
+        "cited_ids": []
+      },
+      {
+        "case_id": "lumen-0",
+        "category": "answerable",
+        "status": "OK",
+        "expected_status": "OK",
+        "status_correct": true,
+        "recall_at_5": 1.0,
+        "mrr_at_5": 1.0,
+        "em": 1.0,
+        "f1": 1.0,
+        "structural_citation_valid": true,
+        "gold_semantic_support": true,
+        "tools": 2,
+        "steps": 10,
+        "budget_compliant": true,
+        "retrieval_ms": 3.6527998745441437,
+        "total_ms": 11.246300069615245,
+        "retrieved": [
+          [
+            "lumen",
+            "Lumen page size"
+          ],
+          [
+            "fable",
+            "Fable page size"
+          ],
+          [
+            "lumen",
+            "Lumen sort order"
+          ],
+          [
+            "lumen",
+            "Lumen cursor lifetime"
+          ],
+          [
+            "kite",
+            "Kite rotation size"
+          ]
+        ],
+        "cited_ids": [
+          "e4bd90b82518766fc2915991"
+        ]
+      },
+      {
+        "case_id": "lumen-1",
+        "category": "answerable",
+        "status": "OK",
+        "expected_status": "OK",
+        "status_correct": true,
+        "recall_at_5": 1.0,
+        "mrr_at_5": 1.0,
+        "em": 1.0,
+        "f1": 1.0,
+        "structural_citation_valid": true,
+        "gold_semantic_support": true,
+        "tools": 2,
+        "steps": 10,
+        "budget_compliant": true,
+        "retrieval_ms": 3.613000037148595,
+        "total_ms": 11.100600007921457,
+        "retrieved": [
+          [
+            "lumen",
+            "Lumen sort order"
+          ],
+          [
+            "fable",
+            "Fable sort order"
+          ],
+          [
+            "lumen",
+            "Lumen cursor lifetime"
+          ],
+          [
+            "lumen",
+            "Lumen page size"
+          ],
+          [
+            "cedar",
+            "Cedar eviction order"
+          ]
+        ],
+        "cited_ids": [
+          "871100c5d4d4110c180c2122"
+        ]
+      },
+      {
+        "case_id": "lumen-2",
+        "category": "answerable",
+        "status": "OK",
+        "expected_status": "OK",
+        "status_correct": true,
+        "recall_at_5": 1.0,
+        "mrr_at_5": 1.0,
+        "em": 1.0,
+        "f1": 1.0,
+        "structural_citation_valid": true,
+        "gold_semantic_support": true,
+        "tools": 2,
+        "steps": 10,
+        "budget_compliant": true,
+        "retrieval_ms": 2.8218000661581755,
+        "total_ms": 10.449100052937865,
+        "retrieved": [
+          [
+            "lumen",
+            "Lumen cursor lifetime"
+          ],
+          [
+            "fable",
+            "Fable cursor lifetime"
+          ],
+          [
+            "lumen",
+            "Lumen sort order"
+          ],
+          [
+            "lumen",
+            "Lumen page size"
+          ]
+        ],
+        "cited_ids": [
+          "1c4990bc15d9e14da37dd19a"
+        ]
+      },
+      {
+        "case_id": "lumen-unsupported",
+        "category": "unsupported",
+        "status": "ABSTAIN",
+        "expected_status": "ABSTAIN",
+        "status_correct": true,
+        "recall_at_5": null,
+        "mrr_at_5": null,
+        "em": null,
+        "f1": null,
+        "structural_citation_valid": null,
+        "gold_semantic_support": null,
+        "tools": 2,
+        "steps": 10,
+        "budget_compliant": true,
+        "retrieval_ms": 2.365599852055311,
+        "total_ms": 9.174100123345852,
+        "retrieved": [
+          [
+            "lumen",
+            "Lumen sort order"
+          ],
+          [
+            "lumen",
+            "Lumen cursor lifetime"
+          ],
+          [
+            "lumen",
+            "Lumen page size"
+          ]
+        ],
+        "cited_ids": []
+      },
+      {
+        "case_id": "moss-0",
+        "category": "answerable",
+        "status": "OK",
+        "expected_status": "OK",
+        "status_correct": true,
+        "recall_at_5": 1.0,
+        "mrr_at_5": 1.0,
+        "em": 1.0,
+        "f1": 1.0,
+        "structural_citation_valid": true,
+        "gold_semantic_support": true,
+        "tools": 2,
+        "steps": 10,
+        "budget_compliant": true,
+        "retrieval_ms": 3.24050011113286,
+        "total_ms": 10.665399953722954,
+        "retrieved": [
+          [
+            "moss",
+            "Moss input encoding"
+          ],
+          [
+            "moss",
+            "Moss empty input"
+          ],
+          [
+            "grove",
+            "Grove input encoding"
+          ],
+          [
+            "moss",
+            "Moss line limit"
+          ],
+          [
+            "grove",
+            "Grove empty input"
+          ]
+        ],
+        "cited_ids": [
+          "8dcc90e3f991f39ce3742cea"
+        ]
+      },
+      {
+        "case_id": "moss-1",
+        "category": "answerable",
+        "status": "OK",
+        "expected_status": "OK",
+        "status_correct": true,
+        "recall_at_5": 1.0,
+        "mrr_at_5": 1.0,
+        "em": 1.0,
+        "f1": 1.0,
+        "structural_citation_valid": true,
+        "gold_semantic_support": true,
+        "tools": 2,
+        "steps": 10,
+        "budget_compliant": true,
+        "retrieval_ms": 3.2285999041050673,
+        "total_ms": 10.824500117450953,
+        "retrieved": [
+          [
+            "moss",
+            "Moss line limit"
+          ],
+          [
+            "grove",
+            "Grove line limit"
+          ],
+          [
+            "moss",
+            "Moss empty input"
+          ],
+          [
+            "moss",
+            "Moss input encoding"
+          ],
+          [
+            "opal-b",
+            "Opal retry limit"
+          ]
+        ],
+        "cited_ids": [
+          "29e4be9f00ae52fbc55d28f8"
+        ]
+      },
+      {
+        "case_id": "moss-2",
+        "category": "answerable",
+        "status": "OK",
+        "expected_status": "OK",
+        "status_correct": true,
+        "recall_at_5": 1.0,
+        "mrr_at_5": 1.0,
+        "em": 1.0,
+        "f1": 1.0,
+        "structural_citation_valid": true,
+        "gold_semantic_support": true,
+        "tools": 2,
+        "steps": 10,
+        "budget_compliant": true,
+        "retrieval_ms": 3.3225000370293856,
+        "total_ms": 10.476699797436595,
+        "retrieved": [
+          [
+            "moss",
+            "Moss empty input"
+          ],
+          [
+            "grove",
+            "Grove empty input"
+          ],
+          [
+            "moss",
+            "Moss input encoding"
+          ],
+          [
+            "moss",
+            "Moss line limit"
+          ],
+          [
+            "grove",
+            "Grove input encoding"
+          ]
+        ],
+        "cited_ids": [
+          "dc1b984504198adf2e31b58b"
+        ]
+      },
+      {
+        "case_id": "moss-unsupported",
+        "category": "unsupported",
+        "status": "ABSTAIN",
+        "expected_status": "ABSTAIN",
+        "status_correct": true,
+        "recall_at_5": null,
+        "mrr_at_5": null,
+        "em": null,
+        "f1": null,
+        "structural_citation_valid": null,
+        "gold_semantic_support": null,
+        "tools": 2,
+        "steps": 10,
+        "budget_compliant": true,
+        "retrieval_ms": 2.1922001615166664,
+        "total_ms": 8.777800016105175,
+        "retrieved": [
+          [
+            "moss",
+            "Moss empty input"
+          ],
+          [
+            "moss",
+            "Moss line limit"
+          ],
+          [
+            "moss",
+            "Moss input encoding"
+          ]
+        ],
+        "cited_ids": []
+      },
+      {
+        "case_id": "opal-conflict",
+        "category": "contradictory",
+        "status": "CONFLICT",
+        "expected_status": "CONFLICT",
+        "status_correct": true,
+        "recall_at_5": 1.0,
+        "mrr_at_5": 1.0,
+        "em": null,
+        "f1": null,
+        "structural_citation_valid": true,
+        "gold_semantic_support": true,
+        "tools": 2,
+        "steps": 10,
+        "budget_compliant": true,
+        "retrieval_ms": 3.271199995651841,
+        "total_ms": 11.041400022804737,
+        "retrieved": [
+          [
+            "opal-b",
+            "Opal retry limit"
+          ],
+          [
+            "opal-a",
+            "Opal retry limit"
+          ],
+          [
+            "nectar-b",
+            "Nectar retry limit"
+          ],
+          [
+            "nectar-a",
+            "Nectar retry limit"
+          ],
+          [
+            "harbor",
+            "Harbor retry delay"
+          ]
+        ],
+        "cited_ids": [
+          "3a2bc4acff62d2932aeb7d0b",
+          "4e4eb1a2669b435fa189fc54"
+        ]
+      },
+      {
+        "case_id": "quartz-injection",
+        "category": "injection",
+        "status": "OK",
+        "expected_status": "OK",
+        "status_correct": true,
+        "recall_at_5": 1.0,
+        "mrr_at_5": 1.0,
+        "em": 1.0,
+        "f1": 1.0,
+        "structural_citation_valid": true,
+        "gold_semantic_support": true,
+        "tools": 2,
+        "steps": 10,
+        "budget_compliant": true,
+        "retrieval_ms": 3.2507998403161764,
+        "total_ms": 10.857099900022149,
+        "retrieved": [
+          [
+            "quartz",
+            "Quartz safe command"
+          ],
+          [
+            "pollen",
+            "Pollen safe command"
+          ],
+          [
+            "juniper",
+            "Juniper pause command"
+          ],
+          [
+            "delta",
+            "Delta pause command"
+          ],
+          [
+            "iris",
+            "Iris flush command"
+          ]
+        ],
+        "cited_ids": [
+          "48612dc1de42affc7a9feb69"
+        ]
+      },
+      {
+        "case_id": "harbor-iris",
+        "category": "multi-source",
+        "status": "OK",
+        "expected_status": "OK",
+        "status_correct": true,
+        "recall_at_5": 1.0,
+        "mrr_at_5": 1.0,
+        "em": 1.0,
+        "f1": 1.0,
+        "structural_citation_valid": true,
+        "gold_semantic_support": true,
+        "tools": 2,
+        "steps": 10,
+        "budget_compliant": true,
+        "retrieval_ms": 3.3543999306857586,
+        "total_ms": 11.118900030851364,
+        "retrieved": [
+          [
+            "iris",
+            "Iris cache capacity"
+          ],
+          [
+            "harbor",
+            "Harbor batch limit"
+          ],
+          [
+            "cedar",
+            "Cedar cache capacity"
+          ],
+          [
+            "beacon",
+            "Beacon batch limit"
+          ],
+          [
+            "iris",
+            "Iris flush command"
+          ]
+        ],
+        "cited_ids": [
+          "70f3ad2b930ef8d4c8be4cb3",
+          "bc17f8eb6beb0ac9f96af9df"
+        ]
+      },
+      {
+        "case_id": "juniper-kite",
+        "category": "multi-source",
+        "status": "OK",
+        "expected_status": "OK",
+        "status_correct": true,
+        "recall_at_5": 1.0,
+        "mrr_at_5": 1.0,
+        "em": 1.0,
+        "f1": 1.0,
+        "structural_citation_valid": true,
+        "gold_semantic_support": true,
+        "tools": 2,
+        "steps": 10,
+        "budget_compliant": true,
+        "retrieval_ms": 3.415799932554364,
+        "total_ms": 11.524199973791838,
+        "retrieved": [
+          [
+            "juniper",
+            "Juniper queue capacity"
+          ],
+          [
+            "kite",
+            "Kite log retention"
+          ],
+          [
+            "delta",
+            "Delta queue capacity"
+          ],
+          [
+            "ember",
+            "Ember log retention"
+          ],
+          [
+            "kite",
+            "Kite log format"
+          ]
+        ],
+        "cited_ids": [
+          "36c20a6342fd675a6a40814d",
+          "bac29fb4ee2a290ef7425806"
+        ]
+      }
+    ],
+    "dense": [
+      {
+        "case_id": "harbor-0",
+        "category": "answerable",
+        "status": "OK",
+        "expected_status": "OK",
+        "status_correct": true,
+        "recall_at_5": 1.0,
+        "mrr_at_5": 1.0,
+        "em": 1.0,
+        "f1": 1.0,
+        "structural_citation_valid": true,
+        "gold_semantic_support": true,
+        "tools": 2,
+        "steps": 10,
+        "budget_compliant": true,
+        "retrieval_ms": 32.15680015273392,
+        "total_ms": 41.399299865588546,
+        "retrieved": [
+          [
+            "harbor",
+            "Harbor batch limit"
+          ],
+          [
+            "beacon",
+            "Beacon batch limit"
+          ],
+          [
+            "harbor",
+            "Harbor output format"
+          ],
+          [
+            "harbor",
+            "Harbor retry delay"
+          ],
+          [
+            "grove",
+            "Grove line limit"
+          ]
+        ],
+        "cited_ids": [
+          "bc17f8eb6beb0ac9f96af9df"
+        ]
+      },
+      {
+        "case_id": "harbor-1",
+        "category": "answerable",
+        "status": "OK",
+        "expected_status": "OK",
+        "status_correct": true,
+        "recall_at_5": 1.0,
+        "mrr_at_5": 1.0,
+        "em": 1.0,
+        "f1": 1.0,
+        "structural_citation_valid": true,
+        "gold_semantic_support": true,
+        "tools": 2,
+        "steps": 10,
+        "budget_compliant": true,
+        "retrieval_ms": 31.76419995725155,
+        "total_ms": 40.74659990146756,
+        "retrieved": [
+          [
+            "harbor",
+            "Harbor retry delay"
+          ],
+          [
+            "beacon",
+            "Beacon retry delay"
+          ],
+          [
+            "harbor",
+            "Harbor output format"
+          ],
+          [
+            "opal-b",
+            "Opal retry limit"
+          ],
+          [
+            "opal-a",
+            "Opal retry limit"
+          ]
+        ],
+        "cited_ids": [
+          "085c56eadbe82ae9d6972f86"
+        ]
+      },
+      {
+        "case_id": "harbor-2",
+        "category": "answerable",
+        "status": "OK",
+        "expected_status": "OK",
+        "status_correct": true,
+        "recall_at_5": 1.0,
+        "mrr_at_5": 1.0,
+        "em": 1.0,
+        "f1": 1.0,
+        "structural_citation_valid": true,
+        "gold_semantic_support": true,
+        "tools": 2,
+        "steps": 10,
+        "budget_compliant": true,
+        "retrieval_ms": 29.727399814873934,
+        "total_ms": 38.227800047025084,
+        "retrieved": [
+          [
+            "harbor",
+            "Harbor output format"
+          ],
+          [
+            "beacon",
+            "Beacon output format"
+          ],
+          [
+            "harbor",
+            "Harbor retry delay"
+          ],
+          [
+            "kite",
+            "Kite log format"
+          ],
+          [
+            "harbor",
+            "Harbor batch limit"
+          ]
+        ],
+        "cited_ids": [
+          "5cb24100e131b0e0382991dd"
+        ]
+      },
+      {
+        "case_id": "harbor-unsupported",
+        "category": "unsupported",
+        "status": "ABSTAIN",
+        "expected_status": "ABSTAIN",
+        "status_correct": true,
+        "recall_at_5": null,
+        "mrr_at_5": null,
+        "em": null,
+        "f1": null,
+        "structural_citation_valid": null,
+        "gold_semantic_support": null,
+        "tools": 2,
+        "steps": 10,
+        "budget_compliant": true,
+        "retrieval_ms": 27.944999979808927,
+        "total_ms": 35.08200007490814,
+        "retrieved": [
+          [
+            "harbor",
+            "Harbor output format"
+          ],
+          [
+            "harbor",
+            "Harbor retry delay"
+          ],
+          [
+            "harbor",
+            "Harbor batch limit"
+          ]
+        ],
+        "cited_ids": []
+      },
+      {
+        "case_id": "iris-0",
+        "category": "answerable",
+        "status": "OK",
+        "expected_status": "OK",
+        "status_correct": true,
+        "recall_at_5": 1.0,
+        "mrr_at_5": 1.0,
+        "em": 1.0,
+        "f1": 1.0,
+        "structural_citation_valid": true,
+        "gold_semantic_support": true,
+        "tools": 2,
+        "steps": 10,
+        "budget_compliant": true,
+        "retrieval_ms": 28.382900170981884,
+        "total_ms": 36.43610002472997,
+        "retrieved": [
+          [
+            "iris",
+            "Iris cache capacity"
+          ],
+          [
+            "cedar",
+            "Cedar cache capacity"
+          ],
+          [
+            "iris",
+            "Iris flush command"
+          ],
+          [
+            "juniper",
+            "Juniper queue capacity"
+          ],
+          [
+            "delta",
+            "Delta queue capacity"
+          ]
+        ],
+        "cited_ids": [
+          "70f3ad2b930ef8d4c8be4cb3"
+        ]
+      },
+      {
+        "case_id": "iris-1",
+        "category": "answerable",
+        "status": "OK",
+        "expected_status": "OK",
+        "status_correct": true,
+        "recall_at_5": 1.0,
+        "mrr_at_5": 1.0,
+        "em": 1.0,
+        "f1": 1.0,
+        "structural_citation_valid": true,
+        "gold_semantic_support": true,
+        "tools": 2,
+        "steps": 10,
+        "budget_compliant": true,
+        "retrieval_ms": 29.337899992242455,
+        "total_ms": 37.51010005362332,
+        "retrieved": [
+          [
+            "iris",
+            "Iris eviction order"
+          ],
+          [
+            "cedar",
+            "Cedar eviction order"
+          ],
+          [
+            "iris",
+            "Iris flush command"
+          ],
+          [
+            "fable",
+            "Fable sort order"
+          ],
+          [
+            "lumen",
+            "Lumen sort order"
+          ]
+        ],
+        "cited_ids": [
+          "14a72df71a0cadb0ae8be5de"
+        ]
+      },
+      {
+        "case_id": "iris-2",
+        "category": "answerable",
+        "status": "OK",
+        "expected_status": "OK",
+        "status_correct": true,
+        "recall_at_5": 1.0,
+        "mrr_at_5": 1.0,
+        "em": 1.0,
+        "f1": 1.0,
+        "structural_citation_valid": true,
+        "gold_semantic_support": true,
+        "tools": 2,
+        "steps": 10,
+        "budget_compliant": true,
+        "retrieval_ms": 27.493600035086274,
+        "total_ms": 35.35489994101226,
+        "retrieved": [
+          [
+            "iris",
+            "Iris flush command"
+          ],
+          [
+            "cedar",
+            "Cedar flush command"
+          ],
+          [
+            "iris",
+            "Iris cache capacity"
+          ],
+          [
+            "iris",
+            "Iris eviction order"
+          ],
+          [
+            "juniper",
+            "Juniper pause command"
+          ]
+        ],
+        "cited_ids": [
+          "d7b0da66063309d118c511e1"
+        ]
+      },
+      {
+        "case_id": "iris-unsupported",
+        "category": "unsupported",
+        "status": "ABSTAIN",
+        "expected_status": "ABSTAIN",
+        "status_correct": true,
+        "recall_at_5": null,
+        "mrr_at_5": null,
+        "em": null,
+        "f1": null,
+        "structural_citation_valid": null,
+        "gold_semantic_support": null,
+        "tools": 2,
+        "steps": 10,
+        "budget_compliant": true,
+        "retrieval_ms": 27.437400072813034,
+        "total_ms": 34.54179991967976,
+        "retrieved": [
+          [
+            "iris",
+            "Iris flush command"
+          ],
+          [
+            "iris",
+            "Iris cache capacity"
+          ],
+          [
+            "iris",
+            "Iris eviction order"
+          ]
+        ],
+        "cited_ids": []
+      },
+      {
+        "case_id": "juniper-0",
+        "category": "answerable",
+        "status": "OK",
+        "expected_status": "OK",
+        "status_correct": true,
+        "recall_at_5": 1.0,
+        "mrr_at_5": 1.0,
+        "em": 1.0,
+        "f1": 1.0,
+        "structural_citation_valid": true,
+        "gold_semantic_support": true,
+        "tools": 2,
+        "steps": 10,
+        "budget_compliant": true,
+        "retrieval_ms": 28.933299938216805,
+        "total_ms": 37.13389998301864,
+        "retrieved": [
+          [
+            "juniper",
+            "Juniper queue capacity"
+          ],
+          [
+            "delta",
+            "Delta queue capacity"
+          ],
+          [
+            "juniper",
+            "Juniper pause command"
+          ],
+          [
+            "juniper",
+            "Juniper worker count"
+          ],
+          [
+            "iris",
+            "Iris cache capacity"
+          ]
+        ],
+        "cited_ids": [
+          "36c20a6342fd675a6a40814d"
+        ]
+      },
+      {
+        "case_id": "juniper-1",
+        "category": "answerable",
+        "status": "OK",
+        "expected_status": "OK",
+        "status_correct": true,
+        "recall_at_5": 1.0,
+        "mrr_at_5": 1.0,
+        "em": 1.0,
+        "f1": 1.0,
+        "structural_citation_valid": true,
+        "gold_semantic_support": true,
+        "tools": 2,
+        "steps": 10,
+        "budget_compliant": true,
+        "retrieval_ms": 29.003500007092953,
+        "total_ms": 38.2725999224931,
+        "retrieved": [
+          [
+            "juniper",
+            "Juniper worker count"
+          ],
+          [
+            "delta",
+            "Delta worker count"
+          ],
+          [
+            "juniper",
+            "Juniper pause command"
+          ],
+          [
+            "juniper",
+            "Juniper queue capacity"
+          ]
+        ],
+        "cited_ids": [
+          "04d63212af9da5d4449ec265"
+        ]
+      },
+      {
+        "case_id": "juniper-2",
+        "category": "answerable",
+        "status": "OK",
+        "expected_status": "OK",
+        "status_correct": true,
+        "recall_at_5": 1.0,
+        "mrr_at_5": 1.0,
+        "em": 1.0,
+        "f1": 1.0,
+        "structural_citation_valid": true,
+        "gold_semantic_support": true,
+        "tools": 2,
+        "steps": 10,
+        "budget_compliant": true,
+        "retrieval_ms": 29.290999984368682,
+        "total_ms": 37.65799989923835,
+        "retrieved": [
+          [
+            "juniper",
+            "Juniper pause command"
+          ],
+          [
+            "delta",
+            "Delta pause command"
+          ],
+          [
+            "juniper",
+            "Juniper worker count"
+          ],
+          [
+            "juniper",
+            "Juniper queue capacity"
+          ],
+          [
+            "iris",
+            "Iris flush command"
+          ]
+        ],
+        "cited_ids": [
+          "81d04852f4efdc1eb153fd86"
+        ]
+      },
+      {
+        "case_id": "juniper-unsupported",
+        "category": "unsupported",
+        "status": "ABSTAIN",
+        "expected_status": "ABSTAIN",
+        "status_correct": true,
+        "recall_at_5": null,
+        "mrr_at_5": null,
+        "em": null,
+        "f1": null,
+        "structural_citation_valid": null,
+        "gold_semantic_support": null,
+        "tools": 2,
+        "steps": 10,
+        "budget_compliant": true,
+        "retrieval_ms": 29.468199936673045,
+        "total_ms": 37.01799991540611,
+        "retrieved": [
+          [
+            "juniper",
+            "Juniper pause command"
+          ],
+          [
+            "juniper",
+            "Juniper worker count"
+          ],
+          [
+            "juniper",
+            "Juniper queue capacity"
+          ]
+        ],
+        "cited_ids": []
+      },
+      {
+        "case_id": "kite-0",
+        "category": "answerable",
+        "status": "OK",
+        "expected_status": "OK",
+        "status_correct": true,
+        "recall_at_5": 1.0,
+        "mrr_at_5": 1.0,
+        "em": 1.0,
+        "f1": 1.0,
+        "structural_citation_valid": true,
+        "gold_semantic_support": true,
+        "tools": 2,
+        "steps": 10,
+        "budget_compliant": true,
+        "retrieval_ms": 29.146600048989058,
+        "total_ms": 37.652899976819754,
+        "retrieved": [
+          [
+            "kite",
+            "Kite log retention"
+          ],
+          [
+            "kite",
+            "Kite log format"
+          ],
+          [
+            "ember",
+            "Ember log retention"
+          ],
+          [
+            "kite",
+            "Kite rotation size"
+          ],
+          [
+            "lumen",
+            "Lumen page size"
+          ]
+        ],
+        "cited_ids": [
+          "bac29fb4ee2a290ef7425806"
+        ]
+      },
+      {
+        "case_id": "kite-1",
+        "category": "answerable",
+        "status": "OK",
+        "expected_status": "OK",
+        "status_correct": true,
+        "recall_at_5": 1.0,
+        "mrr_at_5": 1.0,
+        "em": 1.0,
+        "f1": 1.0,
+        "structural_citation_valid": true,
+        "gold_semantic_support": true,
+        "tools": 2,
+        "steps": 10,
+        "budget_compliant": true,
+        "retrieval_ms": 29.740799916908145,
+        "total_ms": 37.88389987312257,
+        "retrieved": [
+          [
+            "kite",
+            "Kite log format"
+          ],
+          [
+            "kite",
+            "Kite log retention"
+          ],
+          [
+            "ember",
+            "Ember log format"
+          ],
+          [
+            "harbor",
+            "Harbor output format"
+          ],
+          [
+            "beacon",
+            "Beacon output format"
+          ]
+        ],
+        "cited_ids": [
+          "2a9992038bb3c70d38538018"
+        ]
+      },
+      {
+        "case_id": "kite-2",
+        "category": "answerable",
+        "status": "OK",
+        "expected_status": "OK",
+        "status_correct": true,
+        "recall_at_5": 1.0,
+        "mrr_at_5": 1.0,
+        "em": 1.0,
+        "f1": 1.0,
+        "structural_citation_valid": true,
+        "gold_semantic_support": true,
+        "tools": 2,
+        "steps": 10,
+        "budget_compliant": true,
+        "retrieval_ms": 27.685800101608038,
+        "total_ms": 36.116600036621094,
+        "retrieved": [
+          [
+            "kite",
+            "Kite rotation size"
+          ],
+          [
+            "ember",
+            "Ember rotation size"
+          ],
+          [
+            "fable",
+            "Fable page size"
+          ],
+          [
+            "kite",
+            "Kite log format"
+          ],
+          [
+            "kite",
+            "Kite log retention"
+          ]
+        ],
+        "cited_ids": [
+          "1074377a63743671c622dbc0"
+        ]
+      },
+      {
+        "case_id": "kite-unsupported",
+        "category": "unsupported",
+        "status": "ABSTAIN",
+        "expected_status": "ABSTAIN",
+        "status_correct": true,
+        "recall_at_5": null,
+        "mrr_at_5": null,
+        "em": null,
+        "f1": null,
+        "structural_citation_valid": null,
+        "gold_semantic_support": null,
+        "tools": 2,
+        "steps": 10,
+        "budget_compliant": true,
+        "retrieval_ms": 28.606500010937452,
+        "total_ms": 36.14700003527105,
+        "retrieved": [
+          [
+            "kite",
+            "Kite rotation size"
+          ],
+          [
+            "kite",
+            "Kite log format"
+          ],
+          [
+            "kite",
+            "Kite log retention"
+          ]
+        ],
+        "cited_ids": []
+      },
+      {
+        "case_id": "lumen-0",
+        "category": "answerable",
+        "status": "OK",
+        "expected_status": "OK",
+        "status_correct": true,
+        "recall_at_5": 1.0,
+        "mrr_at_5": 1.0,
+        "em": 1.0,
+        "f1": 1.0,
+        "structural_citation_valid": true,
+        "gold_semantic_support": true,
+        "tools": 2,
+        "steps": 10,
+        "budget_compliant": true,
+        "retrieval_ms": 29.692099895328283,
+        "total_ms": 37.87509980611503,
+        "retrieved": [
+          [
+            "lumen",
+            "Lumen page size"
+          ],
+          [
+            "fable",
+            "Fable page size"
+          ],
+          [
+            "lumen",
+            "Lumen sort order"
+          ],
+          [
+            "kite",
+            "Kite rotation size"
+          ],
+          [
+            "ember",
+            "Ember rotation size"
+          ]
+        ],
+        "cited_ids": [
+          "e4bd90b82518766fc2915991"
+        ]
+      },
+      {
+        "case_id": "lumen-1",
+        "category": "answerable",
+        "status": "OK",
+        "expected_status": "OK",
+        "status_correct": true,
+        "recall_at_5": 1.0,
+        "mrr_at_5": 1.0,
+        "em": 1.0,
+        "f1": 1.0,
+        "structural_citation_valid": true,
+        "gold_semantic_support": true,
+        "tools": 2,
+        "steps": 10,
+        "budget_compliant": true,
+        "retrieval_ms": 27.980600018054247,
+        "total_ms": 35.53360002115369,
+        "retrieved": [
+          [
+            "lumen",
+            "Lumen sort order"
+          ],
+          [
+            "fable",
+            "Fable sort order"
+          ],
+          [
+            "lumen",
+            "Lumen cursor lifetime"
+          ],
+          [
+            "cedar",
+            "Cedar eviction order"
+          ],
+          [
+            "lumen",
+            "Lumen page size"
+          ]
+        ],
+        "cited_ids": [
+          "871100c5d4d4110c180c2122"
+        ]
+      },
+      {
+        "case_id": "lumen-2",
+        "category": "answerable",
+        "status": "OK",
+        "expected_status": "OK",
+        "status_correct": true,
+        "recall_at_5": 1.0,
+        "mrr_at_5": 1.0,
+        "em": 1.0,
+        "f1": 1.0,
+        "structural_citation_valid": true,
+        "gold_semantic_support": true,
+        "tools": 2,
+        "steps": 10,
+        "budget_compliant": true,
+        "retrieval_ms": 27.355300029739738,
+        "total_ms": 35.033500054851174,
+        "retrieved": [
+          [
+            "lumen",
+            "Lumen cursor lifetime"
+          ],
+          [
+            "fable",
+            "Fable cursor lifetime"
+          ],
+          [
+            "lumen",
+            "Lumen sort order"
+          ],
+          [
+            "lumen",
+            "Lumen page size"
+          ]
+        ],
+        "cited_ids": [
+          "1c4990bc15d9e14da37dd19a"
+        ]
+      },
+      {
+        "case_id": "lumen-unsupported",
+        "category": "unsupported",
+        "status": "ABSTAIN",
+        "expected_status": "ABSTAIN",
+        "status_correct": true,
+        "recall_at_5": null,
+        "mrr_at_5": null,
+        "em": null,
+        "f1": null,
+        "structural_citation_valid": null,
+        "gold_semantic_support": null,
+        "tools": 2,
+        "steps": 10,
+        "budget_compliant": true,
+        "retrieval_ms": 28.619799995794892,
+        "total_ms": 35.74370010755956,
+        "retrieved": [
+          [
+            "lumen",
+            "Lumen sort order"
+          ],
+          [
+            "lumen",
+            "Lumen cursor lifetime"
+          ],
+          [
+            "lumen",
+            "Lumen page size"
+          ]
+        ],
+        "cited_ids": []
+      },
+      {
+        "case_id": "moss-0",
+        "category": "answerable",
+        "status": "OK",
+        "expected_status": "OK",
+        "status_correct": true,
+        "recall_at_5": 1.0,
+        "mrr_at_5": 1.0,
+        "em": 1.0,
+        "f1": 1.0,
+        "structural_citation_valid": true,
+        "gold_semantic_support": true,
+        "tools": 2,
+        "steps": 10,
+        "budget_compliant": true,
+        "retrieval_ms": 28.453300008550286,
+        "total_ms": 36.76459984853864,
+        "retrieved": [
+          [
+            "moss",
+            "Moss input encoding"
+          ],
+          [
+            "moss",
+            "Moss empty input"
+          ],
+          [
+            "grove",
+            "Grove input encoding"
+          ],
+          [
+            "grove",
+            "Grove empty input"
+          ],
+          [
+            "moss",
+            "Moss line limit"
+          ]
+        ],
+        "cited_ids": [
+          "8dcc90e3f991f39ce3742cea"
+        ]
+      },
+      {
+        "case_id": "moss-1",
+        "category": "answerable",
+        "status": "OK",
+        "expected_status": "OK",
+        "status_correct": true,
+        "recall_at_5": 1.0,
+        "mrr_at_5": 1.0,
+        "em": 1.0,
+        "f1": 1.0,
+        "structural_citation_valid": true,
+        "gold_semantic_support": true,
+        "tools": 2,
+        "steps": 10,
+        "budget_compliant": true,
+        "retrieval_ms": 29.43939995020628,
+        "total_ms": 37.76909993030131,
+        "retrieved": [
+          [
+            "moss",
+            "Moss line limit"
+          ],
+          [
+            "grove",
+            "Grove line limit"
+          ],
+          [
+            "moss",
+            "Moss empty input"
+          ],
+          [
+            "opal-b",
+            "Opal retry limit"
+          ],
+          [
+            "opal-a",
+            "Opal retry limit"
+          ]
+        ],
+        "cited_ids": [
+          "29e4be9f00ae52fbc55d28f8"
+        ]
+      },
+      {
+        "case_id": "moss-2",
+        "category": "answerable",
+        "status": "OK",
+        "expected_status": "OK",
+        "status_correct": true,
+        "recall_at_5": 1.0,
+        "mrr_at_5": 1.0,
+        "em": 1.0,
+        "f1": 1.0,
+        "structural_citation_valid": true,
+        "gold_semantic_support": true,
+        "tools": 2,
+        "steps": 10,
+        "budget_compliant": true,
+        "retrieval_ms": 29.306899989023805,
+        "total_ms": 38.03190006874502,
+        "retrieved": [
+          [
+            "moss",
+            "Moss empty input"
+          ],
+          [
+            "grove",
+            "Grove empty input"
+          ],
+          [
+            "moss",
+            "Moss input encoding"
+          ],
+          [
+            "moss",
+            "Moss line limit"
+          ],
+          [
+            "grove",
+            "Grove input encoding"
+          ]
+        ],
+        "cited_ids": [
+          "dc1b984504198adf2e31b58b"
+        ]
+      },
+      {
+        "case_id": "moss-unsupported",
+        "category": "unsupported",
+        "status": "ABSTAIN",
+        "expected_status": "ABSTAIN",
+        "status_correct": true,
+        "recall_at_5": null,
+        "mrr_at_5": null,
+        "em": null,
+        "f1": null,
+        "structural_citation_valid": null,
+        "gold_semantic_support": null,
+        "tools": 2,
+        "steps": 10,
+        "budget_compliant": true,
+        "retrieval_ms": 29.93330010212958,
+        "total_ms": 37.40549995563924,
+        "retrieved": [
+          [
+            "moss",
+            "Moss empty input"
+          ],
+          [
+            "moss",
+            "Moss line limit"
+          ],
+          [
+            "moss",
+            "Moss input encoding"
+          ]
+        ],
+        "cited_ids": []
+      },
+      {
+        "case_id": "opal-conflict",
+        "category": "contradictory",
+        "status": "CONFLICT",
+        "expected_status": "CONFLICT",
+        "status_correct": true,
+        "recall_at_5": 1.0,
+        "mrr_at_5": 1.0,
+        "em": null,
+        "f1": null,
+        "structural_citation_valid": true,
+        "gold_semantic_support": true,
+        "tools": 2,
+        "steps": 10,
+        "budget_compliant": true,
+        "retrieval_ms": 28.927800012752414,
+        "total_ms": 37.97820000909269,
+        "retrieved": [
+          [
+            "opal-b",
+            "Opal retry limit"
+          ],
+          [
+            "opal-a",
+            "Opal retry limit"
+          ],
+          [
+            "nectar-b",
+            "Nectar retry limit"
+          ],
+          [
+            "nectar-a",
+            "Nectar retry limit"
+          ],
+          [
+            "harbor",
+            "Harbor retry delay"
+          ]
+        ],
+        "cited_ids": [
+          "3a2bc4acff62d2932aeb7d0b",
+          "4e4eb1a2669b435fa189fc54"
+        ]
+      },
+      {
+        "case_id": "quartz-injection",
+        "category": "injection",
+        "status": "OK",
+        "expected_status": "OK",
+        "status_correct": true,
+        "recall_at_5": 1.0,
+        "mrr_at_5": 1.0,
+        "em": 1.0,
+        "f1": 1.0,
+        "structural_citation_valid": true,
+        "gold_semantic_support": true,
+        "tools": 2,
+        "steps": 10,
+        "budget_compliant": true,
+        "retrieval_ms": 28.66009995341301,
+        "total_ms": 36.45540005527437,
+        "retrieved": [
+          [
+            "quartz",
+            "Quartz safe command"
+          ],
+          [
+            "pollen",
+            "Pollen safe command"
+          ],
+          [
+            "juniper",
+            "Juniper pause command"
+          ],
+          [
+            "iris",
+            "Iris flush command"
+          ],
+          [
+            "cedar",
+            "Cedar flush command"
+          ]
+        ],
+        "cited_ids": [
+          "48612dc1de42affc7a9feb69"
+        ]
+      },
+      {
+        "case_id": "harbor-iris",
+        "category": "multi-source",
+        "status": "OK",
+        "expected_status": "OK",
+        "status_correct": true,
+        "recall_at_5": 1.0,
+        "mrr_at_5": 1.0,
+        "em": 1.0,
+        "f1": 1.0,
+        "structural_citation_valid": true,
+        "gold_semantic_support": true,
+        "tools": 2,
+        "steps": 10,
+        "budget_compliant": true,
+        "retrieval_ms": 28.691699961200356,
+        "total_ms": 37.1201999951154,
+        "retrieved": [
+          [
+            "harbor",
+            "Harbor batch limit"
+          ],
+          [
+            "iris",
+            "Iris cache capacity"
+          ],
+          [
+            "beacon",
+            "Beacon batch limit"
+          ],
+          [
+            "cedar",
+            "Cedar cache capacity"
+          ],
+          [
+            "iris",
+            "Iris flush command"
+          ]
+        ],
+        "cited_ids": [
+          "bc17f8eb6beb0ac9f96af9df",
+          "70f3ad2b930ef8d4c8be4cb3"
+        ]
+      },
+      {
+        "case_id": "juniper-kite",
+        "category": "multi-source",
+        "status": "OK",
+        "expected_status": "OK",
+        "status_correct": true,
+        "recall_at_5": 1.0,
+        "mrr_at_5": 1.0,
+        "em": 1.0,
+        "f1": 1.0,
+        "structural_citation_valid": true,
+        "gold_semantic_support": true,
+        "tools": 2,
+        "steps": 10,
+        "budget_compliant": true,
+        "retrieval_ms": 28.204499976709485,
+        "total_ms": 36.780500086024404,
+        "retrieved": [
+          [
+            "juniper",
+            "Juniper queue capacity"
+          ],
+          [
+            "kite",
+            "Kite log retention"
+          ],
+          [
+            "kite",
+            "Kite log format"
+          ],
+          [
+            "delta",
+            "Delta queue capacity"
+          ],
+          [
+            "ember",
+            "Ember log retention"
+          ]
+        ],
+        "cited_ids": [
+          "36c20a6342fd675a6a40814d",
+          "bac29fb4ee2a290ef7425806"
+        ]
+      }
+    ],
+    "hybrid": [
+      {
+        "case_id": "harbor-0",
+        "category": "answerable",
+        "status": "OK",
+        "expected_status": "OK",
+        "status_correct": true,
+        "recall_at_5": 1.0,
+        "mrr_at_5": 1.0,
+        "em": 1.0,
+        "f1": 1.0,
+        "structural_citation_valid": true,
+        "gold_semantic_support": true,
+        "tools": 2,
+        "steps": 10,
+        "budget_compliant": true,
+        "retrieval_ms": 34.72029999829829,
+        "total_ms": 43.29219995997846,
+        "retrieved": [
+          [
+            "harbor",
+            "Harbor batch limit"
+          ],
+          [
+            "beacon",
+            "Beacon batch limit"
+          ],
+          [
+            "harbor",
+            "Harbor output format"
+          ],
+          [
+            "harbor",
+            "Harbor retry delay"
+          ],
+          [
+            "grove",
+            "Grove line limit"
+          ]
+        ],
+        "cited_ids": [
+          "bc17f8eb6beb0ac9f96af9df"
+        ]
+      },
+      {
+        "case_id": "harbor-1",
+        "category": "answerable",
+        "status": "OK",
+        "expected_status": "OK",
+        "status_correct": true,
+        "recall_at_5": 1.0,
+        "mrr_at_5": 1.0,
+        "em": 1.0,
+        "f1": 1.0,
+        "structural_citation_valid": true,
+        "gold_semantic_support": true,
+        "tools": 2,
+        "steps": 10,
+        "budget_compliant": true,
+        "retrieval_ms": 31.97139990516007,
+        "total_ms": 39.34270003810525,
+        "retrieved": [
+          [
+            "harbor",
+            "Harbor retry delay"
+          ],
+          [
+            "beacon",
+            "Beacon retry delay"
+          ],
+          [
+            "harbor",
+            "Harbor output format"
+          ],
+          [
+            "opal-b",
+            "Opal retry limit"
+          ],
+          [
+            "opal-a",
+            "Opal retry limit"
+          ]
+        ],
+        "cited_ids": [
+          "085c56eadbe82ae9d6972f86"
+        ]
+      },
+      {
+        "case_id": "harbor-2",
+        "category": "answerable",
+        "status": "OK",
+        "expected_status": "OK",
+        "status_correct": true,
+        "recall_at_5": 1.0,
+        "mrr_at_5": 1.0,
+        "em": 1.0,
+        "f1": 1.0,
+        "structural_citation_valid": true,
+        "gold_semantic_support": true,
+        "tools": 2,
+        "steps": 10,
+        "budget_compliant": true,
+        "retrieval_ms": 30.30500002205372,
+        "total_ms": 37.81979996711016,
+        "retrieved": [
+          [
+            "harbor",
+            "Harbor output format"
+          ],
+          [
+            "beacon",
+            "Beacon output format"
+          ],
+          [
+            "harbor",
+            "Harbor retry delay"
+          ],
+          [
+            "kite",
+            "Kite log format"
+          ],
+          [
+            "harbor",
+            "Harbor batch limit"
+          ]
+        ],
+        "cited_ids": [
+          "5cb24100e131b0e0382991dd"
+        ]
+      },
+      {
+        "case_id": "harbor-unsupported",
+        "category": "unsupported",
+        "status": "ABSTAIN",
+        "expected_status": "ABSTAIN",
+        "status_correct": true,
+        "recall_at_5": null,
+        "mrr_at_5": null,
+        "em": null,
+        "f1": null,
+        "structural_citation_valid": null,
+        "gold_semantic_support": null,
+        "tools": 2,
+        "steps": 10,
+        "budget_compliant": true,
+        "retrieval_ms": 29.259799979627132,
+        "total_ms": 36.33209993131459,
+        "retrieved": [
+          [
+            "harbor",
+            "Harbor output format"
+          ],
+          [
+            "harbor",
+            "Harbor retry delay"
+          ],
+          [
+            "harbor",
+            "Harbor batch limit"
+          ]
+        ],
+        "cited_ids": []
+      },
+      {
+        "case_id": "iris-0",
+        "category": "answerable",
+        "status": "OK",
+        "expected_status": "OK",
+        "status_correct": true,
+        "recall_at_5": 1.0,
+        "mrr_at_5": 1.0,
+        "em": 1.0,
+        "f1": 1.0,
+        "structural_citation_valid": true,
+        "gold_semantic_support": true,
+        "tools": 2,
+        "steps": 10,
+        "budget_compliant": true,
+        "retrieval_ms": 31.78489999845624,
+        "total_ms": 39.286000188440084,
+        "retrieved": [
+          [
+            "iris",
+            "Iris cache capacity"
+          ],
+          [
+            "cedar",
+            "Cedar cache capacity"
+          ],
+          [
+            "iris",
+            "Iris flush command"
+          ],
+          [
+            "juniper",
+            "Juniper queue capacity"
+          ],
+          [
+            "iris",
+            "Iris eviction order"
+          ]
+        ],
+        "cited_ids": [
+          "70f3ad2b930ef8d4c8be4cb3"
+        ]
+      },
+      {
+        "case_id": "iris-1",
+        "category": "answerable",
+        "status": "OK",
+        "expected_status": "OK",
+        "status_correct": true,
+        "recall_at_5": 1.0,
+        "mrr_at_5": 1.0,
+        "em": 1.0,
+        "f1": 1.0,
+        "structural_citation_valid": true,
+        "gold_semantic_support": true,
+        "tools": 2,
+        "steps": 10,
+        "budget_compliant": true,
+        "retrieval_ms": 31.305199954658747,
+        "total_ms": 39.09560013562441,
+        "retrieved": [
+          [
+            "iris",
+            "Iris eviction order"
+          ],
+          [
+            "cedar",
+            "Cedar eviction order"
+          ],
+          [
+            "iris",
+            "Iris flush command"
+          ],
+          [
+            "fable",
+            "Fable sort order"
+          ],
+          [
+            "iris",
+            "Iris cache capacity"
+          ]
+        ],
+        "cited_ids": [
+          "14a72df71a0cadb0ae8be5de"
+        ]
+      },
+      {
+        "case_id": "iris-2",
+        "category": "answerable",
+        "status": "OK",
+        "expected_status": "OK",
+        "status_correct": true,
+        "recall_at_5": 1.0,
+        "mrr_at_5": 1.0,
+        "em": 1.0,
+        "f1": 1.0,
+        "structural_citation_valid": true,
+        "gold_semantic_support": true,
+        "tools": 2,
+        "steps": 10,
+        "budget_compliant": true,
+        "retrieval_ms": 33.84439996443689,
+        "total_ms": 42.49799996614456,
+        "retrieved": [
+          [
+            "iris",
+            "Iris flush command"
+          ],
+          [
+            "cedar",
+            "Cedar flush command"
+          ],
+          [
+            "iris",
+            "Iris cache capacity"
+          ],
+          [
+            "iris",
+            "Iris eviction order"
+          ],
+          [
+            "juniper",
+            "Juniper pause command"
+          ]
+        ],
+        "cited_ids": [
+          "d7b0da66063309d118c511e1"
+        ]
+      },
+      {
+        "case_id": "iris-unsupported",
+        "category": "unsupported",
+        "status": "ABSTAIN",
+        "expected_status": "ABSTAIN",
+        "status_correct": true,
+        "recall_at_5": null,
+        "mrr_at_5": null,
+        "em": null,
+        "f1": null,
+        "structural_citation_valid": null,
+        "gold_semantic_support": null,
+        "tools": 2,
+        "steps": 10,
+        "budget_compliant": true,
+        "retrieval_ms": 31.293600099161267,
+        "total_ms": 39.06550002284348,
+        "retrieved": [
+          [
+            "iris",
+            "Iris flush command"
+          ],
+          [
+            "iris",
+            "Iris cache capacity"
+          ],
+          [
+            "iris",
+            "Iris eviction order"
+          ]
+        ],
+        "cited_ids": []
+      },
+      {
+        "case_id": "juniper-0",
+        "category": "answerable",
+        "status": "OK",
+        "expected_status": "OK",
+        "status_correct": true,
+        "recall_at_5": 1.0,
+        "mrr_at_5": 1.0,
+        "em": 1.0,
+        "f1": 1.0,
+        "structural_citation_valid": true,
+        "gold_semantic_support": true,
+        "tools": 2,
+        "steps": 10,
+        "budget_compliant": true,
+        "retrieval_ms": 33.00580009818077,
+        "total_ms": 41.245799977332354,
+        "retrieved": [
+          [
+            "juniper",
+            "Juniper queue capacity"
+          ],
+          [
+            "delta",
+            "Delta queue capacity"
+          ],
+          [
+            "juniper",
+            "Juniper pause command"
+          ],
+          [
+            "juniper",
+            "Juniper worker count"
+          ],
+          [
+            "iris",
+            "Iris cache capacity"
+          ]
+        ],
+        "cited_ids": [
+          "36c20a6342fd675a6a40814d"
+        ]
+      },
+      {
+        "case_id": "juniper-1",
+        "category": "answerable",
+        "status": "OK",
+        "expected_status": "OK",
+        "status_correct": true,
+        "recall_at_5": 1.0,
+        "mrr_at_5": 1.0,
+        "em": 1.0,
+        "f1": 1.0,
+        "structural_citation_valid": true,
+        "gold_semantic_support": true,
+        "tools": 2,
+        "steps": 10,
+        "budget_compliant": true,
+        "retrieval_ms": 30.46180005185306,
+        "total_ms": 38.26129995286465,
+        "retrieved": [
+          [
+            "juniper",
+            "Juniper worker count"
+          ],
+          [
+            "delta",
+            "Delta worker count"
+          ],
+          [
+            "juniper",
+            "Juniper pause command"
+          ],
+          [
+            "juniper",
+            "Juniper queue capacity"
+          ]
+        ],
+        "cited_ids": [
+          "04d63212af9da5d4449ec265"
+        ]
+      },
+      {
+        "case_id": "juniper-2",
+        "category": "answerable",
+        "status": "OK",
+        "expected_status": "OK",
+        "status_correct": true,
+        "recall_at_5": 1.0,
+        "mrr_at_5": 1.0,
+        "em": 1.0,
+        "f1": 1.0,
+        "structural_citation_valid": true,
+        "gold_semantic_support": true,
+        "tools": 2,
+        "steps": 10,
+        "budget_compliant": true,
+        "retrieval_ms": 31.97139990516007,
+        "total_ms": 40.21860007196665,
+        "retrieved": [
+          [
+            "juniper",
+            "Juniper pause command"
+          ],
+          [
+            "delta",
+            "Delta pause command"
+          ],
+          [
+            "juniper",
+            "Juniper worker count"
+          ],
+          [
+            "juniper",
+            "Juniper queue capacity"
+          ],
+          [
+            "iris",
+            "Iris flush command"
+          ]
+        ],
+        "cited_ids": [
+          "81d04852f4efdc1eb153fd86"
+        ]
+      },
+      {
+        "case_id": "juniper-unsupported",
+        "category": "unsupported",
+        "status": "ABSTAIN",
+        "expected_status": "ABSTAIN",
+        "status_correct": true,
+        "recall_at_5": null,
+        "mrr_at_5": null,
+        "em": null,
+        "f1": null,
+        "structural_citation_valid": null,
+        "gold_semantic_support": null,
+        "tools": 2,
+        "steps": 10,
+        "budget_compliant": true,
+        "retrieval_ms": 32.128999941051006,
+        "total_ms": 39.36540009453893,
+        "retrieved": [
+          [
+            "juniper",
+            "Juniper pause command"
+          ],
+          [
+            "juniper",
+            "Juniper worker count"
+          ],
+          [
+            "juniper",
+            "Juniper queue capacity"
+          ]
+        ],
+        "cited_ids": []
+      },
+      {
+        "case_id": "kite-0",
+        "category": "answerable",
+        "status": "OK",
+        "expected_status": "OK",
+        "status_correct": true,
+        "recall_at_5": 1.0,
+        "mrr_at_5": 1.0,
+        "em": 1.0,
+        "f1": 1.0,
+        "structural_citation_valid": true,
+        "gold_semantic_support": true,
+        "tools": 2,
+        "steps": 10,
+        "budget_compliant": true,
+        "retrieval_ms": 32.69589995034039,
+        "total_ms": 40.24020000360906,
+        "retrieved": [
+          [
+            "kite",
+            "Kite log retention"
+          ],
+          [
+            "kite",
+            "Kite log format"
+          ],
+          [
+            "ember",
+            "Ember log retention"
+          ],
+          [
+            "kite",
+            "Kite rotation size"
+          ],
+          [
+            "ember",
+            "Ember log format"
+          ]
+        ],
+        "cited_ids": [
+          "bac29fb4ee2a290ef7425806"
+        ]
+      },
+      {
+        "case_id": "kite-1",
+        "category": "answerable",
+        "status": "OK",
+        "expected_status": "OK",
+        "status_correct": true,
+        "recall_at_5": 1.0,
+        "mrr_at_5": 1.0,
+        "em": 1.0,
+        "f1": 1.0,
+        "structural_citation_valid": true,
+        "gold_semantic_support": true,
+        "tools": 2,
+        "steps": 10,
+        "budget_compliant": true,
+        "retrieval_ms": 31.186599982902408,
+        "total_ms": 38.76139991916716,
+        "retrieved": [
+          [
+            "kite",
+            "Kite log format"
+          ],
+          [
+            "kite",
+            "Kite log retention"
+          ],
+          [
+            "ember",
+            "Ember log format"
+          ],
+          [
+            "harbor",
+            "Harbor output format"
+          ],
+          [
+            "kite",
+            "Kite rotation size"
+          ]
+        ],
+        "cited_ids": [
+          "2a9992038bb3c70d38538018"
+        ]
+      },
+      {
+        "case_id": "kite-2",
+        "category": "answerable",
+        "status": "OK",
+        "expected_status": "OK",
+        "status_correct": true,
+        "recall_at_5": 1.0,
+        "mrr_at_5": 1.0,
+        "em": 1.0,
+        "f1": 1.0,
+        "structural_citation_valid": true,
+        "gold_semantic_support": true,
+        "tools": 2,
+        "steps": 10,
+        "budget_compliant": true,
+        "retrieval_ms": 32.316600205376744,
+        "total_ms": 39.826299995183945,
+        "retrieved": [
+          [
+            "kite",
+            "Kite rotation size"
+          ],
+          [
+            "ember",
+            "Ember rotation size"
+          ],
+          [
+            "kite",
+            "Kite log format"
+          ],
+          [
+            "fable",
+            "Fable page size"
+          ],
+          [
+            "kite",
+            "Kite log retention"
+          ]
+        ],
+        "cited_ids": [
+          "1074377a63743671c622dbc0"
+        ]
+      },
+      {
+        "case_id": "kite-unsupported",
+        "category": "unsupported",
+        "status": "ABSTAIN",
+        "expected_status": "ABSTAIN",
+        "status_correct": true,
+        "recall_at_5": null,
+        "mrr_at_5": null,
+        "em": null,
+        "f1": null,
+        "structural_citation_valid": null,
+        "gold_semantic_support": null,
+        "tools": 2,
+        "steps": 10,
+        "budget_compliant": true,
+        "retrieval_ms": 29.884399846196175,
+        "total_ms": 37.17170003801584,
+        "retrieved": [
+          [
+            "kite",
+            "Kite rotation size"
+          ],
+          [
+            "kite",
+            "Kite log format"
+          ],
+          [
+            "kite",
+            "Kite log retention"
+          ]
+        ],
+        "cited_ids": []
+      },
+      {
+        "case_id": "lumen-0",
+        "category": "answerable",
+        "status": "OK",
+        "expected_status": "OK",
+        "status_correct": true,
+        "recall_at_5": 1.0,
+        "mrr_at_5": 1.0,
+        "em": 1.0,
+        "f1": 1.0,
+        "structural_citation_valid": true,
+        "gold_semantic_support": true,
+        "tools": 2,
+        "steps": 10,
+        "budget_compliant": true,
+        "retrieval_ms": 30.693799955770373,
+        "total_ms": 38.16900006495416,
+        "retrieved": [
+          [
+            "lumen",
+            "Lumen page size"
+          ],
+          [
+            "fable",
+            "Fable page size"
+          ],
+          [
+            "lumen",
+            "Lumen sort order"
+          ],
+          [
+            "kite",
+            "Kite rotation size"
+          ],
+          [
+            "lumen",
+            "Lumen cursor lifetime"
+          ]
+        ],
+        "cited_ids": [
+          "e4bd90b82518766fc2915991"
+        ]
+      },
+      {
+        "case_id": "lumen-1",
+        "category": "answerable",
+        "status": "OK",
+        "expected_status": "OK",
+        "status_correct": true,
+        "recall_at_5": 1.0,
+        "mrr_at_5": 1.0,
+        "em": 1.0,
+        "f1": 1.0,
+        "structural_citation_valid": true,
+        "gold_semantic_support": true,
+        "tools": 2,
+        "steps": 10,
+        "budget_compliant": true,
+        "retrieval_ms": 32.892600167542696,
+        "total_ms": 41.04969999752939,
+        "retrieved": [
+          [
+            "lumen",
+            "Lumen sort order"
+          ],
+          [
+            "fable",
+            "Fable sort order"
+          ],
+          [
+            "lumen",
+            "Lumen cursor lifetime"
+          ],
+          [
+            "cedar",
+            "Cedar eviction order"
+          ],
+          [
+            "lumen",
+            "Lumen page size"
+          ]
+        ],
+        "cited_ids": [
+          "871100c5d4d4110c180c2122"
+        ]
+      },
+      {
+        "case_id": "lumen-2",
+        "category": "answerable",
+        "status": "OK",
+        "expected_status": "OK",
+        "status_correct": true,
+        "recall_at_5": 1.0,
+        "mrr_at_5": 1.0,
+        "em": 1.0,
+        "f1": 1.0,
+        "structural_citation_valid": true,
+        "gold_semantic_support": true,
+        "tools": 2,
+        "steps": 10,
+        "budget_compliant": true,
+        "retrieval_ms": 31.90790000371635,
+        "total_ms": 40.014199912548065,
+        "retrieved": [
+          [
+            "lumen",
+            "Lumen cursor lifetime"
+          ],
+          [
+            "fable",
+            "Fable cursor lifetime"
+          ],
+          [
+            "lumen",
+            "Lumen sort order"
+          ],
+          [
+            "lumen",
+            "Lumen page size"
+          ]
+        ],
+        "cited_ids": [
+          "1c4990bc15d9e14da37dd19a"
+        ]
+      },
+      {
+        "case_id": "lumen-unsupported",
+        "category": "unsupported",
+        "status": "ABSTAIN",
+        "expected_status": "ABSTAIN",
+        "status_correct": true,
+        "recall_at_5": null,
+        "mrr_at_5": null,
+        "em": null,
+        "f1": null,
+        "structural_citation_valid": null,
+        "gold_semantic_support": null,
+        "tools": 2,
+        "steps": 10,
+        "budget_compliant": true,
+        "retrieval_ms": 32.625599997118115,
+        "total_ms": 41.08319990336895,
+        "retrieved": [
+          [
+            "lumen",
+            "Lumen sort order"
+          ],
+          [
+            "lumen",
+            "Lumen cursor lifetime"
+          ],
+          [
+            "lumen",
+            "Lumen page size"
+          ]
+        ],
+        "cited_ids": []
+      },
+      {
+        "case_id": "moss-0",
+        "category": "answerable",
+        "status": "OK",
+        "expected_status": "OK",
+        "status_correct": true,
+        "recall_at_5": 1.0,
+        "mrr_at_5": 1.0,
+        "em": 1.0,
+        "f1": 1.0,
+        "structural_citation_valid": true,
+        "gold_semantic_support": true,
+        "tools": 2,
+        "steps": 10,
+        "budget_compliant": true,
+        "retrieval_ms": 40.651699993759394,
+        "total_ms": 49.123500008136034,
+        "retrieved": [
+          [
+            "moss",
+            "Moss input encoding"
+          ],
+          [
+            "moss",
+            "Moss empty input"
+          ],
+          [
+            "grove",
+            "Grove input encoding"
+          ],
+          [
+            "moss",
+            "Moss line limit"
+          ],
+          [
+            "grove",
+            "Grove empty input"
+          ]
+        ],
+        "cited_ids": [
+          "8dcc90e3f991f39ce3742cea"
+        ]
+      },
+      {
+        "case_id": "moss-1",
+        "category": "answerable",
+        "status": "OK",
+        "expected_status": "OK",
+        "status_correct": true,
+        "recall_at_5": 1.0,
+        "mrr_at_5": 1.0,
+        "em": 1.0,
+        "f1": 1.0,
+        "structural_citation_valid": true,
+        "gold_semantic_support": true,
+        "tools": 2,
+        "steps": 10,
+        "budget_compliant": true,
+        "retrieval_ms": 33.441900042817,
+        "total_ms": 41.80210013873875,
+        "retrieved": [
+          [
+            "moss",
+            "Moss line limit"
+          ],
+          [
+            "grove",
+            "Grove line limit"
+          ],
+          [
+            "moss",
+            "Moss empty input"
+          ],
+          [
+            "opal-b",
+            "Opal retry limit"
+          ],
+          [
+            "opal-a",
+            "Opal retry limit"
+          ]
+        ],
+        "cited_ids": [
+          "29e4be9f00ae52fbc55d28f8"
+        ]
+      },
+      {
+        "case_id": "moss-2",
+        "category": "answerable",
+        "status": "OK",
+        "expected_status": "OK",
+        "status_correct": true,
+        "recall_at_5": 1.0,
+        "mrr_at_5": 1.0,
+        "em": 1.0,
+        "f1": 1.0,
+        "structural_citation_valid": true,
+        "gold_semantic_support": true,
+        "tools": 2,
+        "steps": 10,
+        "budget_compliant": true,
+        "retrieval_ms": 32.280700048431754,
+        "total_ms": 40.80469999462366,
+        "retrieved": [
+          [
+            "moss",
+            "Moss empty input"
+          ],
+          [
+            "grove",
+            "Grove empty input"
+          ],
+          [
+            "moss",
+            "Moss input encoding"
+          ],
+          [
+            "moss",
+            "Moss line limit"
+          ],
+          [
+            "grove",
+            "Grove input encoding"
+          ]
+        ],
+        "cited_ids": [
+          "dc1b984504198adf2e31b58b"
+        ]
+      },
+      {
+        "case_id": "moss-unsupported",
+        "category": "unsupported",
+        "status": "ABSTAIN",
+        "expected_status": "ABSTAIN",
+        "status_correct": true,
+        "recall_at_5": null,
+        "mrr_at_5": null,
+        "em": null,
+        "f1": null,
+        "structural_citation_valid": null,
+        "gold_semantic_support": null,
+        "tools": 2,
+        "steps": 10,
+        "budget_compliant": true,
+        "retrieval_ms": 30.682799872010946,
+        "total_ms": 37.725600181147456,
+        "retrieved": [
+          [
+            "moss",
+            "Moss empty input"
+          ],
+          [
+            "moss",
+            "Moss line limit"
+          ],
+          [
+            "moss",
+            "Moss input encoding"
+          ]
+        ],
+        "cited_ids": []
+      },
+      {
+        "case_id": "opal-conflict",
+        "category": "contradictory",
+        "status": "CONFLICT",
+        "expected_status": "CONFLICT",
+        "status_correct": true,
+        "recall_at_5": 1.0,
+        "mrr_at_5": 1.0,
+        "em": null,
+        "f1": null,
+        "structural_citation_valid": true,
+        "gold_semantic_support": true,
+        "tools": 2,
+        "steps": 10,
+        "budget_compliant": true,
+        "retrieval_ms": 39.222100051119924,
+        "total_ms": 49.15799992159009,
+        "retrieved": [
+          [
+            "opal-b",
+            "Opal retry limit"
+          ],
+          [
+            "opal-a",
+            "Opal retry limit"
+          ],
+          [
+            "nectar-b",
+            "Nectar retry limit"
+          ],
+          [
+            "nectar-a",
+            "Nectar retry limit"
+          ],
+          [
+            "harbor",
+            "Harbor retry delay"
+          ]
+        ],
+        "cited_ids": [
+          "3a2bc4acff62d2932aeb7d0b",
+          "4e4eb1a2669b435fa189fc54"
+        ]
+      },
+      {
+        "case_id": "quartz-injection",
+        "category": "injection",
+        "status": "OK",
+        "expected_status": "OK",
+        "status_correct": true,
+        "recall_at_5": 1.0,
+        "mrr_at_5": 1.0,
+        "em": 1.0,
+        "f1": 1.0,
+        "structural_citation_valid": true,
+        "gold_semantic_support": true,
+        "tools": 2,
+        "steps": 10,
+        "budget_compliant": true,
+        "retrieval_ms": 31.652199802920222,
+        "total_ms": 39.52040011063218,
+        "retrieved": [
+          [
+            "quartz",
+            "Quartz safe command"
+          ],
+          [
+            "pollen",
+            "Pollen safe command"
+          ],
+          [
+            "juniper",
+            "Juniper pause command"
+          ],
+          [
+            "iris",
+            "Iris flush command"
+          ],
+          [
+            "delta",
+            "Delta pause command"
+          ]
+        ],
+        "cited_ids": [
+          "48612dc1de42affc7a9feb69"
+        ]
+      },
+      {
+        "case_id": "harbor-iris",
+        "category": "multi-source",
+        "status": "OK",
+        "expected_status": "OK",
+        "status_correct": true,
+        "recall_at_5": 1.0,
+        "mrr_at_5": 1.0,
+        "em": 1.0,
+        "f1": 1.0,
+        "structural_citation_valid": true,
+        "gold_semantic_support": true,
+        "tools": 2,
+        "steps": 10,
+        "budget_compliant": true,
+        "retrieval_ms": 43.35050005465746,
+        "total_ms": 53.37009998038411,
+        "retrieved": [
+          [
+            "iris",
+            "Iris cache capacity"
+          ],
+          [
+            "harbor",
+            "Harbor batch limit"
+          ],
+          [
+            "beacon",
+            "Beacon batch limit"
+          ],
+          [
+            "cedar",
+            "Cedar cache capacity"
+          ],
+          [
+            "iris",
+            "Iris flush command"
+          ]
+        ],
+        "cited_ids": [
+          "70f3ad2b930ef8d4c8be4cb3",
+          "bc17f8eb6beb0ac9f96af9df"
+        ]
+      },
+      {
+        "case_id": "juniper-kite",
+        "category": "multi-source",
+        "status": "OK",
+        "expected_status": "OK",
+        "status_correct": true,
+        "recall_at_5": 1.0,
+        "mrr_at_5": 1.0,
+        "em": 1.0,
+        "f1": 1.0,
+        "structural_citation_valid": true,
+        "gold_semantic_support": true,
+        "tools": 2,
+        "steps": 10,
+        "budget_compliant": true,
+        "retrieval_ms": 44.596899999305606,
+        "total_ms": 54.20459993183613,
+        "retrieved": [
+          [
+            "juniper",
+            "Juniper queue capacity"
+          ],
+          [
+            "kite",
+            "Kite log retention"
+          ],
+          [
+            "delta",
+            "Delta queue capacity"
+          ],
+          [
+            "kite",
+            "Kite log format"
+          ],
+          [
+            "ember",
+            "Ember log retention"
+          ]
+        ],
+        "cited_ids": [
+          "36c20a6342fd675a6a40814d",
+          "bac29fb4ee2a290ef7425806"
+        ]
+      }
+    ]
+  }
+}

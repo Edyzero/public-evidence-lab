@@ -1,0 +1,27 @@
+{
+  "reviewer_type": "assistant",
+  "reviewer_id": "Codex implementation assistant",
+  "reviewed_attempts": 3,
+  "total_attempts": 120,
+  "reviewed_claims": 5,
+  "supported_claims": 4,
+  "unsupported_claims": 1,
+  "contradicted_claims": 0,
+  "complete_answers": 1,
+  "sampling": "Purposive sample of three answers: multi-part contrast, prior transport failure, and incomplete explanation. Not random or independent.",
+  "by_category": {
+    "methodology": {
+      "reviewed_attempts": 1,
+      "complete_answers": 1,
+      "reviewed_claims": 1,
+      "supported_claims": 1
+    },
+    "multi_source": {
+      "reviewed_attempts": 2,
+      "complete_answers": 0,
+      "reviewed_claims": 4,
+      "supported_claims": 3
+    }
+  },
+  "limits": "Reviewer judgments on the stated sample; not whole-benchmark accuracy. Textual inclusion validates review references, not semantic entailment."
+}

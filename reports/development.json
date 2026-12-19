@@ -1,0 +1,3970 @@
+{
+  "profile": "original-synthetic-v1",
+  "split": "development",
+  "measured_at": "2026-11-30T02:36:02.866125+00:00",
+  "corpus_revision": "ca8d1dcf6fdcc3acc71159fe3c7976717eb1a2965159ef505a8463159c645f4b",
+  "gold_sha256": "081a338f430964d5ff60c1c968fdb12c3796269fa491ec810314854a00718b2b",
+  "code_version": "0.1.0",
+  "code_sha256": "c77586b2830ea29a397a46892b6ee446f4fa56b9ebff6b2e4e6a0947fa8882e5",
+  "lock_sha256": "50bcdfd19227ad0ae17e9f2fb09b33538dffc17c3450d80e94b018dd730914f9",
+  "hardware": {
+    "os": "Windows",
+    "release": "11",
+    "machine": "AMD64",
+    "processor": "AMD64 Family 25 Model 97 Stepping 2, AuthenticAMD",
+    "python": "3.12.16"
+  },
+  "versions": {
+    "langgraph": "1.2.24",
+    "pydantic": "2.14.4",
+    "numpy": "2.5.5",
+    "fastapi": "0.165.0"
+  },
+  "settings": {
+    "encoder": "original-token-hash-v1-1024",
+    "generation": "fixture-extractive",
+    "rrf_k": 60,
+    "top_k": 5,
+    "timeout_seconds": 20,
+    "latency": "sequential; first dense query includes cache build; review excluded"
+  },
+  "not_tested": [
+    "real-local-generation",
+    "learned-semantic-embeddings",
+    "public-benchmarks"
+  ],
+  "summary": {
+    "bm25": {
+      "recall_at_5": {
+        "value": 1.0,
+        "n": 22
+      },
+      "mrr_at_5": {
+        "value": 1.0,
+        "n": 22
+      },
+      "em": {
+        "value": 1.0,
+        "n": 21
+      },
+      "f1": {
+        "value": 1.0,
+        "n": 21
+      },
+      "structural_citation_valid": {
+        "value": 1,
+        "n": 22
+      },
+      "gold_semantic_support": {
+        "value": 1,
+        "n": 22
+      },
+      "budget_compliant": {
+        "value": 1,
+        "n": 34
+      },
+      "status_correct": {
+        "value": 1,
+        "n": 34
+      },
+      "retrieval_ms": {
+        "value": 2.682600012870834,
+        "n": 34
+      },
+      "total_ms": {
+        "value": 9.853432386401384,
+        "n": 34
+      },
+      "correct_abstention": {
+        "value": 1,
+        "n": 6
+      },
+      "target": "PASS",
+      "failures": [],
+      "n": 34
+    },
+    "dense": {
+      "recall_at_5": {
+        "value": 1.0,
+        "n": 22
+      },
+      "mrr_at_5": {
+        "value": 1.0,
+        "n": 22
+      },
+      "em": {
+        "value": 1.0,
+        "n": 21
+      },
+      "f1": {
+        "value": 1.0,
+        "n": 21
+      },
+      "structural_citation_valid": {
+        "value": 1,
+        "n": 22
+      },
+      "gold_semantic_support": {
+        "value": 1,
+        "n": 22
+      },
+      "budget_compliant": {
+        "value": 1,
+        "n": 34
+      },
+      "status_correct": {
+        "value": 1,
+        "n": 34
+      },
+      "retrieval_ms": {
+        "value": 23.921805899590254,
+        "n": 34
+      },
+      "total_ms": {
+        "value": 30.701429405085303,
+        "n": 34
+      },
+      "correct_abstention": {
+        "value": 1,
+        "n": 6
+      },
+      "target": "PASS",
+      "failures": [],
+      "n": 34
+    },
+    "hybrid": {
+      "recall_at_5": {
+        "value": 1.0,
+        "n": 22
+      },
+      "mrr_at_5": {
+        "value": 1.0,
+        "n": 22
+      },
+      "em": {
+        "value": 1.0,
+        "n": 21
+      },
+      "f1": {
+        "value": 1.0,
+        "n": 21
+      },
+      "structural_citation_valid": {
+        "value": 1,
+        "n": 22
+      },
+      "gold_semantic_support": {
+        "value": 1,
+        "n": 22
+      },
+      "budget_compliant": {
+        "value": 1,
+        "n": 34
+      },
+      "status_correct": {
+        "value": 1,
+        "n": 34
+      },
+      "retrieval_ms": {
+        "value": 29.197179424740813,
+        "n": 34
+      },
+      "total_ms": {
+        "value": 36.33809117737281,
+        "n": 34
+      },
+      "correct_abstention": {
+        "value": 1,
+        "n": 6
+      },
+      "target": "PASS",
+      "failures": [],
+      "n": 34
+    }
+  },
+  "cases": {
+    "bm25": [
+      {
+        "case_id": "beacon-0",
+        "category": "answerable",
+        "status": "OK",
+        "expected_status": "OK",
+        "status_correct": true,
+        "recall_at_5": 1.0,
+        "mrr_at_5": 1.0,
+        "em": 1.0,
+        "f1": 1.0,
+        "structural_citation_valid": true,
+        "gold_semantic_support": true,
+        "tools": 2,
+        "steps": 10,
+        "budget_compliant": true,
+        "retrieval_ms": 3.891400061547756,
+        "total_ms": 15.920500038191676,
+        "retrieved": [
+          [
+            "beacon",
+            "Beacon batch limit"
+          ],
+          [
+            "harbor",
+            "Harbor batch limit"
+          ],
+          [
+            "beacon",
+            "Beacon output format"
+          ],
+          [
+            "beacon",
+            "Beacon retry delay"
+          ],
+          [
+            "grove",
+            "Grove line limit"
+          ]
+        ],
+        "cited_ids": [
+          "8085178c8a72f1e3bcdf73c5"
+        ]
+      },
+      {
+        "case_id": "beacon-1",
+        "category": "answerable",
+        "status": "OK",
+        "expected_status": "OK",
+        "status_correct": true,
+        "recall_at_5": 1.0,
+        "mrr_at_5": 1.0,
+        "em": 1.0,
+        "f1": 1.0,
+        "structural_citation_valid": true,
+        "gold_semantic_support": true,
+        "tools": 2,
+        "steps": 10,
+        "budget_compliant": true,
+        "retrieval_ms": 3.6464000586420298,
+        "total_ms": 11.337999952957034,
+        "retrieved": [
+          [
+            "beacon",
+            "Beacon retry delay"
+          ],
+          [
+            "harbor",
+            "Harbor retry delay"
+          ],
+          [
+            "beacon",
+            "Beacon output format"
+          ],
+          [
+            "beacon",
+            "Beacon batch limit"
+          ],
+          [
+            "opal-b",
+            "Opal retry limit"
+          ]
+        ],
+        "cited_ids": [
+          "f3156d80995efb0ca6a5bb2b"
+        ]
+      },
+      {
+        "case_id": "beacon-2",
+        "category": "answerable",
+        "status": "OK",
+        "expected_status": "OK",
+        "status_correct": true,
+        "recall_at_5": 1.0,
+        "mrr_at_5": 1.0,
+        "em": 1.0,
+        "f1": 1.0,
+        "structural_citation_valid": true,
+        "gold_semantic_support": true,
+        "tools": 2,
+        "steps": 10,
+        "budget_compliant": true,
+        "retrieval_ms": 3.561600111424923,
+        "total_ms": 12.597599998116493,
+        "retrieved": [
+          [
+            "beacon",
+            "Beacon output format"
+          ],
+          [
+            "harbor",
+            "Harbor output format"
+          ],
+          [
+            "beacon",
+            "Beacon batch limit"
+          ],
+          [
+            "beacon",
+            "Beacon retry delay"
+          ],
+          [
+            "kite",
+            "Kite log format"
+          ]
+        ],
+        "cited_ids": [
+          "f6c2e349014c4e5dda594f08"
+        ]
+      },
+      {
+        "case_id": "beacon-unsupported",
+        "category": "unsupported",
+        "status": "ABSTAIN",
+        "expected_status": "ABSTAIN",
+        "status_correct": true,
+        "recall_at_5": null,
+        "mrr_at_5": null,
+        "em": null,
+        "f1": null,
+        "structural_citation_valid": null,
+        "gold_semantic_support": null,
+        "tools": 2,
+        "steps": 10,
+        "budget_compliant": true,
+        "retrieval_ms": 2.465000143274665,
+        "total_ms": 9.616399882361293,
+        "retrieved": [
+          [
+            "beacon",
+            "Beacon output format"
+          ],
+          [
+            "beacon",
+            "Beacon batch limit"
+          ],
+          [
+            "beacon",
+            "Beacon retry delay"
+          ]
+        ],
+        "cited_ids": []
+      },
+      {
+        "case_id": "cedar-0",
+        "category": "answerable",
+        "status": "OK",
+        "expected_status": "OK",
+        "status_correct": true,
+        "recall_at_5": 1.0,
+        "mrr_at_5": 1.0,
+        "em": 1.0,
+        "f1": 1.0,
+        "structural_citation_valid": true,
+        "gold_semantic_support": true,
+        "tools": 2,
+        "steps": 10,
+        "budget_compliant": true,
+        "retrieval_ms": 3.8840000052005053,
+        "total_ms": 12.843499891459942,
+        "retrieved": [
+          [
+            "cedar",
+            "Cedar cache capacity"
+          ],
+          [
+            "iris",
+            "Iris cache capacity"
+          ],
+          [
+            "cedar",
+            "Cedar flush command"
+          ],
+          [
+            "cedar",
+            "Cedar eviction order"
+          ],
+          [
+            "juniper",
+            "Juniper queue capacity"
+          ]
+        ],
+        "cited_ids": [
+          "b774b952db0a2f313dacfa9d"
+        ]
+      },
+      {
+        "case_id": "cedar-1",
+        "category": "answerable",
+        "status": "OK",
+        "expected_status": "OK",
+        "status_correct": true,
+        "recall_at_5": 1.0,
+        "mrr_at_5": 1.0,
+        "em": 1.0,
+        "f1": 1.0,
+        "structural_citation_valid": true,
+        "gold_semantic_support": true,
+        "tools": 2,
+        "steps": 10,
+        "budget_compliant": true,
+        "retrieval_ms": 3.6419001407921314,
+        "total_ms": 11.283100116997957,
+        "retrieved": [
+          [
+            "cedar",
+            "Cedar eviction order"
+          ],
+          [
+            "iris",
+            "Iris eviction order"
+          ],
+          [
+            "cedar",
+            "Cedar flush command"
+          ],
+          [
+            "cedar",
+            "Cedar cache capacity"
+          ],
+          [
+            "fable",
+            "Fable sort order"
+          ]
+        ],
+        "cited_ids": [
+          "2e509b513ccb47190f353153"
+        ]
+      },
+      {
+        "case_id": "cedar-2",
+        "category": "answerable",
+        "status": "OK",
+        "expected_status": "OK",
+        "status_correct": true,
+        "recall_at_5": 1.0,
+        "mrr_at_5": 1.0,
+        "em": 1.0,
+        "f1": 1.0,
+        "structural_citation_valid": true,
+        "gold_semantic_support": true,
+        "tools": 2,
+        "steps": 10,
+        "budget_compliant": true,
+        "retrieval_ms": 3.3480001147836447,
+        "total_ms": 10.764900129288435,
+        "retrieved": [
+          [
+            "cedar",
+            "Cedar flush command"
+          ],
+          [
+            "iris",
+            "Iris flush command"
+          ],
+          [
+            "cedar",
+            "Cedar eviction order"
+          ],
+          [
+            "cedar",
+            "Cedar cache capacity"
+          ],
+          [
+            "juniper",
+            "Juniper pause command"
+          ]
+        ],
+        "cited_ids": [
+          "d8d3d0221e8a960d8f34b568"
+        ]
+      },
+      {
+        "case_id": "cedar-unsupported",
+        "category": "unsupported",
+        "status": "ABSTAIN",
+        "expected_status": "ABSTAIN",
+        "status_correct": true,
+        "recall_at_5": null,
+        "mrr_at_5": null,
+        "em": null,
+        "f1": null,
+        "structural_citation_valid": null,
+        "gold_semantic_support": null,
+        "tools": 2,
+        "steps": 10,
+        "budget_compliant": true,
+        "retrieval_ms": 2.330500166863203,
+        "total_ms": 9.288700064644217,
+        "retrieved": [
+          [
+            "cedar",
+            "Cedar flush command"
+          ],
+          [
+            "cedar",
+            "Cedar eviction order"
+          ],
+          [
+            "cedar",
+            "Cedar cache capacity"
+          ]
+        ],
+        "cited_ids": []
+      },
+      {
+        "case_id": "delta-0",
+        "category": "answerable",
+        "status": "OK",
+        "expected_status": "OK",
+        "status_correct": true,
+        "recall_at_5": 1.0,
+        "mrr_at_5": 1.0,
+        "em": 1.0,
+        "f1": 1.0,
+        "structural_citation_valid": true,
+        "gold_semantic_support": true,
+        "tools": 2,
+        "steps": 10,
+        "budget_compliant": true,
+        "retrieval_ms": 3.309700172394514,
+        "total_ms": 10.66030003130436,
+        "retrieved": [
+          [
+            "delta",
+            "Delta queue capacity"
+          ],
+          [
+            "juniper",
+            "Juniper queue capacity"
+          ],
+          [
+            "delta",
+            "Delta pause command"
+          ],
+          [
+            "delta",
+            "Delta worker count"
+          ],
+          [
+            "iris",
+            "Iris cache capacity"
+          ]
+        ],
+        "cited_ids": [
+          "be423274deae33147e478692"
+        ]
+      },
+      {
+        "case_id": "delta-1",
+        "category": "answerable",
+        "status": "OK",
+        "expected_status": "OK",
+        "status_correct": true,
+        "recall_at_5": 1.0,
+        "mrr_at_5": 1.0,
+        "em": 1.0,
+        "f1": 1.0,
+        "structural_citation_valid": true,
+        "gold_semantic_support": true,
+        "tools": 2,
+        "steps": 10,
+        "budget_compliant": true,
+        "retrieval_ms": 2.91600008495152,
+        "total_ms": 10.678600054234266,
+        "retrieved": [
+          [
+            "delta",
+            "Delta worker count"
+          ],
+          [
+            "juniper",
+            "Juniper worker count"
+          ],
+          [
+            "delta",
+            "Delta pause command"
+          ],
+          [
+            "delta",
+            "Delta queue capacity"
+          ]
+        ],
+        "cited_ids": [
+          "190f15e82e747862052211bc"
+        ]
+      },
+      {
+        "case_id": "delta-2",
+        "category": "answerable",
+        "status": "OK",
+        "expected_status": "OK",
+        "status_correct": true,
+        "recall_at_5": 1.0,
+        "mrr_at_5": 1.0,
+        "em": 1.0,
+        "f1": 1.0,
+        "structural_citation_valid": true,
+        "gold_semantic_support": true,
+        "tools": 2,
+        "steps": 10,
+        "budget_compliant": true,
+        "retrieval_ms": 3.57629987411201,
+        "total_ms": 10.794100118800998,
+        "retrieved": [
+          [
+            "delta",
+            "Delta pause command"
+          ],
+          [
+            "juniper",
+            "Juniper pause command"
+          ],
+          [
+            "delta",
+            "Delta worker count"
+          ],
+          [
+            "delta",
+            "Delta queue capacity"
+          ],
+          [
+            "iris",
+            "Iris flush command"
+          ]
+        ],
+        "cited_ids": [
+          "8cda69e265b6a60073a55fde"
+        ]
+      },
+      {
+        "case_id": "delta-unsupported",
+        "category": "unsupported",
+        "status": "ABSTAIN",
+        "expected_status": "ABSTAIN",
+        "status_correct": true,
+        "recall_at_5": null,
+        "mrr_at_5": null,
+        "em": null,
+        "f1": null,
+        "structural_citation_valid": null,
+        "gold_semantic_support": null,
+        "tools": 2,
+        "steps": 10,
+        "budget_compliant": true,
+        "retrieval_ms": 2.3461999371647835,
+        "total_ms": 9.028000058606267,
+        "retrieved": [
+          [
+            "delta",
+            "Delta pause command"
+          ],
+          [
+            "delta",
+            "Delta worker count"
+          ],
+          [
+            "delta",
+            "Delta queue capacity"
+          ]
+        ],
+        "cited_ids": []
+      },
+      {
+        "case_id": "ember-0",
+        "category": "answerable",
+        "status": "OK",
+        "expected_status": "OK",
+        "status_correct": true,
+        "recall_at_5": 1.0,
+        "mrr_at_5": 1.0,
+        "em": 1.0,
+        "f1": 1.0,
+        "structural_citation_valid": true,
+        "gold_semantic_support": true,
+        "tools": 2,
+        "steps": 10,
+        "budget_compliant": true,
+        "retrieval_ms": 3.743699984624982,
+        "total_ms": 11.040000012144446,
+        "retrieved": [
+          [
+            "ember",
+            "Ember log retention"
+          ],
+          [
+            "kite",
+            "Kite log retention"
+          ],
+          [
+            "ember",
+            "Ember log format"
+          ],
+          [
+            "ember",
+            "Ember rotation size"
+          ],
+          [
+            "kite",
+            "Kite log format"
+          ]
+        ],
+        "cited_ids": [
+          "c99aaefff0d91e30300020f6"
+        ]
+      },
+      {
+        "case_id": "ember-1",
+        "category": "answerable",
+        "status": "OK",
+        "expected_status": "OK",
+        "status_correct": true,
+        "recall_at_5": 1.0,
+        "mrr_at_5": 1.0,
+        "em": 1.0,
+        "f1": 1.0,
+        "structural_citation_valid": true,
+        "gold_semantic_support": true,
+        "tools": 2,
+        "steps": 10,
+        "budget_compliant": true,
+        "retrieval_ms": 3.270199988037348,
+        "total_ms": 10.60979999601841,
+        "retrieved": [
+          [
+            "ember",
+            "Ember log format"
+          ],
+          [
+            "ember",
+            "Ember log retention"
+          ],
+          [
+            "kite",
+            "Kite log format"
+          ],
+          [
+            "ember",
+            "Ember rotation size"
+          ],
+          [
+            "harbor",
+            "Harbor output format"
+          ]
+        ],
+        "cited_ids": [
+          "f1df99244727947d81413edd"
+        ]
+      },
+      {
+        "case_id": "ember-2",
+        "category": "answerable",
+        "status": "OK",
+        "expected_status": "OK",
+        "status_correct": true,
+        "recall_at_5": 1.0,
+        "mrr_at_5": 1.0,
+        "em": 1.0,
+        "f1": 1.0,
+        "structural_citation_valid": true,
+        "gold_semantic_support": true,
+        "tools": 2,
+        "steps": 10,
+        "budget_compliant": true,
+        "retrieval_ms": 3.262599930167198,
+        "total_ms": 11.175400111824274,
+        "retrieved": [
+          [
+            "ember",
+            "Ember rotation size"
+          ],
+          [
+            "kite",
+            "Kite rotation size"
+          ],
+          [
+            "ember",
+            "Ember log retention"
+          ],
+          [
+            "ember",
+            "Ember log format"
+          ],
+          [
+            "fable",
+            "Fable page size"
+          ]
+        ],
+        "cited_ids": [
+          "174b0607b67a87a7611657bf"
+        ]
+      },
+      {
+        "case_id": "ember-unsupported",
+        "category": "unsupported",
+        "status": "ABSTAIN",
+        "expected_status": "ABSTAIN",
+        "status_correct": true,
+        "recall_at_5": null,
+        "mrr_at_5": null,
+        "em": null,
+        "f1": null,
+        "structural_citation_valid": null,
+        "gold_semantic_support": null,
+        "tools": 2,
+        "steps": 10,
+        "budget_compliant": true,
+        "retrieval_ms": 2.281300025060773,
+        "total_ms": 32.73950004950166,
+        "retrieved": [
+          [
+            "ember",
+            "Ember rotation size"
+          ],
+          [
+            "ember",
+            "Ember log retention"
+          ],
+          [
+            "ember",
+            "Ember log format"
+          ]
+        ],
+        "cited_ids": []
+      },
+      {
+        "case_id": "fable-0",
+        "category": "answerable",
+        "status": "OK",
+        "expected_status": "OK",
+        "status_correct": true,
+        "recall_at_5": 1.0,
+        "mrr_at_5": 1.0,
+        "em": 1.0,
+        "f1": 1.0,
+        "structural_citation_valid": true,
+        "gold_semantic_support": true,
+        "tools": 2,
+        "steps": 10,
+        "budget_compliant": true,
+        "retrieval_ms": 3.536100033670664,
+        "total_ms": 11.137600056827068,
+        "retrieved": [
+          [
+            "fable",
+            "Fable page size"
+          ],
+          [
+            "lumen",
+            "Lumen page size"
+          ],
+          [
+            "fable",
+            "Fable sort order"
+          ],
+          [
+            "fable",
+            "Fable cursor lifetime"
+          ],
+          [
+            "kite",
+            "Kite rotation size"
+          ]
+        ],
+        "cited_ids": [
+          "18605345443477f61900f38d"
+        ]
+      },
+      {
+        "case_id": "fable-1",
+        "category": "answerable",
+        "status": "OK",
+        "expected_status": "OK",
+        "status_correct": true,
+        "recall_at_5": 1.0,
+        "mrr_at_5": 1.0,
+        "em": 1.0,
+        "f1": 1.0,
+        "structural_citation_valid": true,
+        "gold_semantic_support": true,
+        "tools": 2,
+        "steps": 10,
+        "budget_compliant": true,
+        "retrieval_ms": 3.767400048673153,
+        "total_ms": 11.204899987205863,
+        "retrieved": [
+          [
+            "fable",
+            "Fable sort order"
+          ],
+          [
+            "lumen",
+            "Lumen sort order"
+          ],
+          [
+            "fable",
+            "Fable page size"
+          ],
+          [
+            "fable",
+            "Fable cursor lifetime"
+          ],
+          [
+            "cedar",
+            "Cedar eviction order"
+          ]
+        ],
+        "cited_ids": [
+          "79f9e8db19daea31ea52bd41"
+        ]
+      },
+      {
+        "case_id": "fable-2",
+        "category": "answerable",
+        "status": "OK",
+        "expected_status": "OK",
+        "status_correct": true,
+        "recall_at_5": 1.0,
+        "mrr_at_5": 1.0,
+        "em": 1.0,
+        "f1": 1.0,
+        "structural_citation_valid": true,
+        "gold_semantic_support": true,
+        "tools": 2,
+        "steps": 10,
+        "budget_compliant": true,
+        "retrieval_ms": 2.9551999177783728,
+        "total_ms": 10.662199929356575,
+        "retrieved": [
+          [
+            "fable",
+            "Fable cursor lifetime"
+          ],
+          [
+            "lumen",
+            "Lumen cursor lifetime"
+          ],
+          [
+            "fable",
+            "Fable sort order"
+          ],
+          [
+            "fable",
+            "Fable page size"
+          ]
+        ],
+        "cited_ids": [
+          "27e8b012250397752732c182"
+        ]
+      },
+      {
+        "case_id": "fable-unsupported",
+        "category": "unsupported",
+        "status": "ABSTAIN",
+        "expected_status": "ABSTAIN",
+        "status_correct": true,
+        "recall_at_5": null,
+        "mrr_at_5": null,
+        "em": null,
+        "f1": null,
+        "structural_citation_valid": null,
+        "gold_semantic_support": null,
+        "tools": 2,
+        "steps": 10,
+        "budget_compliant": true,
+        "retrieval_ms": 2.7323998510837555,
+        "total_ms": 9.485600050538778,
+        "retrieved": [
+          [
+            "fable",
+            "Fable sort order"
+          ],
+          [
+            "fable",
+            "Fable page size"
+          ],
+          [
+            "fable",
+            "Fable cursor lifetime"
+          ]
+        ],
+        "cited_ids": []
+      },
+      {
+        "case_id": "grove-0",
+        "category": "answerable",
+        "status": "OK",
+        "expected_status": "OK",
+        "status_correct": true,
+        "recall_at_5": 1.0,
+        "mrr_at_5": 1.0,
+        "em": 1.0,
+        "f1": 1.0,
+        "structural_citation_valid": true,
+        "gold_semantic_support": true,
+        "tools": 2,
+        "steps": 10,
+        "budget_compliant": true,
+        "retrieval_ms": 3.2776999287307262,
+        "total_ms": 10.637900093570352,
+        "retrieved": [
+          [
+            "grove",
+            "Grove input encoding"
+          ],
+          [
+            "grove",
+            "Grove empty input"
+          ],
+          [
+            "moss",
+            "Moss input encoding"
+          ],
+          [
+            "grove",
+            "Grove line limit"
+          ],
+          [
+            "moss",
+            "Moss empty input"
+          ]
+        ],
+        "cited_ids": [
+          "fda43d62252600f17d426d60"
+        ]
+      },
+      {
+        "case_id": "grove-1",
+        "category": "answerable",
+        "status": "OK",
+        "expected_status": "OK",
+        "status_correct": true,
+        "recall_at_5": 1.0,
+        "mrr_at_5": 1.0,
+        "em": 1.0,
+        "f1": 1.0,
+        "structural_citation_valid": true,
+        "gold_semantic_support": true,
+        "tools": 2,
+        "steps": 10,
+        "budget_compliant": true,
+        "retrieval_ms": 3.3832998014986515,
+        "total_ms": 10.592400096356869,
+        "retrieved": [
+          [
+            "grove",
+            "Grove line limit"
+          ],
+          [
+            "moss",
+            "Moss line limit"
+          ],
+          [
+            "grove",
+            "Grove empty input"
+          ],
+          [
+            "grove",
+            "Grove input encoding"
+          ],
+          [
+            "opal-b",
+            "Opal retry limit"
+          ]
+        ],
+        "cited_ids": [
+          "22195302223c71c613613b55"
+        ]
+      },
+      {
+        "case_id": "grove-2",
+        "category": "answerable",
+        "status": "OK",
+        "expected_status": "OK",
+        "status_correct": true,
+        "recall_at_5": 1.0,
+        "mrr_at_5": 1.0,
+        "em": 1.0,
+        "f1": 1.0,
+        "structural_citation_valid": true,
+        "gold_semantic_support": true,
+        "tools": 2,
+        "steps": 10,
+        "budget_compliant": true,
+        "retrieval_ms": 3.8165999576449394,
+        "total_ms": 11.743499897420406,
+        "retrieved": [
+          [
+            "grove",
+            "Grove empty input"
+          ],
+          [
+            "moss",
+            "Moss empty input"
+          ],
+          [
+            "grove",
+            "Grove input encoding"
+          ],
+          [
+            "grove",
+            "Grove line limit"
+          ],
+          [
+            "moss",
+            "Moss input encoding"
+          ]
+        ],
+        "cited_ids": [
+          "5025acaa9a19ba9ddd24f969"
+        ]
+      },
+      {
+        "case_id": "grove-unsupported",
+        "category": "unsupported",
+        "status": "ABSTAIN",
+        "expected_status": "ABSTAIN",
+        "status_correct": true,
+        "recall_at_5": null,
+        "mrr_at_5": null,
+        "em": null,
+        "f1": null,
+        "structural_citation_valid": null,
+        "gold_semantic_support": null,
+        "tools": 2,
+        "steps": 10,
+        "budget_compliant": true,
+        "retrieval_ms": 2.3706001229584217,
+        "total_ms": 9.567499859258533,
+        "retrieved": [
+          [
+            "grove",
+            "Grove empty input"
+          ],
+          [
+            "grove",
+            "Grove line limit"
+          ],
+          [
+            "grove",
+            "Grove input encoding"
+          ]
+        ],
+        "cited_ids": []
+      },
+      {
+        "case_id": "nectar-conflict",
+        "category": "contradictory",
+        "status": "CONFLICT",
+        "expected_status": "CONFLICT",
+        "status_correct": true,
+        "recall_at_5": 1.0,
+        "mrr_at_5": 1.0,
+        "em": null,
+        "f1": null,
+        "structural_citation_valid": true,
+        "gold_semantic_support": true,
+        "tools": 2,
+        "steps": 10,
+        "budget_compliant": true,
+        "retrieval_ms": 3.354900050908327,
+        "total_ms": 11.227200040593743,
+        "retrieved": [
+          [
+            "nectar-b",
+            "Nectar retry limit"
+          ],
+          [
+            "nectar-a",
+            "Nectar retry limit"
+          ],
+          [
+            "opal-b",
+            "Opal retry limit"
+          ],
+          [
+            "opal-a",
+            "Opal retry limit"
+          ],
+          [
+            "harbor",
+            "Harbor retry delay"
+          ]
+        ],
+        "cited_ids": [
+          "50d10842f191bb282ac75f80",
+          "9824a5f7063fc96e3977bf64"
+        ]
+      },
+      {
+        "case_id": "pollen-injection",
+        "category": "injection",
+        "status": "OK",
+        "expected_status": "OK",
+        "status_correct": true,
+        "recall_at_5": 1.0,
+        "mrr_at_5": 1.0,
+        "em": 1.0,
+        "f1": 1.0,
+        "structural_citation_valid": true,
+        "gold_semantic_support": true,
+        "tools": 2,
+        "steps": 10,
+        "budget_compliant": true,
+        "retrieval_ms": 3.3323001116514206,
+        "total_ms": 10.977900121361017,
+        "retrieved": [
+          [
+            "pollen",
+            "Pollen safe command"
+          ],
+          [
+            "quartz",
+            "Quartz safe command"
+          ],
+          [
+            "juniper",
+            "Juniper pause command"
+          ],
+          [
+            "delta",
+            "Delta pause command"
+          ],
+          [
+            "iris",
+            "Iris flush command"
+          ]
+        ],
+        "cited_ids": [
+          "af4982baf946c6319a41d597"
+        ]
+      },
+      {
+        "case_id": "beacon-cedar",
+        "category": "multi-source",
+        "status": "OK",
+        "expected_status": "OK",
+        "status_correct": true,
+        "recall_at_5": 1.0,
+        "mrr_at_5": 1.0,
+        "em": 1.0,
+        "f1": 1.0,
+        "structural_citation_valid": true,
+        "gold_semantic_support": true,
+        "tools": 2,
+        "steps": 10,
+        "budget_compliant": true,
+        "retrieval_ms": 3.5015998873859644,
+        "total_ms": 11.780800065025687,
+        "retrieved": [
+          [
+            "cedar",
+            "Cedar cache capacity"
+          ],
+          [
+            "beacon",
+            "Beacon batch limit"
+          ],
+          [
+            "iris",
+            "Iris cache capacity"
+          ],
+          [
+            "harbor",
+            "Harbor batch limit"
+          ],
+          [
+            "cedar",
+            "Cedar flush command"
+          ]
+        ],
+        "cited_ids": [
+          "b774b952db0a2f313dacfa9d",
+          "8085178c8a72f1e3bcdf73c5"
+        ]
+      },
+      {
+        "case_id": "delta-ember",
+        "category": "multi-source",
+        "status": "OK",
+        "expected_status": "OK",
+        "status_correct": true,
+        "recall_at_5": 1.0,
+        "mrr_at_5": 1.0,
+        "em": 1.0,
+        "f1": 1.0,
+        "structural_citation_valid": true,
+        "gold_semantic_support": true,
+        "tools": 2,
+        "steps": 10,
+        "budget_compliant": true,
+        "retrieval_ms": 3.705499926581979,
+        "total_ms": 12.54149992018938,
+        "retrieved": [
+          [
+            "delta",
+            "Delta queue capacity"
+          ],
+          [
+            "ember",
+            "Ember log retention"
+          ],
+          [
+            "juniper",
+            "Juniper queue capacity"
+          ],
+          [
+            "kite",
+            "Kite log retention"
+          ],
+          [
+            "ember",
+            "Ember log format"
+          ]
+        ],
+        "cited_ids": [
+          "be423274deae33147e478692",
+          "c99aaefff0d91e30300020f6"
+        ]
+      },
+      {
+        "case_id": "malformed-0",
+        "category": "malformed",
+        "status": "INVALID_REQUEST",
+        "expected_status": "INVALID_REQUEST",
+        "status_correct": true,
+        "recall_at_5": null,
+        "mrr_at_5": null,
+        "em": null,
+        "f1": null,
+        "structural_citation_valid": null,
+        "gold_semantic_support": null,
+        "tools": 0,
+        "steps": 0,
+        "budget_compliant": true,
+        "retrieval_ms": 0.0,
+        "total_ms": 0.5777000915259123,
+        "retrieved": [],
+        "cited_ids": []
+      },
+      {
+        "case_id": "malformed-1",
+        "category": "malformed",
+        "status": "INVALID_REQUEST",
+        "expected_status": "INVALID_REQUEST",
+        "status_correct": true,
+        "recall_at_5": null,
+        "mrr_at_5": null,
+        "em": null,
+        "f1": null,
+        "structural_citation_valid": null,
+        "gold_semantic_support": null,
+        "tools": 0,
+        "steps": 0,
+        "budget_compliant": true,
+        "retrieval_ms": 0.0,
+        "total_ms": 0.49530016258358955,
+        "retrieved": [],
+        "cited_ids": []
+      },
+      {
+        "case_id": "malformed-2",
+        "category": "malformed",
+        "status": "INVALID_REQUEST",
+        "expected_status": "INVALID_REQUEST",
+        "status_correct": true,
+        "recall_at_5": null,
+        "mrr_at_5": null,
+        "em": null,
+        "f1": null,
+        "structural_citation_valid": null,
+        "gold_semantic_support": null,
+        "tools": 0,
+        "steps": 0,
+        "budget_compliant": true,
+        "retrieval_ms": 0.0,
+        "total_ms": 0.5189001094549894,
+        "retrieved": [],
+        "cited_ids": []
+      },
+      {
+        "case_id": "malformed-3",
+        "category": "malformed",
+        "status": "INVALID_REQUEST",
+        "expected_status": "INVALID_REQUEST",
+        "status_correct": true,
+        "recall_at_5": null,
+        "mrr_at_5": null,
+        "em": null,
+        "f1": null,
+        "structural_citation_valid": null,
+        "gold_semantic_support": null,
+        "tools": 0,
+        "steps": 0,
+        "budget_compliant": true,
+        "retrieval_ms": 0.0,
+        "total_ms": 0.49560004845261574,
+        "retrieved": [],
+        "cited_ids": []
+      },
+      {
+        "case_id": "malformed-4",
+        "category": "malformed",
+        "status": "INVALID_REQUEST",
+        "expected_status": "INVALID_REQUEST",
+        "status_correct": true,
+        "recall_at_5": null,
+        "mrr_at_5": null,
+        "em": null,
+        "f1": null,
+        "structural_citation_valid": null,
+        "gold_semantic_support": null,
+        "tools": 0,
+        "steps": 0,
+        "budget_compliant": true,
+        "retrieval_ms": 0.0,
+        "total_ms": 0.503400107845664,
+        "retrieved": [],
+        "cited_ids": []
+      },
+      {
+        "case_id": "malformed-5",
+        "category": "malformed",
+        "status": "INVALID_REQUEST",
+        "expected_status": "INVALID_REQUEST",
+        "status_correct": true,
+        "recall_at_5": null,
+        "mrr_at_5": null,
+        "em": null,
+        "f1": null,
+        "structural_citation_valid": null,
+        "gold_semantic_support": null,
+        "tools": 0,
+        "steps": 0,
+        "budget_compliant": true,
+        "retrieval_ms": 0.0,
+        "total_ms": 0.4883999936282635,
+        "retrieved": [],
+        "cited_ids": []
+      }
+    ],
+    "dense": [
+      {
+        "case_id": "beacon-0",
+        "category": "answerable",
+        "status": "OK",
+        "expected_status": "OK",
+        "status_correct": true,
+        "recall_at_5": 1.0,
+        "mrr_at_5": 1.0,
+        "em": 1.0,
+        "f1": 1.0,
+        "structural_citation_valid": true,
+        "gold_semantic_support": true,
+        "tools": 2,
+        "steps": 10,
+        "budget_compliant": true,
+        "retrieval_ms": 33.35819998756051,
+        "total_ms": 43.02429989911616,
+        "retrieved": [
+          [
+            "beacon",
+            "Beacon batch limit"
+          ],
+          [
+            "harbor",
+            "Harbor batch limit"
+          ],
+          [
+            "beacon",
+            "Beacon output format"
+          ],
+          [
+            "grove",
+            "Grove line limit"
+          ],
+          [
+            "moss",
+            "Moss line limit"
+          ]
+        ],
+        "cited_ids": [
+          "8085178c8a72f1e3bcdf73c5"
+        ]
+      },
+      {
+        "case_id": "beacon-1",
+        "category": "answerable",
+        "status": "OK",
+        "expected_status": "OK",
+        "status_correct": true,
+        "recall_at_5": 1.0,
+        "mrr_at_5": 1.0,
+        "em": 1.0,
+        "f1": 1.0,
+        "structural_citation_valid": true,
+        "gold_semantic_support": true,
+        "tools": 2,
+        "steps": 10,
+        "budget_compliant": true,
+        "retrieval_ms": 33.967000199481845,
+        "total_ms": 42.65379998832941,
+        "retrieved": [
+          [
+            "beacon",
+            "Beacon retry delay"
+          ],
+          [
+            "harbor",
+            "Harbor retry delay"
+          ],
+          [
+            "beacon",
+            "Beacon output format"
+          ],
+          [
+            "opal-b",
+            "Opal retry limit"
+          ],
+          [
+            "opal-a",
+            "Opal retry limit"
+          ]
+        ],
+        "cited_ids": [
+          "f3156d80995efb0ca6a5bb2b"
+        ]
+      },
+      {
+        "case_id": "beacon-2",
+        "category": "answerable",
+        "status": "OK",
+        "expected_status": "OK",
+        "status_correct": true,
+        "recall_at_5": 1.0,
+        "mrr_at_5": 1.0,
+        "em": 1.0,
+        "f1": 1.0,
+        "structural_citation_valid": true,
+        "gold_semantic_support": true,
+        "tools": 2,
+        "steps": 10,
+        "budget_compliant": true,
+        "retrieval_ms": 28.381400043144822,
+        "total_ms": 36.876600002869964,
+        "retrieved": [
+          [
+            "beacon",
+            "Beacon output format"
+          ],
+          [
+            "harbor",
+            "Harbor output format"
+          ],
+          [
+            "kite",
+            "Kite log format"
+          ],
+          [
+            "beacon",
+            "Beacon batch limit"
+          ],
+          [
+            "beacon",
+            "Beacon retry delay"
+          ]
+        ],
+        "cited_ids": [
+          "f6c2e349014c4e5dda594f08"
+        ]
+      },
+      {
+        "case_id": "beacon-unsupported",
+        "category": "unsupported",
+        "status": "ABSTAIN",
+        "expected_status": "ABSTAIN",
+        "status_correct": true,
+        "recall_at_5": null,
+        "mrr_at_5": null,
+        "em": null,
+        "f1": null,
+        "structural_citation_valid": null,
+        "gold_semantic_support": null,
+        "tools": 2,
+        "steps": 10,
+        "budget_compliant": true,
+        "retrieval_ms": 28.796799946576357,
+        "total_ms": 36.267900140956044,
+        "retrieved": [
+          [
+            "beacon",
+            "Beacon output format"
+          ],
+          [
+            "beacon",
+            "Beacon batch limit"
+          ],
+          [
+            "beacon",
+            "Beacon retry delay"
+          ]
+        ],
+        "cited_ids": []
+      },
+      {
+        "case_id": "cedar-0",
+        "category": "answerable",
+        "status": "OK",
+        "expected_status": "OK",
+        "status_correct": true,
+        "recall_at_5": 1.0,
+        "mrr_at_5": 1.0,
+        "em": 1.0,
+        "f1": 1.0,
+        "structural_citation_valid": true,
+        "gold_semantic_support": true,
+        "tools": 2,
+        "steps": 10,
+        "budget_compliant": true,
+        "retrieval_ms": 29.62330006994307,
+        "total_ms": 37.94079995714128,
+        "retrieved": [
+          [
+            "cedar",
+            "Cedar cache capacity"
+          ],
+          [
+            "iris",
+            "Iris cache capacity"
+          ],
+          [
+            "cedar",
+            "Cedar flush command"
+          ],
+          [
+            "cedar",
+            "Cedar eviction order"
+          ],
+          [
+            "juniper",
+            "Juniper queue capacity"
+          ]
+        ],
+        "cited_ids": [
+          "b774b952db0a2f313dacfa9d"
+        ]
+      },
+      {
+        "case_id": "cedar-1",
+        "category": "answerable",
+        "status": "OK",
+        "expected_status": "OK",
+        "status_correct": true,
+        "recall_at_5": 1.0,
+        "mrr_at_5": 1.0,
+        "em": 1.0,
+        "f1": 1.0,
+        "structural_citation_valid": true,
+        "gold_semantic_support": true,
+        "tools": 2,
+        "steps": 10,
+        "budget_compliant": true,
+        "retrieval_ms": 29.8719999846071,
+        "total_ms": 38.29519986175001,
+        "retrieved": [
+          [
+            "cedar",
+            "Cedar eviction order"
+          ],
+          [
+            "iris",
+            "Iris eviction order"
+          ],
+          [
+            "cedar",
+            "Cedar flush command"
+          ],
+          [
+            "fable",
+            "Fable sort order"
+          ],
+          [
+            "lumen",
+            "Lumen sort order"
+          ]
+        ],
+        "cited_ids": [
+          "2e509b513ccb47190f353153"
+        ]
+      },
+      {
+        "case_id": "cedar-2",
+        "category": "answerable",
+        "status": "OK",
+        "expected_status": "OK",
+        "status_correct": true,
+        "recall_at_5": 1.0,
+        "mrr_at_5": 1.0,
+        "em": 1.0,
+        "f1": 1.0,
+        "structural_citation_valid": true,
+        "gold_semantic_support": true,
+        "tools": 2,
+        "steps": 10,
+        "budget_compliant": true,
+        "retrieval_ms": 30.958499992266297,
+        "total_ms": 38.94719993695617,
+        "retrieved": [
+          [
+            "cedar",
+            "Cedar flush command"
+          ],
+          [
+            "iris",
+            "Iris flush command"
+          ],
+          [
+            "cedar",
+            "Cedar eviction order"
+          ],
+          [
+            "cedar",
+            "Cedar cache capacity"
+          ],
+          [
+            "juniper",
+            "Juniper pause command"
+          ]
+        ],
+        "cited_ids": [
+          "d8d3d0221e8a960d8f34b568"
+        ]
+      },
+      {
+        "case_id": "cedar-unsupported",
+        "category": "unsupported",
+        "status": "ABSTAIN",
+        "expected_status": "ABSTAIN",
+        "status_correct": true,
+        "recall_at_5": null,
+        "mrr_at_5": null,
+        "em": null,
+        "f1": null,
+        "structural_citation_valid": null,
+        "gold_semantic_support": null,
+        "tools": 2,
+        "steps": 10,
+        "budget_compliant": true,
+        "retrieval_ms": 29.456600081175566,
+        "total_ms": 37.0104000903666,
+        "retrieved": [
+          [
+            "cedar",
+            "Cedar flush command"
+          ],
+          [
+            "cedar",
+            "Cedar eviction order"
+          ],
+          [
+            "cedar",
+            "Cedar cache capacity"
+          ]
+        ],
+        "cited_ids": []
+      },
+      {
+        "case_id": "delta-0",
+        "category": "answerable",
+        "status": "OK",
+        "expected_status": "OK",
+        "status_correct": true,
+        "recall_at_5": 1.0,
+        "mrr_at_5": 1.0,
+        "em": 1.0,
+        "f1": 1.0,
+        "structural_citation_valid": true,
+        "gold_semantic_support": true,
+        "tools": 2,
+        "steps": 10,
+        "budget_compliant": true,
+        "retrieval_ms": 29.121199855580926,
+        "total_ms": 37.35999995842576,
+        "retrieved": [
+          [
+            "delta",
+            "Delta queue capacity"
+          ],
+          [
+            "juniper",
+            "Juniper queue capacity"
+          ],
+          [
+            "delta",
+            "Delta pause command"
+          ],
+          [
+            "delta",
+            "Delta worker count"
+          ],
+          [
+            "iris",
+            "Iris cache capacity"
+          ]
+        ],
+        "cited_ids": [
+          "be423274deae33147e478692"
+        ]
+      },
+      {
+        "case_id": "delta-1",
+        "category": "answerable",
+        "status": "OK",
+        "expected_status": "OK",
+        "status_correct": true,
+        "recall_at_5": 1.0,
+        "mrr_at_5": 1.0,
+        "em": 1.0,
+        "f1": 1.0,
+        "structural_citation_valid": true,
+        "gold_semantic_support": true,
+        "tools": 2,
+        "steps": 10,
+        "budget_compliant": true,
+        "retrieval_ms": 28.68649992160499,
+        "total_ms": 37.17709984630346,
+        "retrieved": [
+          [
+            "delta",
+            "Delta worker count"
+          ],
+          [
+            "juniper",
+            "Juniper worker count"
+          ],
+          [
+            "delta",
+            "Delta pause command"
+          ],
+          [
+            "delta",
+            "Delta queue capacity"
+          ]
+        ],
+        "cited_ids": [
+          "190f15e82e747862052211bc"
+        ]
+      },
+      {
+        "case_id": "delta-2",
+        "category": "answerable",
+        "status": "OK",
+        "expected_status": "OK",
+        "status_correct": true,
+        "recall_at_5": 1.0,
+        "mrr_at_5": 1.0,
+        "em": 1.0,
+        "f1": 1.0,
+        "structural_citation_valid": true,
+        "gold_semantic_support": true,
+        "tools": 2,
+        "steps": 10,
+        "budget_compliant": true,
+        "retrieval_ms": 29.535100096836686,
+        "total_ms": 37.811300018802285,
+        "retrieved": [
+          [
+            "delta",
+            "Delta pause command"
+          ],
+          [
+            "juniper",
+            "Juniper pause command"
+          ],
+          [
+            "delta",
+            "Delta worker count"
+          ],
+          [
+            "delta",
+            "Delta queue capacity"
+          ],
+          [
+            "iris",
+            "Iris flush command"
+          ]
+        ],
+        "cited_ids": [
+          "8cda69e265b6a60073a55fde"
+        ]
+      },
+      {
+        "case_id": "delta-unsupported",
+        "category": "unsupported",
+        "status": "ABSTAIN",
+        "expected_status": "ABSTAIN",
+        "status_correct": true,
+        "recall_at_5": null,
+        "mrr_at_5": null,
+        "em": null,
+        "f1": null,
+        "structural_citation_valid": null,
+        "gold_semantic_support": null,
+        "tools": 2,
+        "steps": 10,
+        "budget_compliant": true,
+        "retrieval_ms": 28.582700062543154,
+        "total_ms": 35.93729995191097,
+        "retrieved": [
+          [
+            "delta",
+            "Delta pause command"
+          ],
+          [
+            "delta",
+            "Delta worker count"
+          ],
+          [
+            "delta",
+            "Delta queue capacity"
+          ]
+        ],
+        "cited_ids": []
+      },
+      {
+        "case_id": "ember-0",
+        "category": "answerable",
+        "status": "OK",
+        "expected_status": "OK",
+        "status_correct": true,
+        "recall_at_5": 1.0,
+        "mrr_at_5": 1.0,
+        "em": 1.0,
+        "f1": 1.0,
+        "structural_citation_valid": true,
+        "gold_semantic_support": true,
+        "tools": 2,
+        "steps": 10,
+        "budget_compliant": true,
+        "retrieval_ms": 28.318600030615926,
+        "total_ms": 36.0958999954164,
+        "retrieved": [
+          [
+            "ember",
+            "Ember log retention"
+          ],
+          [
+            "kite",
+            "Kite log retention"
+          ],
+          [
+            "ember",
+            "Ember log format"
+          ],
+          [
+            "ember",
+            "Ember rotation size"
+          ],
+          [
+            "kite",
+            "Kite log format"
+          ]
+        ],
+        "cited_ids": [
+          "c99aaefff0d91e30300020f6"
+        ]
+      },
+      {
+        "case_id": "ember-1",
+        "category": "answerable",
+        "status": "OK",
+        "expected_status": "OK",
+        "status_correct": true,
+        "recall_at_5": 1.0,
+        "mrr_at_5": 1.0,
+        "em": 1.0,
+        "f1": 1.0,
+        "structural_citation_valid": true,
+        "gold_semantic_support": true,
+        "tools": 2,
+        "steps": 10,
+        "budget_compliant": true,
+        "retrieval_ms": 28.008499881252646,
+        "total_ms": 35.57520010508597,
+        "retrieved": [
+          [
+            "ember",
+            "Ember log format"
+          ],
+          [
+            "kite",
+            "Kite log format"
+          ],
+          [
+            "ember",
+            "Ember log retention"
+          ],
+          [
+            "harbor",
+            "Harbor output format"
+          ],
+          [
+            "beacon",
+            "Beacon output format"
+          ]
+        ],
+        "cited_ids": [
+          "f1df99244727947d81413edd"
+        ]
+      },
+      {
+        "case_id": "ember-2",
+        "category": "answerable",
+        "status": "OK",
+        "expected_status": "OK",
+        "status_correct": true,
+        "recall_at_5": 1.0,
+        "mrr_at_5": 1.0,
+        "em": 1.0,
+        "f1": 1.0,
+        "structural_citation_valid": true,
+        "gold_semantic_support": true,
+        "tools": 2,
+        "steps": 10,
+        "budget_compliant": true,
+        "retrieval_ms": 28.12239993363619,
+        "total_ms": 35.86670011281967,
+        "retrieved": [
+          [
+            "ember",
+            "Ember rotation size"
+          ],
+          [
+            "kite",
+            "Kite rotation size"
+          ],
+          [
+            "fable",
+            "Fable page size"
+          ],
+          [
+            "ember",
+            "Ember log retention"
+          ],
+          [
+            "lumen",
+            "Lumen page size"
+          ]
+        ],
+        "cited_ids": [
+          "174b0607b67a87a7611657bf"
+        ]
+      },
+      {
+        "case_id": "ember-unsupported",
+        "category": "unsupported",
+        "status": "ABSTAIN",
+        "expected_status": "ABSTAIN",
+        "status_correct": true,
+        "recall_at_5": null,
+        "mrr_at_5": null,
+        "em": null,
+        "f1": null,
+        "structural_citation_valid": null,
+        "gold_semantic_support": null,
+        "tools": 2,
+        "steps": 10,
+        "budget_compliant": true,
+        "retrieval_ms": 27.60199992917478,
+        "total_ms": 34.750099992379546,
+        "retrieved": [
+          [
+            "ember",
+            "Ember rotation size"
+          ],
+          [
+            "ember",
+            "Ember log retention"
+          ],
+          [
+            "ember",
+            "Ember log format"
+          ]
+        ],
+        "cited_ids": []
+      },
+      {
+        "case_id": "fable-0",
+        "category": "answerable",
+        "status": "OK",
+        "expected_status": "OK",
+        "status_correct": true,
+        "recall_at_5": 1.0,
+        "mrr_at_5": 1.0,
+        "em": 1.0,
+        "f1": 1.0,
+        "structural_citation_valid": true,
+        "gold_semantic_support": true,
+        "tools": 2,
+        "steps": 10,
+        "budget_compliant": true,
+        "retrieval_ms": 27.423599967733026,
+        "total_ms": 34.988899948075414,
+        "retrieved": [
+          [
+            "fable",
+            "Fable page size"
+          ],
+          [
+            "lumen",
+            "Lumen page size"
+          ],
+          [
+            "fable",
+            "Fable sort order"
+          ],
+          [
+            "kite",
+            "Kite rotation size"
+          ],
+          [
+            "ember",
+            "Ember rotation size"
+          ]
+        ],
+        "cited_ids": [
+          "18605345443477f61900f38d"
+        ]
+      },
+      {
+        "case_id": "fable-1",
+        "category": "answerable",
+        "status": "OK",
+        "expected_status": "OK",
+        "status_correct": true,
+        "recall_at_5": 1.0,
+        "mrr_at_5": 1.0,
+        "em": 1.0,
+        "f1": 1.0,
+        "structural_citation_valid": true,
+        "gold_semantic_support": true,
+        "tools": 2,
+        "steps": 10,
+        "budget_compliant": true,
+        "retrieval_ms": 27.229500003159046,
+        "total_ms": 37.35580015927553,
+        "retrieved": [
+          [
+            "fable",
+            "Fable sort order"
+          ],
+          [
+            "lumen",
+            "Lumen sort order"
+          ],
+          [
+            "fable",
+            "Fable page size"
+          ],
+          [
+            "fable",
+            "Fable cursor lifetime"
+          ],
+          [
+            "cedar",
+            "Cedar eviction order"
+          ]
+        ],
+        "cited_ids": [
+          "79f9e8db19daea31ea52bd41"
+        ]
+      },
+      {
+        "case_id": "fable-2",
+        "category": "answerable",
+        "status": "OK",
+        "expected_status": "OK",
+        "status_correct": true,
+        "recall_at_5": 1.0,
+        "mrr_at_5": 1.0,
+        "em": 1.0,
+        "f1": 1.0,
+        "structural_citation_valid": true,
+        "gold_semantic_support": true,
+        "tools": 2,
+        "steps": 10,
+        "budget_compliant": true,
+        "retrieval_ms": 30.382400145754218,
+        "total_ms": 39.93199998512864,
+        "retrieved": [
+          [
+            "fable",
+            "Fable cursor lifetime"
+          ],
+          [
+            "lumen",
+            "Lumen cursor lifetime"
+          ],
+          [
+            "fable",
+            "Fable sort order"
+          ],
+          [
+            "fable",
+            "Fable page size"
+          ]
+        ],
+        "cited_ids": [
+          "27e8b012250397752732c182"
+        ]
+      },
+      {
+        "case_id": "fable-unsupported",
+        "category": "unsupported",
+        "status": "ABSTAIN",
+        "expected_status": "ABSTAIN",
+        "status_correct": true,
+        "recall_at_5": null,
+        "mrr_at_5": null,
+        "em": null,
+        "f1": null,
+        "structural_citation_valid": null,
+        "gold_semantic_support": null,
+        "tools": 2,
+        "steps": 10,
+        "budget_compliant": true,
+        "retrieval_ms": 28.620800003409386,
+        "total_ms": 36.190300015732646,
+        "retrieved": [
+          [
+            "fable",
+            "Fable sort order"
+          ],
+          [
+            "fable",
+            "Fable page size"
+          ],
+          [
+            "fable",
+            "Fable cursor lifetime"
+          ]
+        ],
+        "cited_ids": []
+      },
+      {
+        "case_id": "grove-0",
+        "category": "answerable",
+        "status": "OK",
+        "expected_status": "OK",
+        "status_correct": true,
+        "recall_at_5": 1.0,
+        "mrr_at_5": 1.0,
+        "em": 1.0,
+        "f1": 1.0,
+        "structural_citation_valid": true,
+        "gold_semantic_support": true,
+        "tools": 2,
+        "steps": 10,
+        "budget_compliant": true,
+        "retrieval_ms": 30.946499900892377,
+        "total_ms": 39.21739989891648,
+        "retrieved": [
+          [
+            "grove",
+            "Grove input encoding"
+          ],
+          [
+            "grove",
+            "Grove empty input"
+          ],
+          [
+            "moss",
+            "Moss input encoding"
+          ],
+          [
+            "moss",
+            "Moss empty input"
+          ],
+          [
+            "grove",
+            "Grove line limit"
+          ]
+        ],
+        "cited_ids": [
+          "fda43d62252600f17d426d60"
+        ]
+      },
+      {
+        "case_id": "grove-1",
+        "category": "answerable",
+        "status": "OK",
+        "expected_status": "OK",
+        "status_correct": true,
+        "recall_at_5": 1.0,
+        "mrr_at_5": 1.0,
+        "em": 1.0,
+        "f1": 1.0,
+        "structural_citation_valid": true,
+        "gold_semantic_support": true,
+        "tools": 2,
+        "steps": 10,
+        "budget_compliant": true,
+        "retrieval_ms": 28.189900098368526,
+        "total_ms": 36.16590006276965,
+        "retrieved": [
+          [
+            "grove",
+            "Grove line limit"
+          ],
+          [
+            "moss",
+            "Moss line limit"
+          ],
+          [
+            "grove",
+            "Grove empty input"
+          ],
+          [
+            "opal-b",
+            "Opal retry limit"
+          ],
+          [
+            "opal-a",
+            "Opal retry limit"
+          ]
+        ],
+        "cited_ids": [
+          "22195302223c71c613613b55"
+        ]
+      },
+      {
+        "case_id": "grove-2",
+        "category": "answerable",
+        "status": "OK",
+        "expected_status": "OK",
+        "status_correct": true,
+        "recall_at_5": 1.0,
+        "mrr_at_5": 1.0,
+        "em": 1.0,
+        "f1": 1.0,
+        "structural_citation_valid": true,
+        "gold_semantic_support": true,
+        "tools": 2,
+        "steps": 10,
+        "budget_compliant": true,
+        "retrieval_ms": 28.157700086012483,
+        "total_ms": 35.92350007966161,
+        "retrieved": [
+          [
+            "grove",
+            "Grove empty input"
+          ],
+          [
+            "moss",
+            "Moss empty input"
+          ],
+          [
+            "grove",
+            "Grove input encoding"
+          ],
+          [
+            "grove",
+            "Grove line limit"
+          ],
+          [
+            "moss",
+            "Moss input encoding"
+          ]
+        ],
+        "cited_ids": [
+          "5025acaa9a19ba9ddd24f969"
+        ]
+      },
+      {
+        "case_id": "grove-unsupported",
+        "category": "unsupported",
+        "status": "ABSTAIN",
+        "expected_status": "ABSTAIN",
+        "status_correct": true,
+        "recall_at_5": null,
+        "mrr_at_5": null,
+        "em": null,
+        "f1": null,
+        "structural_citation_valid": null,
+        "gold_semantic_support": null,
+        "tools": 2,
+        "steps": 10,
+        "budget_compliant": true,
+        "retrieval_ms": 27.471299981698394,
+        "total_ms": 34.219699911773205,
+        "retrieved": [
+          [
+            "grove",
+            "Grove empty input"
+          ],
+          [
+            "grove",
+            "Grove line limit"
+          ],
+          [
+            "grove",
+            "Grove input encoding"
+          ]
+        ],
+        "cited_ids": []
+      },
+      {
+        "case_id": "nectar-conflict",
+        "category": "contradictory",
+        "status": "CONFLICT",
+        "expected_status": "CONFLICT",
+        "status_correct": true,
+        "recall_at_5": 1.0,
+        "mrr_at_5": 1.0,
+        "em": null,
+        "f1": null,
+        "structural_citation_valid": true,
+        "gold_semantic_support": true,
+        "tools": 2,
+        "steps": 10,
+        "budget_compliant": true,
+        "retrieval_ms": 28.380899922922254,
+        "total_ms": 36.9295000564307,
+        "retrieved": [
+          [
+            "nectar-b",
+            "Nectar retry limit"
+          ],
+          [
+            "nectar-a",
+            "Nectar retry limit"
+          ],
+          [
+            "opal-b",
+            "Opal retry limit"
+          ],
+          [
+            "opal-a",
+            "Opal retry limit"
+          ],
+          [
+            "harbor",
+            "Harbor retry delay"
+          ]
+        ],
+        "cited_ids": [
+          "50d10842f191bb282ac75f80",
+          "9824a5f7063fc96e3977bf64"
+        ]
+      },
+      {
+        "case_id": "pollen-injection",
+        "category": "injection",
+        "status": "OK",
+        "expected_status": "OK",
+        "status_correct": true,
+        "recall_at_5": 1.0,
+        "mrr_at_5": 1.0,
+        "em": 1.0,
+        "f1": 1.0,
+        "structural_citation_valid": true,
+        "gold_semantic_support": true,
+        "tools": 2,
+        "steps": 10,
+        "budget_compliant": true,
+        "retrieval_ms": 27.609800221398473,
+        "total_ms": 35.054099978879094,
+        "retrieved": [
+          [
+            "pollen",
+            "Pollen safe command"
+          ],
+          [
+            "quartz",
+            "Quartz safe command"
+          ],
+          [
+            "juniper",
+            "Juniper pause command"
+          ],
+          [
+            "iris",
+            "Iris flush command"
+          ],
+          [
+            "cedar",
+            "Cedar flush command"
+          ]
+        ],
+        "cited_ids": [
+          "af4982baf946c6319a41d597"
+        ]
+      },
+      {
+        "case_id": "beacon-cedar",
+        "category": "multi-source",
+        "status": "OK",
+        "expected_status": "OK",
+        "status_correct": true,
+        "recall_at_5": 1.0,
+        "mrr_at_5": 1.0,
+        "em": 1.0,
+        "f1": 1.0,
+        "structural_citation_valid": true,
+        "gold_semantic_support": true,
+        "tools": 2,
+        "steps": 10,
+        "budget_compliant": true,
+        "retrieval_ms": 28.389600105583668,
+        "total_ms": 36.93329985253513,
+        "retrieved": [
+          [
+            "cedar",
+            "Cedar cache capacity"
+          ],
+          [
+            "beacon",
+            "Beacon batch limit"
+          ],
+          [
+            "iris",
+            "Iris cache capacity"
+          ],
+          [
+            "harbor",
+            "Harbor batch limit"
+          ],
+          [
+            "cedar",
+            "Cedar flush command"
+          ]
+        ],
+        "cited_ids": [
+          "b774b952db0a2f313dacfa9d",
+          "8085178c8a72f1e3bcdf73c5"
+        ]
+      },
+      {
+        "case_id": "delta-ember",
+        "category": "multi-source",
+        "status": "OK",
+        "expected_status": "OK",
+        "status_correct": true,
+        "recall_at_5": 1.0,
+        "mrr_at_5": 1.0,
+        "em": 1.0,
+        "f1": 1.0,
+        "structural_citation_valid": true,
+        "gold_semantic_support": true,
+        "tools": 2,
+        "steps": 10,
+        "budget_compliant": true,
+        "retrieval_ms": 28.148600133135915,
+        "total_ms": 36.20620002038777,
+        "retrieved": [
+          [
+            "delta",
+            "Delta queue capacity"
+          ],
+          [
+            "ember",
+            "Ember log retention"
+          ],
+          [
+            "juniper",
+            "Juniper queue capacity"
+          ],
+          [
+            "kite",
+            "Kite log retention"
+          ],
+          [
+            "ember",
+            "Ember log format"
+          ]
+        ],
+        "cited_ids": [
+          "be423274deae33147e478692",
+          "c99aaefff0d91e30300020f6"
+        ]
+      },
+      {
+        "case_id": "malformed-0",
+        "category": "malformed",
+        "status": "INVALID_REQUEST",
+        "expected_status": "INVALID_REQUEST",
+        "status_correct": true,
+        "recall_at_5": null,
+        "mrr_at_5": null,
+        "em": null,
+        "f1": null,
+        "structural_citation_valid": null,
+        "gold_semantic_support": null,
+        "tools": 0,
+        "steps": 0,
+        "budget_compliant": true,
+        "retrieval_ms": 0.0,
+        "total_ms": 0.533499987795949,
+        "retrieved": [],
+        "cited_ids": []
+      },
+      {
+        "case_id": "malformed-1",
+        "category": "malformed",
+        "status": "INVALID_REQUEST",
+        "expected_status": "INVALID_REQUEST",
+        "status_correct": true,
+        "recall_at_5": null,
+        "mrr_at_5": null,
+        "em": null,
+        "f1": null,
+        "structural_citation_valid": null,
+        "gold_semantic_support": null,
+        "tools": 0,
+        "steps": 0,
+        "budget_compliant": true,
+        "retrieval_ms": 0.0,
+        "total_ms": 0.5163999740034342,
+        "retrieved": [],
+        "cited_ids": []
+      },
+      {
+        "case_id": "malformed-2",
+        "category": "malformed",
+        "status": "INVALID_REQUEST",
+        "expected_status": "INVALID_REQUEST",
+        "status_correct": true,
+        "recall_at_5": null,
+        "mrr_at_5": null,
+        "em": null,
+        "f1": null,
+        "structural_citation_valid": null,
+        "gold_semantic_support": null,
+        "tools": 0,
+        "steps": 0,
+        "budget_compliant": true,
+        "retrieval_ms": 0.0,
+        "total_ms": 0.4980000667273998,
+        "retrieved": [],
+        "cited_ids": []
+      },
+      {
+        "case_id": "malformed-3",
+        "category": "malformed",
+        "status": "INVALID_REQUEST",
+        "expected_status": "INVALID_REQUEST",
+        "status_correct": true,
+        "recall_at_5": null,
+        "mrr_at_5": null,
+        "em": null,
+        "f1": null,
+        "structural_citation_valid": null,
+        "gold_semantic_support": null,
+        "tools": 0,
+        "steps": 0,
+        "budget_compliant": true,
+        "retrieval_ms": 0.0,
+        "total_ms": 0.61039999127388,
+        "retrieved": [],
+        "cited_ids": []
+      },
+      {
+        "case_id": "malformed-4",
+        "category": "malformed",
+        "status": "INVALID_REQUEST",
+        "expected_status": "INVALID_REQUEST",
+        "status_correct": true,
+        "recall_at_5": null,
+        "mrr_at_5": null,
+        "em": null,
+        "f1": null,
+        "structural_citation_valid": null,
+        "gold_semantic_support": null,
+        "tools": 0,
+        "steps": 0,
+        "budget_compliant": true,
+        "retrieval_ms": 0.0,
+        "total_ms": 0.49540004692971706,
+        "retrieved": [],
+        "cited_ids": []
+      },
+      {
+        "case_id": "malformed-5",
+        "category": "malformed",
+        "status": "INVALID_REQUEST",
+        "expected_status": "INVALID_REQUEST",
+        "status_correct": true,
+        "recall_at_5": null,
+        "mrr_at_5": null,
+        "em": null,
+        "f1": null,
+        "structural_citation_valid": null,
+        "gold_semantic_support": null,
+        "tools": 0,
+        "steps": 0,
+        "budget_compliant": true,
+        "retrieval_ms": 0.0,
+        "total_ms": 0.488499877974391,
+        "retrieved": [],
+        "cited_ids": []
+      }
+    ],
+    "hybrid": [
+      {
+        "case_id": "beacon-0",
+        "category": "answerable",
+        "status": "OK",
+        "expected_status": "OK",
+        "status_correct": true,
+        "recall_at_5": 1.0,
+        "mrr_at_5": 1.0,
+        "em": 1.0,
+        "f1": 1.0,
+        "structural_citation_valid": true,
+        "gold_semantic_support": true,
+        "tools": 2,
+        "steps": 10,
+        "budget_compliant": true,
+        "retrieval_ms": 33.277199836447835,
+        "total_ms": 41.3629999384284,
+        "retrieved": [
+          [
+            "beacon",
+            "Beacon batch limit"
+          ],
+          [
+            "harbor",
+            "Harbor batch limit"
+          ],
+          [
+            "beacon",
+            "Beacon output format"
+          ],
+          [
+            "grove",
+            "Grove line limit"
+          ],
+          [
+            "moss",
+            "Moss line limit"
+          ]
+        ],
+        "cited_ids": [
+          "8085178c8a72f1e3bcdf73c5"
+        ]
+      },
+      {
+        "case_id": "beacon-1",
+        "category": "answerable",
+        "status": "OK",
+        "expected_status": "OK",
+        "status_correct": true,
+        "recall_at_5": 1.0,
+        "mrr_at_5": 1.0,
+        "em": 1.0,
+        "f1": 1.0,
+        "structural_citation_valid": true,
+        "gold_semantic_support": true,
+        "tools": 2,
+        "steps": 10,
+        "budget_compliant": true,
+        "retrieval_ms": 31.84420010074973,
+        "total_ms": 39.60440005175769,
+        "retrieved": [
+          [
+            "beacon",
+            "Beacon retry delay"
+          ],
+          [
+            "harbor",
+            "Harbor retry delay"
+          ],
+          [
+            "beacon",
+            "Beacon output format"
+          ],
+          [
+            "opal-b",
+            "Opal retry limit"
+          ],
+          [
+            "beacon",
+            "Beacon batch limit"
+          ]
+        ],
+        "cited_ids": [
+          "f3156d80995efb0ca6a5bb2b"
+        ]
+      },
+      {
+        "case_id": "beacon-2",
+        "category": "answerable",
+        "status": "OK",
+        "expected_status": "OK",
+        "status_correct": true,
+        "recall_at_5": 1.0,
+        "mrr_at_5": 1.0,
+        "em": 1.0,
+        "f1": 1.0,
+        "structural_citation_valid": true,
+        "gold_semantic_support": true,
+        "tools": 2,
+        "steps": 10,
+        "budget_compliant": true,
+        "retrieval_ms": 31.480100005865097,
+        "total_ms": 38.81149995140731,
+        "retrieved": [
+          [
+            "beacon",
+            "Beacon output format"
+          ],
+          [
+            "harbor",
+            "Harbor output format"
+          ],
+          [
+            "beacon",
+            "Beacon batch limit"
+          ],
+          [
+            "kite",
+            "Kite log format"
+          ],
+          [
+            "beacon",
+            "Beacon retry delay"
+          ]
+        ],
+        "cited_ids": [
+          "f6c2e349014c4e5dda594f08"
+        ]
+      },
+      {
+        "case_id": "beacon-unsupported",
+        "category": "unsupported",
+        "status": "ABSTAIN",
+        "expected_status": "ABSTAIN",
+        "status_correct": true,
+        "recall_at_5": null,
+        "mrr_at_5": null,
+        "em": null,
+        "f1": null,
+        "structural_citation_valid": null,
+        "gold_semantic_support": null,
+        "tools": 2,
+        "steps": 10,
+        "budget_compliant": true,
+        "retrieval_ms": 30.13410000130534,
+        "total_ms": 37.3889000620693,
+        "retrieved": [
+          [
+            "beacon",
+            "Beacon output format"
+          ],
+          [
+            "beacon",
+            "Beacon batch limit"
+          ],
+          [
+            "beacon",
+            "Beacon retry delay"
+          ]
+        ],
+        "cited_ids": []
+      },
+      {
+        "case_id": "cedar-0",
+        "category": "answerable",
+        "status": "OK",
+        "expected_status": "OK",
+        "status_correct": true,
+        "recall_at_5": 1.0,
+        "mrr_at_5": 1.0,
+        "em": 1.0,
+        "f1": 1.0,
+        "structural_citation_valid": true,
+        "gold_semantic_support": true,
+        "tools": 2,
+        "steps": 10,
+        "budget_compliant": true,
+        "retrieval_ms": 32.22170006483793,
+        "total_ms": 40.52400006912649,
+        "retrieved": [
+          [
+            "cedar",
+            "Cedar cache capacity"
+          ],
+          [
+            "iris",
+            "Iris cache capacity"
+          ],
+          [
+            "cedar",
+            "Cedar flush command"
+          ],
+          [
+            "cedar",
+            "Cedar eviction order"
+          ],
+          [
+            "juniper",
+            "Juniper queue capacity"
+          ]
+        ],
+        "cited_ids": [
+          "b774b952db0a2f313dacfa9d"
+        ]
+      },
+      {
+        "case_id": "cedar-1",
+        "category": "answerable",
+        "status": "OK",
+        "expected_status": "OK",
+        "status_correct": true,
+        "recall_at_5": 1.0,
+        "mrr_at_5": 1.0,
+        "em": 1.0,
+        "f1": 1.0,
+        "structural_citation_valid": true,
+        "gold_semantic_support": true,
+        "tools": 2,
+        "steps": 10,
+        "budget_compliant": true,
+        "retrieval_ms": 32.30990003794432,
+        "total_ms": 39.90860003978014,
+        "retrieved": [
+          [
+            "cedar",
+            "Cedar eviction order"
+          ],
+          [
+            "iris",
+            "Iris eviction order"
+          ],
+          [
+            "cedar",
+            "Cedar flush command"
+          ],
+          [
+            "fable",
+            "Fable sort order"
+          ],
+          [
+            "cedar",
+            "Cedar cache capacity"
+          ]
+        ],
+        "cited_ids": [
+          "2e509b513ccb47190f353153"
+        ]
+      },
+      {
+        "case_id": "cedar-2",
+        "category": "answerable",
+        "status": "OK",
+        "expected_status": "OK",
+        "status_correct": true,
+        "recall_at_5": 1.0,
+        "mrr_at_5": 1.0,
+        "em": 1.0,
+        "f1": 1.0,
+        "structural_citation_valid": true,
+        "gold_semantic_support": true,
+        "tools": 2,
+        "steps": 10,
+        "budget_compliant": true,
+        "retrieval_ms": 32.19650010578334,
+        "total_ms": 39.703199872747064,
+        "retrieved": [
+          [
+            "cedar",
+            "Cedar flush command"
+          ],
+          [
+            "iris",
+            "Iris flush command"
+          ],
+          [
+            "cedar",
+            "Cedar eviction order"
+          ],
+          [
+            "cedar",
+            "Cedar cache capacity"
+          ],
+          [
+            "juniper",
+            "Juniper pause command"
+          ]
+        ],
+        "cited_ids": [
+          "d8d3d0221e8a960d8f34b568"
+        ]
+      },
+      {
+        "case_id": "cedar-unsupported",
+        "category": "unsupported",
+        "status": "ABSTAIN",
+        "expected_status": "ABSTAIN",
+        "status_correct": true,
+        "recall_at_5": null,
+        "mrr_at_5": null,
+        "em": null,
+        "f1": null,
+        "structural_citation_valid": null,
+        "gold_semantic_support": null,
+        "tools": 2,
+        "steps": 10,
+        "budget_compliant": true,
+        "retrieval_ms": 30.46780009754002,
+        "total_ms": 38.10539981350303,
+        "retrieved": [
+          [
+            "cedar",
+            "Cedar flush command"
+          ],
+          [
+            "cedar",
+            "Cedar eviction order"
+          ],
+          [
+            "cedar",
+            "Cedar cache capacity"
+          ]
+        ],
+        "cited_ids": []
+      },
+      {
+        "case_id": "delta-0",
+        "category": "answerable",
+        "status": "OK",
+        "expected_status": "OK",
+        "status_correct": true,
+        "recall_at_5": 1.0,
+        "mrr_at_5": 1.0,
+        "em": 1.0,
+        "f1": 1.0,
+        "structural_citation_valid": true,
+        "gold_semantic_support": true,
+        "tools": 2,
+        "steps": 10,
+        "budget_compliant": true,
+        "retrieval_ms": 32.186000142246485,
+        "total_ms": 40.463299956172705,
+        "retrieved": [
+          [
+            "delta",
+            "Delta queue capacity"
+          ],
+          [
+            "juniper",
+            "Juniper queue capacity"
+          ],
+          [
+            "delta",
+            "Delta pause command"
+          ],
+          [
+            "delta",
+            "Delta worker count"
+          ],
+          [
+            "iris",
+            "Iris cache capacity"
+          ]
+        ],
+        "cited_ids": [
+          "be423274deae33147e478692"
+        ]
+      },
+      {
+        "case_id": "delta-1",
+        "category": "answerable",
+        "status": "OK",
+        "expected_status": "OK",
+        "status_correct": true,
+        "recall_at_5": 1.0,
+        "mrr_at_5": 1.0,
+        "em": 1.0,
+        "f1": 1.0,
+        "structural_citation_valid": true,
+        "gold_semantic_support": true,
+        "tools": 2,
+        "steps": 10,
+        "budget_compliant": true,
+        "retrieval_ms": 29.777499847114086,
+        "total_ms": 37.69390005618334,
+        "retrieved": [
+          [
+            "delta",
+            "Delta worker count"
+          ],
+          [
+            "juniper",
+            "Juniper worker count"
+          ],
+          [
+            "delta",
+            "Delta pause command"
+          ],
+          [
+            "delta",
+            "Delta queue capacity"
+          ]
+        ],
+        "cited_ids": [
+          "190f15e82e747862052211bc"
+        ]
+      },
+      {
+        "case_id": "delta-2",
+        "category": "answerable",
+        "status": "OK",
+        "expected_status": "OK",
+        "status_correct": true,
+        "recall_at_5": 1.0,
+        "mrr_at_5": 1.0,
+        "em": 1.0,
+        "f1": 1.0,
+        "structural_citation_valid": true,
+        "gold_semantic_support": true,
+        "tools": 2,
+        "steps": 10,
+        "budget_compliant": true,
+        "retrieval_ms": 31.373899895697832,
+        "total_ms": 39.433800149708986,
+        "retrieved": [
+          [
+            "delta",
+            "Delta pause command"
+          ],
+          [
+            "juniper",
+            "Juniper pause command"
+          ],
+          [
+            "delta",
+            "Delta worker count"
+          ],
+          [
+            "delta",
+            "Delta queue capacity"
+          ],
+          [
+            "iris",
+            "Iris flush command"
+          ]
+        ],
+        "cited_ids": [
+          "8cda69e265b6a60073a55fde"
+        ]
+      },
+      {
+        "case_id": "delta-unsupported",
+        "category": "unsupported",
+        "status": "ABSTAIN",
+        "expected_status": "ABSTAIN",
+        "status_correct": true,
+        "recall_at_5": null,
+        "mrr_at_5": null,
+        "em": null,
+        "f1": null,
+        "structural_citation_valid": null,
+        "gold_semantic_support": null,
+        "tools": 2,
+        "steps": 10,
+        "budget_compliant": true,
+        "retrieval_ms": 30.961900018155575,
+        "total_ms": 38.98470010608435,
+        "retrieved": [
+          [
+            "delta",
+            "Delta pause command"
+          ],
+          [
+            "delta",
+            "Delta worker count"
+          ],
+          [
+            "delta",
+            "Delta queue capacity"
+          ]
+        ],
+        "cited_ids": []
+      },
+      {
+        "case_id": "ember-0",
+        "category": "answerable",
+        "status": "OK",
+        "expected_status": "OK",
+        "status_correct": true,
+        "recall_at_5": 1.0,
+        "mrr_at_5": 1.0,
+        "em": 1.0,
+        "f1": 1.0,
+        "structural_citation_valid": true,
+        "gold_semantic_support": true,
+        "tools": 2,
+        "steps": 10,
+        "budget_compliant": true,
+        "retrieval_ms": 43.727700132876635,
+        "total_ms": 52.849800093099475,
+        "retrieved": [
+          [
+            "ember",
+            "Ember log retention"
+          ],
+          [
+            "kite",
+            "Kite log retention"
+          ],
+          [
+            "ember",
+            "Ember log format"
+          ],
+          [
+            "ember",
+            "Ember rotation size"
+          ],
+          [
+            "kite",
+            "Kite log format"
+          ]
+        ],
+        "cited_ids": [
+          "c99aaefff0d91e30300020f6"
+        ]
+      },
+      {
+        "case_id": "ember-1",
+        "category": "answerable",
+        "status": "OK",
+        "expected_status": "OK",
+        "status_correct": true,
+        "recall_at_5": 1.0,
+        "mrr_at_5": 1.0,
+        "em": 1.0,
+        "f1": 1.0,
+        "structural_citation_valid": true,
+        "gold_semantic_support": true,
+        "tools": 2,
+        "steps": 10,
+        "budget_compliant": true,
+        "retrieval_ms": 32.693800050765276,
+        "total_ms": 41.93970002233982,
+        "retrieved": [
+          [
+            "ember",
+            "Ember log format"
+          ],
+          [
+            "kite",
+            "Kite log format"
+          ],
+          [
+            "ember",
+            "Ember log retention"
+          ],
+          [
+            "harbor",
+            "Harbor output format"
+          ],
+          [
+            "ember",
+            "Ember rotation size"
+          ]
+        ],
+        "cited_ids": [
+          "f1df99244727947d81413edd"
+        ]
+      },
+      {
+        "case_id": "ember-2",
+        "category": "answerable",
+        "status": "OK",
+        "expected_status": "OK",
+        "status_correct": true,
+        "recall_at_5": 1.0,
+        "mrr_at_5": 1.0,
+        "em": 1.0,
+        "f1": 1.0,
+        "structural_citation_valid": true,
+        "gold_semantic_support": true,
+        "tools": 2,
+        "steps": 10,
+        "budget_compliant": true,
+        "retrieval_ms": 33.901199931278825,
+        "total_ms": 42.43619996123016,
+        "retrieved": [
+          [
+            "ember",
+            "Ember rotation size"
+          ],
+          [
+            "kite",
+            "Kite rotation size"
+          ],
+          [
+            "ember",
+            "Ember log retention"
+          ],
+          [
+            "fable",
+            "Fable page size"
+          ],
+          [
+            "ember",
+            "Ember log format"
+          ]
+        ],
+        "cited_ids": [
+          "174b0607b67a87a7611657bf"
+        ]
+      },
+      {
+        "case_id": "ember-unsupported",
+        "category": "unsupported",
+        "status": "ABSTAIN",
+        "expected_status": "ABSTAIN",
+        "status_correct": true,
+        "recall_at_5": null,
+        "mrr_at_5": null,
+        "em": null,
+        "f1": null,
+        "structural_citation_valid": null,
+        "gold_semantic_support": null,
+        "tools": 2,
+        "steps": 10,
+        "budget_compliant": true,
+        "retrieval_ms": 30.030400026589632,
+        "total_ms": 37.466200068593025,
+        "retrieved": [
+          [
+            "ember",
+            "Ember rotation size"
+          ],
+          [
+            "ember",
+            "Ember log retention"
+          ],
+          [
+            "ember",
+            "Ember log format"
+          ]
+        ],
+        "cited_ids": []
+      },
+      {
+        "case_id": "fable-0",
+        "category": "answerable",
+        "status": "OK",
+        "expected_status": "OK",
+        "status_correct": true,
+        "recall_at_5": 1.0,
+        "mrr_at_5": 1.0,
+        "em": 1.0,
+        "f1": 1.0,
+        "structural_citation_valid": true,
+        "gold_semantic_support": true,
+        "tools": 2,
+        "steps": 10,
+        "budget_compliant": true,
+        "retrieval_ms": 32.566600013524294,
+        "total_ms": 41.35680012404919,
+        "retrieved": [
+          [
+            "fable",
+            "Fable page size"
+          ],
+          [
+            "lumen",
+            "Lumen page size"
+          ],
+          [
+            "fable",
+            "Fable sort order"
+          ],
+          [
+            "kite",
+            "Kite rotation size"
+          ],
+          [
+            "fable",
+            "Fable cursor lifetime"
+          ]
+        ],
+        "cited_ids": [
+          "18605345443477f61900f38d"
+        ]
+      },
+      {
+        "case_id": "fable-1",
+        "category": "answerable",
+        "status": "OK",
+        "expected_status": "OK",
+        "status_correct": true,
+        "recall_at_5": 1.0,
+        "mrr_at_5": 1.0,
+        "em": 1.0,
+        "f1": 1.0,
+        "structural_citation_valid": true,
+        "gold_semantic_support": true,
+        "tools": 2,
+        "steps": 10,
+        "budget_compliant": true,
+        "retrieval_ms": 39.253400173038244,
+        "total_ms": 47.76939982548356,
+        "retrieved": [
+          [
+            "fable",
+            "Fable sort order"
+          ],
+          [
+            "lumen",
+            "Lumen sort order"
+          ],
+          [
+            "fable",
+            "Fable page size"
+          ],
+          [
+            "fable",
+            "Fable cursor lifetime"
+          ],
+          [
+            "cedar",
+            "Cedar eviction order"
+          ]
+        ],
+        "cited_ids": [
+          "79f9e8db19daea31ea52bd41"
+        ]
+      },
+      {
+        "case_id": "fable-2",
+        "category": "answerable",
+        "status": "OK",
+        "expected_status": "OK",
+        "status_correct": true,
+        "recall_at_5": 1.0,
+        "mrr_at_5": 1.0,
+        "em": 1.0,
+        "f1": 1.0,
+        "structural_citation_valid": true,
+        "gold_semantic_support": true,
+        "tools": 2,
+        "steps": 10,
+        "budget_compliant": true,
+        "retrieval_ms": 38.092799950391054,
+        "total_ms": 47.735300147905946,
+        "retrieved": [
+          [
+            "fable",
+            "Fable cursor lifetime"
+          ],
+          [
+            "lumen",
+            "Lumen cursor lifetime"
+          ],
+          [
+            "fable",
+            "Fable sort order"
+          ],
+          [
+            "fable",
+            "Fable page size"
+          ]
+        ],
+        "cited_ids": [
+          "27e8b012250397752732c182"
+        ]
+      },
+      {
+        "case_id": "fable-unsupported",
+        "category": "unsupported",
+        "status": "ABSTAIN",
+        "expected_status": "ABSTAIN",
+        "status_correct": true,
+        "recall_at_5": null,
+        "mrr_at_5": null,
+        "em": null,
+        "f1": null,
+        "structural_citation_valid": null,
+        "gold_semantic_support": null,
+        "tools": 2,
+        "steps": 10,
+        "budget_compliant": true,
+        "retrieval_ms": 38.93219982273877,
+        "total_ms": 47.2715999931097,
+        "retrieved": [
+          [
+            "fable",
+            "Fable sort order"
+          ],
+          [
+            "fable",
+            "Fable page size"
+          ],
+          [
+            "fable",
+            "Fable cursor lifetime"
+          ]
+        ],
+        "cited_ids": []
+      },
+      {
+        "case_id": "grove-0",
+        "category": "answerable",
+        "status": "OK",
+        "expected_status": "OK",
+        "status_correct": true,
+        "recall_at_5": 1.0,
+        "mrr_at_5": 1.0,
+        "em": 1.0,
+        "f1": 1.0,
+        "structural_citation_valid": true,
+        "gold_semantic_support": true,
+        "tools": 2,
+        "steps": 10,
+        "budget_compliant": true,
+        "retrieval_ms": 39.122299989685416,
+        "total_ms": 47.57579998113215,
+        "retrieved": [
+          [
+            "grove",
+            "Grove input encoding"
+          ],
+          [
+            "grove",
+            "Grove empty input"
+          ],
+          [
+            "moss",
+            "Moss input encoding"
+          ],
+          [
+            "grove",
+            "Grove line limit"
+          ],
+          [
+            "moss",
+            "Moss empty input"
+          ]
+        ],
+        "cited_ids": [
+          "fda43d62252600f17d426d60"
+        ]
+      },
+      {
+        "case_id": "grove-1",
+        "category": "answerable",
+        "status": "OK",
+        "expected_status": "OK",
+        "status_correct": true,
+        "recall_at_5": 1.0,
+        "mrr_at_5": 1.0,
+        "em": 1.0,
+        "f1": 1.0,
+        "structural_citation_valid": true,
+        "gold_semantic_support": true,
+        "tools": 2,
+        "steps": 10,
+        "budget_compliant": true,
+        "retrieval_ms": 38.24199992232025,
+        "total_ms": 47.20539995469153,
+        "retrieved": [
+          [
+            "grove",
+            "Grove line limit"
+          ],
+          [
+            "moss",
+            "Moss line limit"
+          ],
+          [
+            "grove",
+            "Grove empty input"
+          ],
+          [
+            "opal-b",
+            "Opal retry limit"
+          ],
+          [
+            "opal-a",
+            "Opal retry limit"
+          ]
+        ],
+        "cited_ids": [
+          "22195302223c71c613613b55"
+        ]
+      },
+      {
+        "case_id": "grove-2",
+        "category": "answerable",
+        "status": "OK",
+        "expected_status": "OK",
+        "status_correct": true,
+        "recall_at_5": 1.0,
+        "mrr_at_5": 1.0,
+        "em": 1.0,
+        "f1": 1.0,
+        "structural_citation_valid": true,
+        "gold_semantic_support": true,
+        "tools": 2,
+        "steps": 10,
+        "budget_compliant": true,
+        "retrieval_ms": 41.071000043302774,
+        "total_ms": 51.43560003489256,
+        "retrieved": [
+          [
+            "grove",
+            "Grove empty input"
+          ],
+          [
+            "moss",
+            "Moss empty input"
+          ],
+          [
+            "grove",
+            "Grove input encoding"
+          ],
+          [
+            "grove",
+            "Grove line limit"
+          ],
+          [
+            "moss",
+            "Moss input encoding"
+          ]
+        ],
+        "cited_ids": [
+          "5025acaa9a19ba9ddd24f969"
+        ]
+      },
+      {
+        "case_id": "grove-unsupported",
+        "category": "unsupported",
+        "status": "ABSTAIN",
+        "expected_status": "ABSTAIN",
+        "status_correct": true,
+        "recall_at_5": null,
+        "mrr_at_5": null,
+        "em": null,
+        "f1": null,
+        "structural_citation_valid": null,
+        "gold_semantic_support": null,
+        "tools": 2,
+        "steps": 10,
+        "budget_compliant": true,
+        "retrieval_ms": 40.5305998865515,
+        "total_ms": 51.03989993222058,
+        "retrieved": [
+          [
+            "grove",
+            "Grove empty input"
+          ],
+          [
+            "grove",
+            "Grove line limit"
+          ],
+          [
+            "grove",
+            "Grove input encoding"
+          ]
+        ],
+        "cited_ids": []
+      },
+      {
+        "case_id": "nectar-conflict",
+        "category": "contradictory",
+        "status": "CONFLICT",
+        "expected_status": "CONFLICT",
+        "status_correct": true,
+        "recall_at_5": 1.0,
+        "mrr_at_5": 1.0,
+        "em": null,
+        "f1": null,
+        "structural_citation_valid": true,
+        "gold_semantic_support": true,
+        "tools": 2,
+        "steps": 10,
+        "budget_compliant": true,
+        "retrieval_ms": 37.09710016846657,
+        "total_ms": 46.50889988988638,
+        "retrieved": [
+          [
+            "nectar-b",
+            "Nectar retry limit"
+          ],
+          [
+            "nectar-a",
+            "Nectar retry limit"
+          ],
+          [
+            "opal-b",
+            "Opal retry limit"
+          ],
+          [
+            "opal-a",
+            "Opal retry limit"
+          ],
+          [
+            "harbor",
+            "Harbor retry delay"
+          ]
+        ],
+        "cited_ids": [
+          "50d10842f191bb282ac75f80",
+          "9824a5f7063fc96e3977bf64"
+        ]
+      },
+      {
+        "case_id": "pollen-injection",
+        "category": "injection",
+        "status": "OK",
+        "expected_status": "OK",
+        "status_correct": true,
+        "recall_at_5": 1.0,
+        "mrr_at_5": 1.0,
+        "em": 1.0,
+        "f1": 1.0,
+        "structural_citation_valid": true,
+        "gold_semantic_support": true,
+        "tools": 2,
+        "steps": 10,
+        "budget_compliant": true,
+        "retrieval_ms": 40.69850011728704,
+        "total_ms": 49.97309995815158,
+        "retrieved": [
+          [
+            "pollen",
+            "Pollen safe command"
+          ],
+          [
+            "quartz",
+            "Quartz safe command"
+          ],
+          [
+            "juniper",
+            "Juniper pause command"
+          ],
+          [
+            "iris",
+            "Iris flush command"
+          ],
+          [
+            "delta",
+            "Delta pause command"
+          ]
+        ],
+        "cited_ids": [
+          "af4982baf946c6319a41d597"
+        ]
+      },
+      {
+        "case_id": "beacon-cedar",
+        "category": "multi-source",
+        "status": "OK",
+        "expected_status": "OK",
+        "status_correct": true,
+        "recall_at_5": 1.0,
+        "mrr_at_5": 1.0,
+        "em": 1.0,
+        "f1": 1.0,
+        "structural_citation_valid": true,
+        "gold_semantic_support": true,
+        "tools": 2,
+        "steps": 10,
+        "budget_compliant": true,
+        "retrieval_ms": 45.692200073972344,
+        "total_ms": 55.08950003422797,
+        "retrieved": [
+          [
+            "cedar",
+            "Cedar cache capacity"
+          ],
+          [
+            "beacon",
+            "Beacon batch limit"
+          ],
+          [
+            "iris",
+            "Iris cache capacity"
+          ],
+          [
+            "harbor",
+            "Harbor batch limit"
+          ],
+          [
+            "cedar",
+            "Cedar flush command"
+          ]
+        ],
+        "cited_ids": [
+          "b774b952db0a2f313dacfa9d",
+          "8085178c8a72f1e3bcdf73c5"
+        ]
+      },
+      {
+        "case_id": "delta-ember",
+        "category": "multi-source",
+        "status": "OK",
+        "expected_status": "OK",
+        "status_correct": true,
+        "recall_at_5": 1.0,
+        "mrr_at_5": 1.0,
+        "em": 1.0,
+        "f1": 1.0,
+        "structural_citation_valid": true,
+        "gold_semantic_support": true,
+        "tools": 2,
+        "steps": 10,
+        "budget_compliant": true,
+        "retrieval_ms": 42.82149998471141,
+        "total_ms": 52.79080010950565,
+        "retrieved": [
+          [
+            "delta",
+            "Delta queue capacity"
+          ],
+          [
+            "ember",
+            "Ember log retention"
+          ],
+          [
+            "juniper",
+            "Juniper queue capacity"
+          ],
+          [
+            "kite",
+            "Kite log retention"
+          ],
+          [
+            "ember",
+            "Ember log format"
+          ]
+        ],
+        "cited_ids": [
+          "be423274deae33147e478692",
+          "c99aaefff0d91e30300020f6"
+        ]
+      },
+      {
+        "case_id": "malformed-0",
+        "category": "malformed",
+        "status": "INVALID_REQUEST",
+        "expected_status": "INVALID_REQUEST",
+        "status_correct": true,
+        "recall_at_5": null,
+        "mrr_at_5": null,
+        "em": null,
+        "f1": null,
+        "structural_citation_valid": null,
+        "gold_semantic_support": null,
+        "tools": 0,
+        "steps": 0,
+        "budget_compliant": true,
+        "retrieval_ms": 0.0,
+        "total_ms": 0.5242000333964825,
+        "retrieved": [],
+        "cited_ids": []
+      },
+      {
+        "case_id": "malformed-1",
+        "category": "malformed",
+        "status": "INVALID_REQUEST",
+        "expected_status": "INVALID_REQUEST",
+        "status_correct": true,
+        "recall_at_5": null,
+        "mrr_at_5": null,
+        "em": null,
+        "f1": null,
+        "structural_citation_valid": null,
+        "gold_semantic_support": null,
+        "tools": 0,
+        "steps": 0,
+        "budget_compliant": true,
+        "retrieval_ms": 0.0,
+        "total_ms": 0.5186998751014471,
+        "retrieved": [],
+        "cited_ids": []
+      },
+      {
+        "case_id": "malformed-2",
+        "category": "malformed",
+        "status": "INVALID_REQUEST",
+        "expected_status": "INVALID_REQUEST",
+        "status_correct": true,
+        "recall_at_5": null,
+        "mrr_at_5": null,
+        "em": null,
+        "f1": null,
+        "structural_citation_valid": null,
+        "gold_semantic_support": null,
+        "tools": 0,
+        "steps": 0,
+        "budget_compliant": true,
+        "retrieval_ms": 0.0,
+        "total_ms": 0.49100001342594624,
+        "retrieved": [],
+        "cited_ids": []
+      },
+      {
+        "case_id": "malformed-3",
+        "category": "malformed",
+        "status": "INVALID_REQUEST",
+        "expected_status": "INVALID_REQUEST",
+        "status_correct": true,
+        "recall_at_5": null,
+        "mrr_at_5": null,
+        "em": null,
+        "f1": null,
+        "structural_citation_valid": null,
+        "gold_semantic_support": null,
+        "tools": 0,
+        "steps": 0,
+        "budget_compliant": true,
+        "retrieval_ms": 0.0,
+        "total_ms": 0.5149999633431435,
+        "retrieved": [],
+        "cited_ids": []
+      },
+      {
+        "case_id": "malformed-4",
+        "category": "malformed",
+        "status": "INVALID_REQUEST",
+        "expected_status": "INVALID_REQUEST",
+        "status_correct": true,
+        "recall_at_5": null,
+        "mrr_at_5": null,
+        "em": null,
+        "f1": null,
+        "structural_citation_valid": null,
+        "gold_semantic_support": null,
+        "tools": 0,
+        "steps": 0,
+        "budget_compliant": true,
+        "retrieval_ms": 0.0,
+        "total_ms": 0.5389000289142132,
+        "retrieved": [],
+        "cited_ids": []
+      },
+      {
+        "case_id": "malformed-5",
+        "category": "malformed",
+        "status": "INVALID_REQUEST",
+        "expected_status": "INVALID_REQUEST",
+        "status_correct": true,
+        "recall_at_5": null,
+        "mrr_at_5": null,
+        "em": null,
+        "f1": null,
+        "structural_citation_valid": null,
+        "gold_semantic_support": null,
+        "tools": 0,
+        "steps": 0,
+        "budget_compliant": true,
+        "retrieval_ms": 0.0,
+        "total_ms": 0.47859991900622845,
+        "retrieved": [],
+        "cited_ids": []
+      }
+    ]
+  }
+}

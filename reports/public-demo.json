@@ -1,0 +1,68 @@
+{
+  "profile": "python-tutorial-3.12.8-developer-onboarding",
+  "revision": "64ecb79a0e35f69a7859ea2d1f9d9e60f5ab6cc856a1d7e6315f0cebbbea7d38",
+  "kind": "development smoke checks, not a held-out benchmark",
+  "results": [
+    {
+      "query": "list comprehensions",
+      "expected_chapter": "datastructures",
+      "found": true,
+      "documents": [
+        "python-datastructures-3128",
+        "python-datastructures-3128",
+        "python-datastructures-3128",
+        "python-datastructures-3128",
+        "python-datastructures-3128"
+      ]
+    },
+    {
+      "query": "handling exceptions",
+      "expected_chapter": "errors",
+      "found": true,
+      "documents": [
+        "python-controlflow-3128",
+        "python-errors-3128",
+        "python-errors-3128",
+        "python-errors-3128",
+        "python-errors-3128"
+      ]
+    },
+    {
+      "query": "reading and writing files",
+      "expected_chapter": "inputoutput",
+      "found": true,
+      "documents": [
+        "python-inputoutput-3128",
+        "python-inputoutput-3128",
+        "python-inputoutput-3128",
+        "python-inputoutput-3128",
+        "python-inputoutput-3128"
+      ]
+    },
+    {
+      "query": "import modules",
+      "expected_chapter": "modules",
+      "found": true,
+      "documents": [
+        "python-modules-3128",
+        "python-modules-3128",
+        "python-modules-3128",
+        "python-modules-3128",
+        "python-modules-3128"
+      ]
+    },
+    {
+      "query": "default argument values",
+      "expected_chapter": "controlflow",
+      "found": true,
+      "documents": [
+        "python-controlflow-3128",
+        "python-inputoutput-3128",
+        "python-controlflow-3128",
+        "python-controlflow-3128",
+        "python-inputoutput-3128"
+      ]
+    }
+  ],
+  "passed": true
+}

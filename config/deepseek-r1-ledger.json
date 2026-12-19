@@ -1,0 +1,13 @@
+{
+  "status": "VERIFIED",
+  "purpose": "generation",
+  "original_url": "https://ollama.com/library/deepseek-r1:14b",
+  "publisher": "DeepSeek; Ollama packaging",
+  "revision": "deepseek-r1:14b",
+  "sha256": "ea35dfe18182f635ee2b214ea30b7520fe1ada68da018f8b395b444b662d4f1a",
+  "license": "MIT; Qwen base Apache-2.0",
+  "license_source": "https://huggingface.co/deepseek-ai/DeepSeek-R1-Distill-Qwen-14B",
+  "attribution": "DeepSeek-R1-Distill-Qwen-14B; Qwen2.5 base",
+  "redistribution": "No weights redistributed; existing local runtime only.",
+  "retrieved_at": "Preinstalled; original download date unknown. License inspected 2026-12-01."
+}

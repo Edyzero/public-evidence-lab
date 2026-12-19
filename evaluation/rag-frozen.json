@@ -1,0 +1,6 @@
+{
+  "sha256": "80e5abb7c44370a4d93fb6a4f11262b3b2f8f760780119a241d804803035a2d0",
+  "development": 20,
+  "heldout": 40,
+  "note": "Freeze before first generated-answer benchmark. No model outputs used to author references."
+}

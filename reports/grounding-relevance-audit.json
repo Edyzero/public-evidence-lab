@@ -1,0 +1,12 @@
+{
+  "reviewer_type": "assistant",
+  "records": [
+    {
+      "id": "rag-036",
+      "repeat": 1,
+      "retrieved": true,
+      "cited": true
+    }
+  ],
+  "limits": "Explicit relevance judgments only; no claim of entailment or completeness."
+}

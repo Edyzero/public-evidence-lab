@@ -1,0 +1,143 @@
+[
+  {
+    "query": "Brazil population 2012",
+    "countries": [
+      "bra"
+    ],
+    "years": [
+      2012
+    ],
+    "operation": "lookup"
+  },
+  {
+    "query": "How many people lived in Pakistan in 2016?",
+    "countries": [
+      "pak"
+    ],
+    "years": [
+      2016
+    ],
+    "operation": "lookup"
+  },
+  {
+    "query": "What was the population of Japan in 2018?",
+    "countries": [
+      "jpn"
+    ],
+    "years": [
+      2018
+    ],
+    "operation": "lookup"
+  },
+  {
+    "query": "Population of the USA in 2019",
+    "countries": [
+      "usa"
+    ],
+    "years": [
+      2019
+    ],
+    "operation": "lookup"
+  },
+  {
+    "query": "How much did Indonesia grow between 2004 and 2015?",
+    "countries": [
+      "idn"
+    ],
+    "years": [
+      2004,
+      2015
+    ],
+    "operation": "growth"
+  },
+  {
+    "query": "Nigeria population change from 2005 to 2021",
+    "countries": [
+      "nga"
+    ],
+    "years": [
+      2005,
+      2021
+    ],
+    "operation": "growth"
+  },
+  {
+    "query": "Japan population growth 2003 2017",
+    "countries": [
+      "jpn"
+    ],
+    "years": [
+      2003,
+      2017
+    ],
+    "operation": "growth"
+  },
+  {
+    "query": "Compare Brazil and Pakistan in 2014",
+    "countries": [
+      "bra",
+      "pak"
+    ],
+    "years": [
+      2014
+    ],
+    "operation": "difference"
+  },
+  {
+    "query": "China versus India population 2022",
+    "countries": [
+      "chn",
+      "ind"
+    ],
+    "years": [
+      2022
+    ],
+    "operation": "difference"
+  },
+  {
+    "query": "World population 2013",
+    "countries": [
+      "wld"
+    ],
+    "years": [
+      2013
+    ],
+    "operation": "lookup"
+  },
+  {
+    "query": "India population 2050",
+    "countries": [],
+    "years": [],
+    "operation": "abstain"
+  },
+  {
+    "query": "Why did Nigeria grow in 2014?",
+    "countries": [],
+    "years": [],
+    "operation": "abstain"
+  },
+  {
+    "query": "France population 2018",
+    "countries": [],
+    "years": [],
+    "operation": "abstain"
+  },
+  {
+    "query": "India annual growth 2000 2024",
+    "countries": [],
+    "years": [],
+    "operation": "abstain"
+  },
+  {
+    "query": "World and India and China population 2020",
+    "countries": [],
+    "years": [],
+    "operation": "abstain"
+  },
+  {
+    "query": "Japan GDP 2015",
+    "countries": [],
+    "years": [],
+    "operation": "abstain"
+  }
+]

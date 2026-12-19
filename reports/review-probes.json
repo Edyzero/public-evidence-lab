@@ -1,0 +1,71 @@
+{
+  "scope": "Exploratory review probes; not held-out benchmark",
+  "queries": [
+    {
+      "query": "India population 2024",
+      "status": "OK",
+      "answer": "India population 2024: 1,450,935,791 people (WDI SP.POP.TOTL; annual estimate, not a live count)."
+    },
+    {
+      "query": "What was the population of India in 2024?",
+      "status": "OK",
+      "answer": "India population 2024: 1,450,935,791 people (WDI SP.POP.TOTL; annual estimate, not a live count)."
+    },
+    {
+      "query": "How many people lived in India in 2024?",
+      "status": "ABSTAIN",
+      "answer": "Insufficient evidence for this question."
+    },
+    {
+      "query": "Population of the USA in 2024",
+      "status": "ABSTAIN",
+      "answer": "Insufficient evidence for this question."
+    },
+    {
+      "query": "United States population 2024",
+      "status": "OK",
+      "answer": "United States population 2024: 340,003,797 people (WDI SP.POP.TOTL; annual estimate, not a live count)."
+    },
+    {
+      "query": "Nigeria population growth 2000 2024",
+      "status": "OK",
+      "answer": "Nigeria population growth 2000 2024: +106,296,984 people; +84.11% total change (not annual growth). Derived: (232,679,478 - 126,382,494) / 126,382,494 x 100. Inputs: WDI SP.POP.TOTL, 2000 and 2024."
+    },
+    {
+      "query": "How much did Nigeria grow between 2000 and 2024?",
+      "status": "ABSTAIN",
+      "answer": "Insufficient evidence for this question."
+    },
+    {
+      "query": "India China population difference 2024",
+      "status": "OK",
+      "answer": "India China population difference 2024: India minus China = +41,960,791 people. Derived: 1,450,935,791 - 1,408,975,000; WDI SP.POP.TOTL, 2024.\nChina population 2024: 1,408,975,000 people (WDI SP.POP.TOTL; annual estimate, not a live count).\nIndia population 2024: 1,450,935,791 people (WDI SP.POP.TOTL; annual estimate, not a live count)."
+    },
+    {
+      "query": "Compare India and China in 2024",
+      "status": "ABSTAIN",
+      "answer": "Insufficient evidence for this question."
+    },
+    {
+      "query": "Japan population growth 2010 2020",
+      "status": "ABSTAIN",
+      "answer": "Insufficient evidence for this question."
+    },
+    {
+      "query": "Which country has the largest population in 2024?",
+      "status": "ABSTAIN",
+      "answer": "Insufficient evidence for this question."
+    },
+    {
+      "query": "India population 2050",
+      "status": "ABSTAIN",
+      "answer": "Insufficient evidence for this question."
+    }
+  ],
+  "local_model_search_read_answer_review": {
+    "note": "Scripted transport only; not a real model test",
+    "before_review": "OK",
+    "steps_before_review": 12,
+    "after_review": "CIRCUIT_BREAKER"
+  }
+}

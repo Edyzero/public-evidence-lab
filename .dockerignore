@@ -1,0 +1,15 @@
+**
+!Dockerfile
+!pyproject.toml
+!uv.lock
+!README.md
+!LICENSE
+!LICENSE-FIXTURES
+!src/**
+!tools/**
+!third_party/**
+!config/**
+!tests/**
+!evaluation/**
+**/__pycache__/**
+**/*.pyc

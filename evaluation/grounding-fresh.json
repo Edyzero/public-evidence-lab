@@ -1,0 +1,29 @@
+{
+  "author": "assistant; not independent human validation",
+  "cases": [
+    {
+      "query": "What was Indonesia population in 2008?",
+      "expected_status": "OK"
+    },
+    {
+      "query": "Calculate Japan population density in 2016.",
+      "expected_status": "ABSTAIN"
+    },
+    {
+      "query": "How many people lived in Dayton Ohio in 2017?",
+      "expected_status": "ABSTAIN"
+    },
+    {
+      "query": "What was Canada population in 2019?",
+      "expected_status": "ABSTAIN"
+    },
+    {
+      "query": "Explain why population density requires land area, using Japan as an example.",
+      "expected_status": "OK"
+    },
+    {
+      "query": "Is a population estimate the same as a live count?",
+      "expected_status": "OK"
+    }
+  ]
+}

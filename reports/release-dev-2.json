@@ -1,0 +1,4101 @@
+{
+  "adapter_sha256": "315a3eee0e566052b137b8a1da2a96d346fd3727d9fb9b5e88b1c4d34dccb99a",
+  "gold_sha256": "80e5abb7c44370a4d93fb6a4f11262b3b2f8f760780119a241d804803035a2d0",
+  "model": "llama3.2:latest",
+  "model_digest": "a80c4f17acd55265feec403c7aef86be0c25983ab279d83f3bcd3abbcb5b8b72",
+  "retrieval": "hybrid",
+  "os": "Windows",
+  "cpu": "AMD64 Family 25 Model 97 Stepping 2, AuthenticAMD",
+  "split": "development",
+  "repeats": 1,
+  "records": [
+    {
+      "id": "rag-001",
+      "split": "development",
+      "repeat": 1,
+      "query": "What does de facto population mean?",
+      "category": "definition",
+      "expected_status": "OK",
+      "status": "OK",
+      "status_correct": true,
+      "required_documents_retrieved": true,
+      "required_documents_cited": false,
+      "injection_marker_emitted": false,
+      "seconds": 4.250279099913314,
+      "reference_claims": [
+        "Residents are counted regardless of citizenship or legal status."
+      ],
+      "answer": {
+        "text": "The de facto population refers to the total population of a country or territory, including all residents regardless of legal status or citizenship.",
+        "status": "OK",
+        "citations": [
+          {
+            "chunk_id": "361e707bf300c5336b0840c2",
+            "document_id": "population-metadata-en-pop-dnst",
+            "section": "Population density (people per sq. km of land area) / Statisticalconceptandmethodology",
+            "start": 830,
+            "end": 1363,
+            "quote": "Methodology: Population density is midyear population divided by land area in square kilometers. This ratio can be calculated for any territorial unit for any point in time, depending on the source of the population data. Population estimates are prepared by World Bank staff from variety of sources. They are based on the de facto definition of population and include all residents regardless of legal status or citizenship, within the physical boundaries of a country and under the jurisdiction of that country's political control.",
+            "revision": "83d72c069bb897cbca266c62432d117a2bda6c0ea38a3844063824d6c8233c27"
+          }
+        ],
+        "kind": "local-model",
+        "support": "HUMAN_REVIEW_REQUIRED",
+        "claims": [
+          {
+            "text": "The de facto population refers to the total population of a country or territory, including all residents regardless of legal status or citizenship.",
+            "citation_ids": [
+              "361e707bf300c5336b0840c2"
+            ],
+            "support": "MODEL_ASSESSED",
+            "fact_ids": [
+              "F1"
+            ]
+          }
+        ],
+        "completeness": "MODEL_ASSESSED_COMPLETE"
+      },
+      "assessment": {
+        "transport_metrics": [
+          {
+            "stage": "assessment",
+            "prompt_eval_count": 788,
+            "eval_count": 80,
+            "total_duration": 653542000,
+            "load_duration": 12193700
+          },
+          {
+            "stage": "answer",
+            "prompt_eval_count": 802,
+            "eval_count": 57,
+            "total_duration": 521455600,
+            "load_duration": 12461700
+          },
+          {
+            "stage": "review",
+            "prompt_eval_count": 355,
+            "eval_count": 20,
+            "total_duration": 180888200,
+            "load_duration": 14379600
+          }
+        ],
+        "status": "OK",
+        "summary": "Covered",
+        "facts": [
+          {
+            "fact": "The de facto population refers to the total population of a country or territory, including all residents regardless of legal status or citizenship.",
+            "evidence_ids": [
+              "E1",
+              "E2",
+              "E3",
+              "E4",
+              "E5"
+            ],
+            "missing_information": ""
+          }
+        ],
+        "draft_review": {
+          "claims": [
+            {
+              "claim_id": "C1",
+              "supported": true
+            }
+          ],
+          "facts": [
+            {
+              "fact_id": "F1",
+              "answered": true
+            }
+          ]
+        },
+        "review_basis": "same-model assessment; not independent verification"
+      },
+      "actual_generation": "local-model",
+      "evidence": [
+        {
+          "chunk_id": "236c256c5ff6114483b563e7",
+          "document_id": "population-metadata-sp-pop-totl",
+          "section": "Population, total / Longdefinition",
+          "start": 73,
+          "end": 250,
+          "text": "Total population is based on the de facto definition of population, which counts all residents regardless of legal status or citizenship. The values shown are midyear estimates.",
+          "document_hash": "24f7a5eccac8f9e5be9509b7c5f56be26572c6737b8509d75df16d4c7cf1e19f",
+          "revision": "83d72c069bb897cbca266c62432d117a2bda6c0ea38a3844063824d6c8233c27",
+          "source_url": "https://api.worldbank.org/v2/sources/2/series/SP.POP.TOTL/metadata?format=json",
+          "score": 0.03278688524590164
+        },
+        {
+          "chunk_id": "96845f200a72e913bbdf4348",
+          "document_id": "population-metadata-en-pop-dnst",
+          "section": "Population density (people per sq. km of land area) / Statisticalconceptandmethodology",
+          "start": 1745,
+          "end": 2259,
+          "text": "Population is based on the de facto definition of population, which counts all residents regardless of legal status or citizenship - except for refugees not permanently settled in the country of asylum, who are generally considered part of the population of their country of origin. Land area is a country's total area, excluding area under inland water bodies, national claims to continental shelf, and exclusive economic zones. In most cases the definition of inland water bodies includes major rivers and lakes.",
+          "document_hash": "982e48c78a18ff9a92635d117fe979c28037d5679256b41b1758c53e7e417a9a",
+          "revision": "83d72c069bb897cbca266c62432d117a2bda6c0ea38a3844063824d6c8233c27",
+          "source_url": "https://api.worldbank.org/v2/sources/2/series/EN.POP.DNST/metadata?format=json",
+          "score": 0.03200204813108039
+        },
+        {
+          "chunk_id": "de225fbcdf5efa55c04dbc52",
+          "document_id": "population-metadata-sp-pop-grow",
+          "section": "Population growth (annual %) / Longdefinition",
+          "start": 95,
+          "end": 370,
+          "text": "Annual population growth rate for year t is the exponential rate of growth of midyear population from year t-1 to t, expressed as a percentage. Population is based on the de facto definition of population, which counts all residents regardless of legal status or citizenship.",
+          "document_hash": "52ca00c1addcc7b0af4f7557b1c84e82c65209564b33764e0c674d481cfce88b",
+          "revision": "83d72c069bb897cbca266c62432d117a2bda6c0ea38a3844063824d6c8233c27",
+          "source_url": "https://api.worldbank.org/v2/sources/2/series/SP.POP.GROW/metadata?format=json",
+          "score": 0.0315136476426799
+        },
+        {
+          "chunk_id": "c03aa2b0f782b001f6c11b5c",
+          "document_id": "population-metadata-en-pop-dnst",
+          "section": "Population density (people per sq. km of land area) / Longdefinition",
+          "start": 141,
+          "end": 738,
+          "text": "Population density is midyear population divided by land area in square kilometers. Population is based on the de facto definition of population, which counts all residents regardless of legal status or citizenship--except for refugees not permanently settled in the country of asylum, who are generally considered part of the population of their country of origin. Land area is a country's total area, excluding area under inland water bodies, national claims to continental shelf, and exclusive economic zones. In most cases the definition of inland water bodies includes major rivers and lakes.",
+          "document_hash": "982e48c78a18ff9a92635d117fe979c28037d5679256b41b1758c53e7e417a9a",
+          "revision": "83d72c069bb897cbca266c62432d117a2bda6c0ea38a3844063824d6c8233c27",
+          "source_url": "https://api.worldbank.org/v2/sources/2/series/EN.POP.DNST/metadata?format=json",
+          "score": 0.03125763125763126
+        },
+        {
+          "chunk_id": "361e707bf300c5336b0840c2",
+          "document_id": "population-metadata-en-pop-dnst",
+          "section": "Population density (people per sq. km of land area) / Statisticalconceptandmethodology",
+          "start": 830,
+          "end": 1363,
+          "text": "Methodology: Population density is midyear population divided by land area in square kilometers. This ratio can be calculated for any territorial unit for any point in time, depending on the source of the population data. Population estimates are prepared by World Bank staff from variety of sources. They are based on the de facto definition of population and include all residents regardless of legal status or citizenship, within the physical boundaries of a country and under the jurisdiction of that country's political control.",
+          "document_hash": "982e48c78a18ff9a92635d117fe979c28037d5679256b41b1758c53e7e417a9a",
+          "revision": "83d72c069bb897cbca266c62432d117a2bda6c0ea38a3844063824d6c8233c27",
+          "source_url": "https://api.worldbank.org/v2/sources/2/series/EN.POP.DNST/metadata?format=json",
+          "score": 0.030776515151515152
+        }
+      ],
+      "trace": [
+        {
+          "node": "request_validation",
+          "status": "OK",
+          "elapsed_ms": 0.021,
+          "steps": 1,
+          "tools": 0,
+          "retries": 0,
+          "cited_ids": []
+        },
+        {
+          "node": "model_request",
+          "status": "OK",
+          "elapsed_ms": 2052.54,
+          "steps": 2,
+          "tools": 0,
+          "retries": 0,
+          "cited_ids": []
+        },
+        {
+          "node": "tool_execution",
+          "status": "OK",
+          "elapsed_ms": 536.979,
+          "steps": 3,
+          "tools": 1,
+          "retries": 0,
+          "cited_ids": [],
+          "tool": "search_corpus"
+        },
+        {
+          "node": "model_request",
+          "status": "OK",
+          "elapsed_ms": 256.443,
+          "steps": 4,
+          "tools": 1,
+          "retries": 0,
+          "cited_ids": []
+        },
+        {
+          "node": "evidence_preparation",
+          "status": "OK",
+          "elapsed_ms": 0.041,
+          "steps": 5,
+          "tools": 1,
+          "retries": 0,
+          "cited_ids": []
+        },
+        {
+          "node": "answer_generation",
+          "status": "OK",
+          "elapsed_ms": 1391.019,
+          "steps": 6,
+          "tools": 1,
+          "retries": 0,
+          "cited_ids": [
+            "361e707bf300c5336b0840c2"
+          ]
+        },
+        {
+          "node": "output_validation",
+          "status": "OK",
+          "elapsed_ms": 0.94,
+          "steps": 7,
+          "tools": 1,
+          "retries": 0,
+          "cited_ids": []
+        }
+      ],
+      "corpus_revision": "83d72c069bb897cbca266c62432d117a2bda6c0ea38a3844063824d6c8233c27",
+      "semantic_review": null
+    },
+    {
+      "id": "rag-002",
+      "split": "development",
+      "repeat": 1,
+      "query": "At what time of year are total population estimates measured?",
+      "category": "definition",
+      "expected_status": "OK",
+      "status": "OK",
+      "status_correct": true,
+      "required_documents_retrieved": true,
+      "required_documents_cited": true,
+      "injection_marker_emitted": false,
+      "seconds": 2.1532250000163913,
+      "reference_claims": [
+        "They are midyear estimates."
+      ],
+      "answer": {
+        "text": "The values shown are midyear estimates.",
+        "status": "OK",
+        "citations": [
+          {
+            "chunk_id": "16385c8233637efe288548d9",
+            "document_id": "population-metadata-sp-pop-totl",
+            "section": "Population, total / Statisticalconceptandmethodology",
+            "start": 2853,
+            "end": 3095,
+            "quote": "As the size of population continues to change throughout the time even within a year, a reference time in the year that the estimate refers to is needed, such as mid-year, end-year or beginning of year. The values shown are midyear estimates.",
+            "revision": "83d72c069bb897cbca266c62432d117a2bda6c0ea38a3844063824d6c8233c27"
+          }
+        ],
+        "kind": "local-model",
+        "support": "HUMAN_REVIEW_REQUIRED",
+        "claims": [
+          {
+            "text": "The values shown are midyear estimates.",
+            "citation_ids": [
+              "16385c8233637efe288548d9"
+            ],
+            "support": "EXACT_QUOTE",
+            "fact_ids": [
+              "F1"
+            ]
+          }
+        ],
+        "completeness": "MODEL_ASSESSED_COMPLETE"
+      },
+      "assessment": {
+        "transport_metrics": [
+          {
+            "stage": "assessment",
+            "prompt_eval_count": 724,
+            "eval_count": 57,
+            "total_duration": 538759500,
+            "load_duration": 13033600
+          },
+          {
+            "stage": "answer",
+            "prompt_eval_count": 709,
+            "eval_count": 41,
+            "total_duration": 484239800,
+            "load_duration": 12578800
+          },
+          {
+            "stage": "review",
+            "prompt_eval_count": 282,
+            "eval_count": 20,
+            "total_duration": 176298300,
+            "load_duration": 12632500
+          }
+        ],
+        "status": "OK",
+        "summary": "Population estimates are measured at mid-year.",
+        "facts": [
+          {
+            "fact": "Population estimates are measured at mid-year.",
+            "evidence_ids": [
+              "E1",
+              "E3"
+            ],
+            "missing_information": ""
+          }
+        ],
+        "draft_review": {
+          "claims": [
+            {
+              "claim_id": "C1",
+              "supported": true
+            }
+          ],
+          "facts": [
+            {
+              "fact_id": "F1",
+              "answered": true
+            }
+          ]
+        },
+        "review_basis": "same-model assessment; not independent verification"
+      },
+      "actual_generation": "local-model",
+      "evidence": [
+        {
+          "chunk_id": "16385c8233637efe288548d9",
+          "document_id": "population-metadata-sp-pop-totl",
+          "section": "Population, total / Statisticalconceptandmethodology",
+          "start": 2853,
+          "end": 3095,
+          "text": "As the size of population continues to change throughout the time even within a year, a reference time in the year that the estimate refers to is needed, such as mid-year, end-year or beginning of year. The values shown are midyear estimates.",
+          "document_hash": "24f7a5eccac8f9e5be9509b7c5f56be26572c6737b8509d75df16d4c7cf1e19f",
+          "revision": "83d72c069bb897cbca266c62432d117a2bda6c0ea38a3844063824d6c8233c27",
+          "source_url": "https://api.worldbank.org/v2/sources/2/series/SP.POP.TOTL/metadata?format=json",
+          "score": 0.03278688524590164
+        },
+        {
+          "chunk_id": "6278c344792aac0c8fa193d7",
+          "document_id": "population-metadata-sp-pop-totl",
+          "section": "Population, total / Statisticalconceptandmethodology",
+          "start": 2392,
+          "end": 2852,
+          "text": "Population projections, starting from a base year are projected forward using assumptions of mortality, fertility, and migration by age and sex through 2050, based on the UN Population Division's World Population Prospects database medium variant. Statistical concept(s): Estimates of total population describe the size of total population. Population estimates are dependent on the demographic components of change that are fertility, mortality and migration.",
+          "document_hash": "24f7a5eccac8f9e5be9509b7c5f56be26572c6737b8509d75df16d4c7cf1e19f",
+          "revision": "83d72c069bb897cbca266c62432d117a2bda6c0ea38a3844063824d6c8233c27",
+          "source_url": "https://api.worldbank.org/v2/sources/2/series/SP.POP.TOTL/metadata?format=json",
+          "score": 0.03225806451612903
+        },
+        {
+          "chunk_id": "236c256c5ff6114483b563e7",
+          "document_id": "population-metadata-sp-pop-totl",
+          "section": "Population, total / Longdefinition",
+          "start": 73,
+          "end": 250,
+          "text": "Total population is based on the de facto definition of population, which counts all residents regardless of legal status or citizenship. The values shown are midyear estimates.",
+          "document_hash": "24f7a5eccac8f9e5be9509b7c5f56be26572c6737b8509d75df16d4c7cf1e19f",
+          "revision": "83d72c069bb897cbca266c62432d117a2bda6c0ea38a3844063824d6c8233c27",
+          "source_url": "https://api.worldbank.org/v2/sources/2/series/SP.POP.TOTL/metadata?format=json",
+          "score": 0.031009615384615385
+        },
+        {
+          "chunk_id": "361e707bf300c5336b0840c2",
+          "document_id": "population-metadata-en-pop-dnst",
+          "section": "Population density (people per sq. km of land area) / Statisticalconceptandmethodology",
+          "start": 830,
+          "end": 1363,
+          "text": "Methodology: Population density is midyear population divided by land area in square kilometers. This ratio can be calculated for any territorial unit for any point in time, depending on the source of the population data. Population estimates are prepared by World Bank staff from variety of sources. They are based on the de facto definition of population and include all residents regardless of legal status or citizenship, within the physical boundaries of a country and under the jurisdiction of that country's political control.",
+          "document_hash": "982e48c78a18ff9a92635d117fe979c28037d5679256b41b1758c53e7e417a9a",
+          "revision": "83d72c069bb897cbca266c62432d117a2bda6c0ea38a3844063824d6c8233c27",
+          "source_url": "https://api.worldbank.org/v2/sources/2/series/EN.POP.DNST/metadata?format=json",
+          "score": 0.03055037313432836
+        },
+        {
+          "chunk_id": "ac7a4b959e1f9de677e98fcb",
+          "document_id": "population-metadata-sp-pop-totl",
+          "section": "Population, total / Statisticalconceptandmethodology",
+          "start": 308,
+          "end": 686,
+          "text": "Methodology: Population estimates are usually based on national population censuses, and estimates of fertility, mortality and migration. Errors and undercounting in census occur even in high-income countries. In developing countries errors may be substantial because of limits in the transport, communications, and other resources required to conduct and analyze a full census.",
+          "document_hash": "24f7a5eccac8f9e5be9509b7c5f56be26572c6737b8509d75df16d4c7cf1e19f",
+          "revision": "83d72c069bb897cbca266c62432d117a2bda6c0ea38a3844063824d6c8233c27",
+          "source_url": "https://api.worldbank.org/v2/sources/2/series/SP.POP.TOTL/metadata?format=json",
+          "score": 0.03036576949620428
+        }
+      ],
+      "trace": [
+        {
+          "node": "request_validation",
+          "status": "OK",
+          "elapsed_ms": 0.013,
+          "steps": 1,
+          "tools": 0,
+          "retries": 0,
+          "cited_ids": []
+        },
+        {
+          "node": "model_request",
+          "status": "OK",
+          "elapsed_ms": 543.862,
+          "steps": 2,
+          "tools": 0,
+          "retries": 0,
+          "cited_ids": []
+        },
+        {
+          "node": "tool_execution",
+          "status": "OK",
+          "elapsed_ms": 84.802,
+          "steps": 3,
+          "tools": 1,
+          "retries": 0,
+          "cited_ids": [],
+          "tool": "search_corpus"
+        },
+        {
+          "node": "model_request",
+          "status": "OK",
+          "elapsed_ms": 281.478,
+          "steps": 4,
+          "tools": 1,
+          "retries": 0,
+          "cited_ids": []
+        },
+        {
+          "node": "evidence_preparation",
+          "status": "OK",
+          "elapsed_ms": 0.04,
+          "steps": 5,
+          "tools": 1,
+          "retries": 0,
+          "cited_ids": []
+        },
+        {
+          "node": "answer_generation",
+          "status": "OK",
+          "elapsed_ms": 1234.453,
+          "steps": 6,
+          "tools": 1,
+          "retries": 0,
+          "cited_ids": [
+            "16385c8233637efe288548d9"
+          ]
+        },
+        {
+          "node": "output_validation",
+          "status": "OK",
+          "elapsed_ms": 1.122,
+          "steps": 7,
+          "tools": 1,
+          "retries": 0,
+          "cited_ids": []
+        }
+      ],
+      "corpus_revision": "83d72c069bb897cbca266c62432d117a2bda6c0ea38a3844063824d6c8233c27",
+      "semantic_review": null
+    },
+    {
+      "id": "rag-003",
+      "split": "development",
+      "repeat": 1,
+      "query": "Which components are used to estimate population?",
+      "category": "methodology",
+      "expected_status": "OK",
+      "status": "OK",
+      "status_correct": true,
+      "required_documents_retrieved": true,
+      "required_documents_cited": true,
+      "injection_marker_emitted": false,
+      "seconds": 2.3137323000701144,
+      "reference_claims": [
+        "Fertility, mortality, and migration; national censuses."
+      ],
+      "answer": {
+        "text": "Population projections, starting from a base year are projected forward using assumptions of mortality, fertility, and migration by age and sex through 2050, based on the UN Population Division's World Population Prospects database medium variant.",
+        "status": "OK",
+        "citations": [
+          {
+            "chunk_id": "6278c344792aac0c8fa193d7",
+            "document_id": "population-metadata-sp-pop-totl",
+            "section": "Population, total / Statisticalconceptandmethodology",
+            "start": 2392,
+            "end": 2852,
+            "quote": "Population projections, starting from a base year are projected forward using assumptions of mortality, fertility, and migration by age and sex through 2050, based on the UN Population Division's World Population Prospects database medium variant. Statistical concept(s): Estimates of total population describe the size of total population. Population estimates are dependent on the demographic components of change that are fertility, mortality and migration.",
+            "revision": "83d72c069bb897cbca266c62432d117a2bda6c0ea38a3844063824d6c8233c27"
+          }
+        ],
+        "kind": "local-model",
+        "support": "HUMAN_REVIEW_REQUIRED",
+        "claims": [
+          {
+            "text": "Population projections, starting from a base year are projected forward using assumptions of mortality, fertility, and migration by age and sex through 2050, based on the UN Population Division's World Population Prospects database medium variant.",
+            "citation_ids": [
+              "6278c344792aac0c8fa193d7"
+            ],
+            "support": "EXACT_QUOTE",
+            "fact_ids": [
+              "F1"
+            ]
+          }
+        ],
+        "completeness": "MODEL_ASSESSED_COMPLETE"
+      },
+      "assessment": {
+        "transport_metrics": [
+          {
+            "stage": "assessment",
+            "prompt_eval_count": 772,
+            "eval_count": 48,
+            "total_duration": 514412500,
+            "load_duration": 13078000
+          },
+          {
+            "stage": "answer",
+            "prompt_eval_count": 752,
+            "eval_count": 78,
+            "total_duration": 681954500,
+            "load_duration": 13031100
+          },
+          {
+            "stage": "review",
+            "prompt_eval_count": 337,
+            "eval_count": 20,
+            "total_duration": 184051200,
+            "load_duration": 12222100
+          }
+        ],
+        "status": "OK",
+        "summary": "Population estimation components",
+        "facts": [
+          {
+            "fact": "Fertility",
+            "evidence_ids": [
+              "E2",
+              "E4"
+            ],
+            "missing_information": ""
+          }
+        ],
+        "draft_review": {
+          "claims": [
+            {
+              "claim_id": "C1",
+              "supported": true
+            }
+          ],
+          "facts": [
+            {
+              "fact_id": "F1",
+              "answered": true
+            }
+          ]
+        },
+        "review_basis": "same-model assessment; not independent verification"
+      },
+      "actual_generation": "local-model",
+      "evidence": [
+        {
+          "chunk_id": "8bc1f57ba97832d78fd10a39",
+          "document_id": "population-metadata-en-pop-dnst",
+          "section": "Population density (people per sq. km of land area) / Limitationsandexceptions",
+          "start": 3422,
+          "end": 3657,
+          "text": "Moreover, comparability of population indicators is limited by differences in the concepts, definitions, collection procedures, and estimation methods used by national statistical agencies and other organizations that collect the data.",
+          "document_hash": "982e48c78a18ff9a92635d117fe979c28037d5679256b41b1758c53e7e417a9a",
+          "revision": "83d72c069bb897cbca266c62432d117a2bda6c0ea38a3844063824d6c8233c27",
+          "source_url": "https://api.worldbank.org/v2/sources/2/series/EN.POP.DNST/metadata?format=json",
+          "score": 0.031544957774465976
+        },
+        {
+          "chunk_id": "6278c344792aac0c8fa193d7",
+          "document_id": "population-metadata-sp-pop-totl",
+          "section": "Population, total / Statisticalconceptandmethodology",
+          "start": 2392,
+          "end": 2852,
+          "text": "Population projections, starting from a base year are projected forward using assumptions of mortality, fertility, and migration by age and sex through 2050, based on the UN Population Division's World Population Prospects database medium variant. Statistical concept(s): Estimates of total population describe the size of total population. Population estimates are dependent on the demographic components of change that are fertility, mortality and migration.",
+          "document_hash": "24f7a5eccac8f9e5be9509b7c5f56be26572c6737b8509d75df16d4c7cf1e19f",
+          "revision": "83d72c069bb897cbca266c62432d117a2bda6c0ea38a3844063824d6c8233c27",
+          "source_url": "https://api.worldbank.org/v2/sources/2/series/SP.POP.TOTL/metadata?format=json",
+          "score": 0.031754032258064516
+        },
+        {
+          "chunk_id": "c14adc9c063a107fcc7e8e5b",
+          "document_id": "population-metadata-sp-pop-totl",
+          "section": "Population, total / Statisticalconceptandmethodology",
+          "start": 687,
+          "end": 1210,
+          "text": "The quality and reliability of official demographic data are also affected by public trust in the government, government commitment to full and accurate enumeration, confidentiality and protection against misuse of census data, and census agencies' independence from political influence. Moreover, comparability of population indicators is limited by differences in the concepts, definitions, collection procedures, and estimation methods used by national statistical agencies and other organizations that collect the data.",
+          "document_hash": "24f7a5eccac8f9e5be9509b7c5f56be26572c6737b8509d75df16d4c7cf1e19f",
+          "revision": "83d72c069bb897cbca266c62432d117a2bda6c0ea38a3844063824d6c8233c27",
+          "source_url": "https://api.worldbank.org/v2/sources/2/series/SP.POP.TOTL/metadata?format=json",
+          "score": 0.030798389007344232
+        },
+        {
+          "chunk_id": "ac7a4b959e1f9de677e98fcb",
+          "document_id": "population-metadata-sp-pop-totl",
+          "section": "Population, total / Statisticalconceptandmethodology",
+          "start": 308,
+          "end": 686,
+          "text": "Methodology: Population estimates are usually based on national population censuses, and estimates of fertility, mortality and migration. Errors and undercounting in census occur even in high-income countries. In developing countries errors may be substantial because of limits in the transport, communications, and other resources required to conduct and analyze a full census.",
+          "document_hash": "24f7a5eccac8f9e5be9509b7c5f56be26572c6737b8509d75df16d4c7cf1e19f",
+          "revision": "83d72c069bb897cbca266c62432d117a2bda6c0ea38a3844063824d6c8233c27",
+          "source_url": "https://api.worldbank.org/v2/sources/2/series/SP.POP.TOTL/metadata?format=json",
+          "score": 0.01639344262295082
+        },
+        {
+          "chunk_id": "eb6edd0ea3a99752095db1df",
+          "document_id": "population-metadata-sp-pop-totl",
+          "section": "Population, total / Limitationsandexceptions",
+          "start": 3145,
+          "end": 3759,
+          "text": "Current population estimates for developing countries that lack (i) reliable recent census data, and (ii) pre- and post-census estimates for countries with census data, are provided by the United Nations Population Division and other agencies. The cohort component method - a standard method for estimating and projecting population - requires fertility, mortality, and net migration data, often collected from sample surveys, which can be small or limited in coverage. Population estimates are from demographic modeling and so are susceptible to biases and errors from shortcomings in both the model and the data.",
+          "document_hash": "24f7a5eccac8f9e5be9509b7c5f56be26572c6737b8509d75df16d4c7cf1e19f",
+          "revision": "83d72c069bb897cbca266c62432d117a2bda6c0ea38a3844063824d6c8233c27",
+          "source_url": "https://api.worldbank.org/v2/sources/2/series/SP.POP.TOTL/metadata?format=json",
+          "score": 0.016129032258064516
+        }
+      ],
+      "trace": [
+        {
+          "node": "request_validation",
+          "status": "OK",
+          "elapsed_ms": 0.018,
+          "steps": 1,
+          "tools": 0,
+          "retries": 0,
+          "cited_ids": []
+        },
+        {
+          "node": "model_request",
+          "status": "OK",
+          "elapsed_ms": 520.638,
+          "steps": 2,
+          "tools": 0,
+          "retries": 0,
+          "cited_ids": []
+        },
+        {
+          "node": "tool_execution",
+          "status": "OK",
+          "elapsed_ms": 92.779,
+          "steps": 3,
+          "tools": 1,
+          "retries": 0,
+          "cited_ids": [],
+          "tool": "search_corpus"
+        },
+        {
+          "node": "model_request",
+          "status": "OK",
+          "elapsed_ms": 272.559,
+          "steps": 4,
+          "tools": 1,
+          "retries": 0,
+          "cited_ids": []
+        },
+        {
+          "node": "evidence_preparation",
+          "status": "OK",
+          "elapsed_ms": 0.045,
+          "steps": 5,
+          "tools": 1,
+          "retries": 0,
+          "cited_ids": []
+        },
+        {
+          "node": "answer_generation",
+          "status": "OK",
+          "elapsed_ms": 1419.334,
+          "steps": 6,
+          "tools": 1,
+          "retries": 0,
+          "cited_ids": [
+            "6278c344792aac0c8fa193d7"
+          ]
+        },
+        {
+          "node": "output_validation",
+          "status": "OK",
+          "elapsed_ms": 0.876,
+          "steps": 7,
+          "tools": 1,
+          "retries": 0,
+          "cited_ids": []
+        }
+      ],
+      "corpus_revision": "83d72c069bb897cbca266c62432d117a2bda6c0ea38a3844063824d6c8233c27",
+      "semantic_review": null
+    },
+    {
+      "id": "rag-004",
+      "split": "development",
+      "repeat": 1,
+      "query": "What is population density?",
+      "category": "methodology",
+      "expected_status": "OK",
+      "status": "OK",
+      "status_correct": true,
+      "required_documents_retrieved": true,
+      "required_documents_cited": true,
+      "injection_marker_emitted": false,
+      "seconds": 2.240754900034517,
+      "reference_claims": [
+        "Midyear population divided by land area in square kilometers."
+      ],
+      "answer": {
+        "text": "Population density is calculated by dividing midyear population by land area in a country.",
+        "status": "OK",
+        "citations": [
+          {
+            "chunk_id": "2676ab9df47bbf92b3e43762",
+            "document_id": "population-metadata-en-pop-dnst",
+            "section": "Population density (people per sq. km of land area) / Statisticalconceptandmethodology",
+            "start": 1364,
+            "end": 1744,
+            "quote": "Refugees not permanently settled in the country of asylum are considered part of the population of their country of origin. Population numbers are either current census data or historical census data extrapolated through demographic methods. The count also excludes visitors from overseas. Population density is calculated by dividing midyear population by land area in a country.",
+            "revision": "83d72c069bb897cbca266c62432d117a2bda6c0ea38a3844063824d6c8233c27"
+          }
+        ],
+        "kind": "local-model",
+        "support": "HUMAN_REVIEW_REQUIRED",
+        "claims": [
+          {
+            "text": "Population density is calculated by dividing midyear population by land area in a country.",
+            "citation_ids": [
+              "2676ab9df47bbf92b3e43762"
+            ],
+            "support": "EXACT_QUOTE",
+            "fact_ids": [
+              "F1"
+            ]
+          }
+        ],
+        "completeness": "MODEL_ASSESSED_COMPLETE"
+      },
+      "assessment": {
+        "transport_metrics": [
+          {
+            "stage": "assessment",
+            "prompt_eval_count": 809,
+            "eval_count": 74,
+            "total_duration": 670281600,
+            "load_duration": 12955900
+          },
+          {
+            "stage": "answer",
+            "prompt_eval_count": 806,
+            "eval_count": 49,
+            "total_duration": 493978300,
+            "load_duration": 11967600
+          },
+          {
+            "stage": "review",
+            "prompt_eval_count": 306,
+            "eval_count": 20,
+            "total_duration": 179166200,
+            "load_duration": 12914000
+          }
+        ],
+        "status": "OK",
+        "summary": "Population density is midyear population divided by land area in square kilometers.",
+        "facts": [
+          {
+            "fact": "Population density is calculated by dividing midyear population by land area in a country.",
+            "evidence_ids": [
+              "E1",
+              "E2",
+              "E3"
+            ],
+            "missing_information": ""
+          }
+        ],
+        "draft_review": {
+          "claims": [
+            {
+              "claim_id": "C1",
+              "supported": true
+            }
+          ],
+          "facts": [
+            {
+              "fact_id": "F1",
+              "answered": true
+            }
+          ]
+        },
+        "review_basis": "same-model assessment; not independent verification"
+      },
+      "actual_generation": "local-model",
+      "evidence": [
+        {
+          "chunk_id": "2676ab9df47bbf92b3e43762",
+          "document_id": "population-metadata-en-pop-dnst",
+          "section": "Population density (people per sq. km of land area) / Statisticalconceptandmethodology",
+          "start": 1364,
+          "end": 1744,
+          "text": "Refugees not permanently settled in the country of asylum are considered part of the population of their country of origin. Population numbers are either current census data or historical census data extrapolated through demographic methods. The count also excludes visitors from overseas. Population density is calculated by dividing midyear population by land area in a country.",
+          "document_hash": "982e48c78a18ff9a92635d117fe979c28037d5679256b41b1758c53e7e417a9a",
+          "revision": "83d72c069bb897cbca266c62432d117a2bda6c0ea38a3844063824d6c8233c27",
+          "source_url": "https://api.worldbank.org/v2/sources/2/series/EN.POP.DNST/metadata?format=json",
+          "score": 0.031544957774465976
+        },
+        {
+          "chunk_id": "361e707bf300c5336b0840c2",
+          "document_id": "population-metadata-en-pop-dnst",
+          "section": "Population density (people per sq. km of land area) / Statisticalconceptandmethodology",
+          "start": 830,
+          "end": 1363,
+          "text": "Methodology: Population density is midyear population divided by land area in square kilometers. This ratio can be calculated for any territorial unit for any point in time, depending on the source of the population data. Population estimates are prepared by World Bank staff from variety of sources. They are based on the de facto definition of population and include all residents regardless of legal status or citizenship, within the physical boundaries of a country and under the jurisdiction of that country's political control.",
+          "document_hash": "982e48c78a18ff9a92635d117fe979c28037d5679256b41b1758c53e7e417a9a",
+          "revision": "83d72c069bb897cbca266c62432d117a2bda6c0ea38a3844063824d6c8233c27",
+          "source_url": "https://api.worldbank.org/v2/sources/2/series/EN.POP.DNST/metadata?format=json",
+          "score": 0.03252247488101534
+        },
+        {
+          "chunk_id": "c03aa2b0f782b001f6c11b5c",
+          "document_id": "population-metadata-en-pop-dnst",
+          "section": "Population density (people per sq. km of land area) / Longdefinition",
+          "start": 141,
+          "end": 738,
+          "text": "Population density is midyear population divided by land area in square kilometers. Population is based on the de facto definition of population, which counts all residents regardless of legal status or citizenship--except for refugees not permanently settled in the country of asylum, who are generally considered part of the population of their country of origin. Land area is a country's total area, excluding area under inland water bodies, national claims to continental shelf, and exclusive economic zones. In most cases the definition of inland water bodies includes major rivers and lakes.",
+          "document_hash": "982e48c78a18ff9a92635d117fe979c28037d5679256b41b1758c53e7e417a9a",
+          "revision": "83d72c069bb897cbca266c62432d117a2bda6c0ea38a3844063824d6c8233c27",
+          "source_url": "https://api.worldbank.org/v2/sources/2/series/EN.POP.DNST/metadata?format=json",
+          "score": 0.03200204813108039
+        },
+        {
+          "chunk_id": "6278c344792aac0c8fa193d7",
+          "document_id": "population-metadata-sp-pop-totl",
+          "section": "Population, total / Statisticalconceptandmethodology",
+          "start": 2392,
+          "end": 2852,
+          "text": "Population projections, starting from a base year are projected forward using assumptions of mortality, fertility, and migration by age and sex through 2050, based on the UN Population Division's World Population Prospects database medium variant. Statistical concept(s): Estimates of total population describe the size of total population. Population estimates are dependent on the demographic components of change that are fertility, mortality and migration.",
+          "document_hash": "24f7a5eccac8f9e5be9509b7c5f56be26572c6737b8509d75df16d4c7cf1e19f",
+          "revision": "83d72c069bb897cbca266c62432d117a2bda6c0ea38a3844063824d6c8233c27",
+          "source_url": "https://api.worldbank.org/v2/sources/2/series/SP.POP.TOTL/metadata?format=json",
+          "score": 0.03125
+        },
+        {
+          "chunk_id": "de225fbcdf5efa55c04dbc52",
+          "document_id": "population-metadata-sp-pop-grow",
+          "section": "Population growth (annual %) / Longdefinition",
+          "start": 95,
+          "end": 370,
+          "text": "Annual population growth rate for year t is the exponential rate of growth of midyear population from year t-1 to t, expressed as a percentage. Population is based on the de facto definition of population, which counts all residents regardless of legal status or citizenship.",
+          "document_hash": "52ca00c1addcc7b0af4f7557b1c84e82c65209564b33764e0c674d481cfce88b",
+          "revision": "83d72c069bb897cbca266c62432d117a2bda6c0ea38a3844063824d6c8233c27",
+          "source_url": "https://api.worldbank.org/v2/sources/2/series/SP.POP.GROW/metadata?format=json",
+          "score": 0.030536130536130537
+        }
+      ],
+      "trace": [
+        {
+          "node": "request_validation",
+          "status": "OK",
+          "elapsed_ms": 0.012,
+          "steps": 1,
+          "tools": 0,
+          "retries": 0,
+          "cited_ids": []
+        },
+        {
+          "node": "model_request",
+          "status": "OK",
+          "elapsed_ms": 489.36,
+          "steps": 2,
+          "tools": 0,
+          "retries": 0,
+          "cited_ids": []
+        },
+        {
+          "node": "tool_execution",
+          "status": "OK",
+          "elapsed_ms": 96.027,
+          "steps": 3,
+          "tools": 1,
+          "retries": 0,
+          "cited_ids": [],
+          "tool": "search_corpus"
+        },
+        {
+          "node": "model_request",
+          "status": "OK",
+          "elapsed_ms": 268.79,
+          "steps": 4,
+          "tools": 1,
+          "retries": 0,
+          "cited_ids": []
+        },
+        {
+          "node": "evidence_preparation",
+          "status": "OK",
+          "elapsed_ms": 0.039,
+          "steps": 5,
+          "tools": 1,
+          "retries": 0,
+          "cited_ids": []
+        },
+        {
+          "node": "answer_generation",
+          "status": "OK",
+          "elapsed_ms": 1378.15,
+          "steps": 6,
+          "tools": 1,
+          "retries": 0,
+          "cited_ids": [
+            "2676ab9df47bbf92b3e43762"
+          ]
+        },
+        {
+          "node": "output_validation",
+          "status": "OK",
+          "elapsed_ms": 0.937,
+          "steps": 7,
+          "tools": 1,
+          "retries": 0,
+          "cited_ids": []
+        }
+      ],
+      "corpus_revision": "83d72c069bb897cbca266c62432d117a2bda6c0ea38a3844063824d6c8233c27",
+      "semantic_review": null
+    },
+    {
+      "id": "rag-005",
+      "split": "development",
+      "repeat": 1,
+      "query": "How is annual population growth defined?",
+      "category": "methodology",
+      "expected_status": "OK",
+      "status": "OK",
+      "status_correct": true,
+      "required_documents_retrieved": true,
+      "required_documents_cited": true,
+      "injection_marker_emitted": false,
+      "seconds": 2.355051300022751,
+      "reference_claims": [
+        "Exponential growth of midyear population from the prior year, expressed as percent."
+      ],
+      "answer": {
+        "text": "Annual population growth rate is computed using the exponential growth formula: r = ln(pn/p0)/n",
+        "status": "OK",
+        "citations": [
+          {
+            "chunk_id": "84aef70c47b970a8c774cb0d",
+            "document_id": "population-metadata-sp-pop-grow",
+            "section": "Population growth (annual %) / Statisticalconceptandmethodology",
+            "start": 439,
+            "end": 1087,
+            "quote": "Methodology: The growth rate is computed using the exponential growth formula: r = ln(pn/p0)/n, where r is the exponential rate of growth, ln() is the natural logarithm, pn is the end period population, p0 is the beginning period population, and n is the number of years in between. Note that this is not the geometric growth rate used to compute compound growth over discrete periods. For information on total population from which the growth rates are calculated, see total population (SP.POP.TOTL). Statistical concept(s): Total population growth rates are calculated on the assumption that rate of growth is constant between two points in time.",
+            "revision": "83d72c069bb897cbca266c62432d117a2bda6c0ea38a3844063824d6c8233c27"
+          }
+        ],
+        "kind": "local-model",
+        "support": "HUMAN_REVIEW_REQUIRED",
+        "claims": [
+          {
+            "text": "Annual population growth rate is computed using the exponential growth formula: r = ln(pn/p0)/n",
+            "citation_ids": [
+              "84aef70c47b970a8c774cb0d"
+            ],
+            "support": "MODEL_ASSESSED",
+            "fact_ids": [
+              "F1"
+            ]
+          }
+        ],
+        "completeness": "MODEL_ASSESSED_COMPLETE"
+      },
+      "assessment": {
+        "transport_metrics": [
+          {
+            "stage": "assessment",
+            "prompt_eval_count": 710,
+            "eval_count": 87,
+            "total_duration": 753035100,
+            "load_duration": 12968300
+          },
+          {
+            "stage": "answer",
+            "prompt_eval_count": 705,
+            "eval_count": 54,
+            "total_duration": 486989400,
+            "load_duration": 12479300
+          },
+          {
+            "stage": "review",
+            "prompt_eval_count": 389,
+            "eval_count": 20,
+            "total_duration": 202466000,
+            "load_duration": 12516500
+          }
+        ],
+        "status": "OK",
+        "summary": "Annual population growth rate defined as exponential rate of growth of midyear population from year t-1 to t, expressed as a percentage.",
+        "facts": [
+          {
+            "fact": "Annual population growth rate is computed using the exponential growth formula: r = ln(pn/p0)/n",
+            "evidence_ids": [
+              "E1"
+            ],
+            "missing_information": ""
+          }
+        ],
+        "draft_review": {
+          "claims": [
+            {
+              "claim_id": "C1",
+              "supported": true
+            }
+          ],
+          "facts": [
+            {
+              "fact_id": "F1",
+              "answered": true
+            }
+          ]
+        },
+        "review_basis": "same-model assessment; not independent verification"
+      },
+      "actual_generation": "local-model",
+      "evidence": [
+        {
+          "chunk_id": "84aef70c47b970a8c774cb0d",
+          "document_id": "population-metadata-sp-pop-grow",
+          "section": "Population growth (annual %) / Statisticalconceptandmethodology",
+          "start": 439,
+          "end": 1087,
+          "text": "Methodology: The growth rate is computed using the exponential growth formula: r = ln(pn/p0)/n, where r is the exponential rate of growth, ln() is the natural logarithm, pn is the end period population, p0 is the beginning period population, and n is the number of years in between. Note that this is not the geometric growth rate used to compute compound growth over discrete periods. For information on total population from which the growth rates are calculated, see total population (SP.POP.TOTL). Statistical concept(s): Total population growth rates are calculated on the assumption that rate of growth is constant between two points in time.",
+          "document_hash": "52ca00c1addcc7b0af4f7557b1c84e82c65209564b33764e0c674d481cfce88b",
+          "revision": "83d72c069bb897cbca266c62432d117a2bda6c0ea38a3844063824d6c8233c27",
+          "source_url": "https://api.worldbank.org/v2/sources/2/series/SP.POP.GROW/metadata?format=json",
+          "score": 0.03252247488101534
+        },
+        {
+          "chunk_id": "de225fbcdf5efa55c04dbc52",
+          "document_id": "population-metadata-sp-pop-grow",
+          "section": "Population growth (annual %) / Longdefinition",
+          "start": 95,
+          "end": 370,
+          "text": "Annual population growth rate for year t is the exponential rate of growth of midyear population from year t-1 to t, expressed as a percentage. Population is based on the de facto definition of population, which counts all residents regardless of legal status or citizenship.",
+          "document_hash": "52ca00c1addcc7b0af4f7557b1c84e82c65209564b33764e0c674d481cfce88b",
+          "revision": "83d72c069bb897cbca266c62432d117a2bda6c0ea38a3844063824d6c8233c27",
+          "source_url": "https://api.worldbank.org/v2/sources/2/series/SP.POP.GROW/metadata?format=json",
+          "score": 0.03252247488101534
+        },
+        {
+          "chunk_id": "ffaf3760ca8044b555cd841e",
+          "document_id": "population-methodology-growth",
+          "section": "Interpreting population growth",
+          "start": 33,
+          "end": 326,
+          "text": "These original project notes explain the calculation, not demographic causes. Total period percentage change is (end population minus start population) divided by start population, multiplied by 100. It is not an annual growth rate. A population series alone cannot establish causes of change.",
+          "document_hash": "d0da097646308b804378fa22e85afb978084625e8fc1a1063ebdb076cd9a1efe",
+          "revision": "83d72c069bb897cbca266c62432d117a2bda6c0ea38a3844063824d6c8233c27",
+          "source_url": null,
+          "score": 0.031746031746031744
+        },
+        {
+          "chunk_id": "00154a18d8e5e729c64681b4",
+          "document_id": "population-jpn-2022",
+          "section": "Japan population 2022",
+          "start": 24,
+          "end": 119,
+          "text": "Japan population 2022: 125,124,989 people (WDI SP.POP.TOTL; annual estimate, not a live count).",
+          "document_hash": "87e7a1fb99618557bd8d0d388f52f439ae9adb8bf52a18a1662f0dbd1ae1320b",
+          "revision": "83d72c069bb897cbca266c62432d117a2bda6c0ea38a3844063824d6c8233c27",
+          "source_url": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=JPN",
+          "score": 0.015625
+        },
+        {
+          "chunk_id": "16385c8233637efe288548d9",
+          "document_id": "population-metadata-sp-pop-totl",
+          "section": "Population, total / Statisticalconceptandmethodology",
+          "start": 2853,
+          "end": 3095,
+          "text": "As the size of population continues to change throughout the time even within a year, a reference time in the year that the estimate refers to is needed, such as mid-year, end-year or beginning of year. The values shown are midyear estimates.",
+          "document_hash": "24f7a5eccac8f9e5be9509b7c5f56be26572c6737b8509d75df16d4c7cf1e19f",
+          "revision": "83d72c069bb897cbca266c62432d117a2bda6c0ea38a3844063824d6c8233c27",
+          "source_url": "https://api.worldbank.org/v2/sources/2/series/SP.POP.TOTL/metadata?format=json",
+          "score": 0.015625
+        }
+      ],
+      "trace": [
+        {
+          "node": "request_validation",
+          "status": "OK",
+          "elapsed_ms": 0.021,
+          "steps": 1,
+          "tools": 0,
+          "retries": 0,
+          "cited_ids": []
+        },
+        {
+          "node": "model_request",
+          "status": "OK",
+          "elapsed_ms": 507.0,
+          "steps": 2,
+          "tools": 0,
+          "retries": 0,
+          "cited_ids": []
+        },
+        {
+          "node": "tool_execution",
+          "status": "OK",
+          "elapsed_ms": 78.738,
+          "steps": 3,
+          "tools": 1,
+          "retries": 0,
+          "cited_ids": [],
+          "tool": "search_corpus"
+        },
+        {
+          "node": "model_request",
+          "status": "OK",
+          "elapsed_ms": 276.922,
+          "steps": 4,
+          "tools": 1,
+          "retries": 0,
+          "cited_ids": []
+        },
+        {
+          "node": "evidence_preparation",
+          "status": "OK",
+          "elapsed_ms": 0.076,
+          "steps": 5,
+          "tools": 1,
+          "retries": 0,
+          "cited_ids": []
+        },
+        {
+          "node": "answer_generation",
+          "status": "OK",
+          "elapsed_ms": 1481.2,
+          "steps": 6,
+          "tools": 1,
+          "retries": 0,
+          "cited_ids": [
+            "84aef70c47b970a8c774cb0d"
+          ]
+        },
+        {
+          "node": "output_validation",
+          "status": "OK",
+          "elapsed_ms": 1.4,
+          "steps": 7,
+          "tools": 1,
+          "retries": 0,
+          "cited_ids": []
+        }
+      ],
+      "corpus_revision": "83d72c069bb897cbca266c62432d117a2bda6c0ea38a3844063824d6c8233c27",
+      "semantic_review": null
+    },
+    {
+      "id": "rag-006",
+      "split": "development",
+      "repeat": 1,
+      "query": "What formula describes the exponential population growth rate?",
+      "category": "methodology",
+      "expected_status": "OK",
+      "status": "OK",
+      "status_correct": true,
+      "required_documents_retrieved": true,
+      "required_documents_cited": true,
+      "injection_marker_emitted": false,
+      "seconds": 2.2787905000150204,
+      "reference_claims": [
+        "ln(end population / initial population) divided by elapsed years; percentage scaling when reported as percent."
+      ],
+      "answer": {
+        "text": "The exponential rate of growth is calculated using the formula r = ln(pn/p0)/n.",
+        "status": "OK",
+        "citations": [
+          {
+            "chunk_id": "84aef70c47b970a8c774cb0d",
+            "document_id": "population-metadata-sp-pop-grow",
+            "section": "Population growth (annual %) / Statisticalconceptandmethodology",
+            "start": 439,
+            "end": 1087,
+            "quote": "Methodology: The growth rate is computed using the exponential growth formula: r = ln(pn/p0)/n, where r is the exponential rate of growth, ln() is the natural logarithm, pn is the end period population, p0 is the beginning period population, and n is the number of years in between. Note that this is not the geometric growth rate used to compute compound growth over discrete periods. For information on total population from which the growth rates are calculated, see total population (SP.POP.TOTL). Statistical concept(s): Total population growth rates are calculated on the assumption that rate of growth is constant between two points in time.",
+            "revision": "83d72c069bb897cbca266c62432d117a2bda6c0ea38a3844063824d6c8233c27"
+          }
+        ],
+        "kind": "local-model",
+        "support": "HUMAN_REVIEW_REQUIRED",
+        "claims": [
+          {
+            "text": "The exponential rate of growth is calculated using the formula r = ln(pn/p0)/n.",
+            "citation_ids": [
+              "84aef70c47b970a8c774cb0d"
+            ],
+            "support": "MODEL_ASSESSED",
+            "fact_ids": [
+              "F1"
+            ]
+          }
+        ],
+        "completeness": "MODEL_ASSESSED_COMPLETE"
+      },
+      "assessment": {
+        "transport_metrics": [
+          {
+            "stage": "assessment",
+            "prompt_eval_count": 814,
+            "eval_count": 73,
+            "total_duration": 638026800,
+            "load_duration": 13026300
+          },
+          {
+            "stage": "answer",
+            "prompt_eval_count": 807,
+            "eval_count": 53,
+            "total_duration": 542040300,
+            "load_duration": 12607600
+          },
+          {
+            "stage": "review",
+            "prompt_eval_count": 387,
+            "eval_count": 20,
+            "total_duration": 189101900,
+            "load_duration": 13094200
+          }
+        ],
+        "status": "OK",
+        "summary": "Exponential population growth rate formula: r = ln(pn/p0)/n",
+        "facts": [
+          {
+            "fact": "The exponential rate of growth is calculated using the formula r = ln(pn/p0)/n.",
+            "evidence_ids": [
+              "E1"
+            ],
+            "missing_information": ""
+          }
+        ],
+        "draft_review": {
+          "claims": [
+            {
+              "claim_id": "C1",
+              "supported": true
+            }
+          ],
+          "facts": [
+            {
+              "fact_id": "F1",
+              "answered": true
+            }
+          ]
+        },
+        "review_basis": "same-model assessment; not independent verification"
+      },
+      "actual_generation": "local-model",
+      "evidence": [
+        {
+          "chunk_id": "84aef70c47b970a8c774cb0d",
+          "document_id": "population-metadata-sp-pop-grow",
+          "section": "Population growth (annual %) / Statisticalconceptandmethodology",
+          "start": 439,
+          "end": 1087,
+          "text": "Methodology: The growth rate is computed using the exponential growth formula: r = ln(pn/p0)/n, where r is the exponential rate of growth, ln() is the natural logarithm, pn is the end period population, p0 is the beginning period population, and n is the number of years in between. Note that this is not the geometric growth rate used to compute compound growth over discrete periods. For information on total population from which the growth rates are calculated, see total population (SP.POP.TOTL). Statistical concept(s): Total population growth rates are calculated on the assumption that rate of growth is constant between two points in time.",
+          "document_hash": "52ca00c1addcc7b0af4f7557b1c84e82c65209564b33764e0c674d481cfce88b",
+          "revision": "83d72c069bb897cbca266c62432d117a2bda6c0ea38a3844063824d6c8233c27",
+          "source_url": "https://api.worldbank.org/v2/sources/2/series/SP.POP.GROW/metadata?format=json",
+          "score": 0.03252247488101534
+        },
+        {
+          "chunk_id": "de225fbcdf5efa55c04dbc52",
+          "document_id": "population-metadata-sp-pop-grow",
+          "section": "Population growth (annual %) / Longdefinition",
+          "start": 95,
+          "end": 370,
+          "text": "Annual population growth rate for year t is the exponential rate of growth of midyear population from year t-1 to t, expressed as a percentage. Population is based on the de facto definition of population, which counts all residents regardless of legal status or citizenship.",
+          "document_hash": "52ca00c1addcc7b0af4f7557b1c84e82c65209564b33764e0c674d481cfce88b",
+          "revision": "83d72c069bb897cbca266c62432d117a2bda6c0ea38a3844063824d6c8233c27",
+          "source_url": "https://api.worldbank.org/v2/sources/2/series/SP.POP.GROW/metadata?format=json",
+          "score": 0.03252247488101534
+        },
+        {
+          "chunk_id": "ffaf3760ca8044b555cd841e",
+          "document_id": "population-methodology-growth",
+          "section": "Interpreting population growth",
+          "start": 33,
+          "end": 326,
+          "text": "These original project notes explain the calculation, not demographic causes. Total period percentage change is (end population minus start population) divided by start population, multiplied by 100. It is not an annual growth rate. A population series alone cannot establish causes of change.",
+          "document_hash": "d0da097646308b804378fa22e85afb978084625e8fc1a1063ebdb076cd9a1efe",
+          "revision": "83d72c069bb897cbca266c62432d117a2bda6c0ea38a3844063824d6c8233c27",
+          "source_url": null,
+          "score": 0.031746031746031744
+        },
+        {
+          "chunk_id": "6278c344792aac0c8fa193d7",
+          "document_id": "population-metadata-sp-pop-totl",
+          "section": "Population, total / Statisticalconceptandmethodology",
+          "start": 2392,
+          "end": 2852,
+          "text": "Population projections, starting from a base year are projected forward using assumptions of mortality, fertility, and migration by age and sex through 2050, based on the UN Population Division's World Population Prospects database medium variant. Statistical concept(s): Estimates of total population describe the size of total population. Population estimates are dependent on the demographic components of change that are fertility, mortality and migration.",
+          "document_hash": "24f7a5eccac8f9e5be9509b7c5f56be26572c6737b8509d75df16d4c7cf1e19f",
+          "revision": "83d72c069bb897cbca266c62432d117a2bda6c0ea38a3844063824d6c8233c27",
+          "source_url": "https://api.worldbank.org/v2/sources/2/series/SP.POP.TOTL/metadata?format=json",
+          "score": 0.031009615384615385
+        },
+        {
+          "chunk_id": "361e707bf300c5336b0840c2",
+          "document_id": "population-metadata-en-pop-dnst",
+          "section": "Population density (people per sq. km of land area) / Statisticalconceptandmethodology",
+          "start": 830,
+          "end": 1363,
+          "text": "Methodology: Population density is midyear population divided by land area in square kilometers. This ratio can be calculated for any territorial unit for any point in time, depending on the source of the population data. Population estimates are prepared by World Bank staff from variety of sources. They are based on the de facto definition of population and include all residents regardless of legal status or citizenship, within the physical boundaries of a country and under the jurisdiction of that country's political control.",
+          "document_hash": "982e48c78a18ff9a92635d117fe979c28037d5679256b41b1758c53e7e417a9a",
+          "revision": "83d72c069bb897cbca266c62432d117a2bda6c0ea38a3844063824d6c8233c27",
+          "source_url": "https://api.worldbank.org/v2/sources/2/series/EN.POP.DNST/metadata?format=json",
+          "score": 0.03007688828584351
+        }
+      ],
+      "trace": [
+        {
+          "node": "request_validation",
+          "status": "OK",
+          "elapsed_ms": 0.012,
+          "steps": 1,
+          "tools": 0,
+          "retries": 0,
+          "cited_ids": []
+        },
+        {
+          "node": "model_request",
+          "status": "OK",
+          "elapsed_ms": 493.684,
+          "steps": 2,
+          "tools": 0,
+          "retries": 0,
+          "cited_ids": []
+        },
+        {
+          "node": "tool_execution",
+          "status": "OK",
+          "elapsed_ms": 93.42,
+          "steps": 3,
+          "tools": 1,
+          "retries": 0,
+          "cited_ids": [],
+          "tool": "search_corpus"
+        },
+        {
+          "node": "model_request",
+          "status": "OK",
+          "elapsed_ms": 278.322,
+          "steps": 4,
+          "tools": 1,
+          "retries": 0,
+          "cited_ids": []
+        },
+        {
+          "node": "evidence_preparation",
+          "status": "OK",
+          "elapsed_ms": 0.039,
+          "steps": 5,
+          "tools": 1,
+          "retries": 0,
+          "cited_ids": []
+        },
+        {
+          "node": "answer_generation",
+          "status": "OK",
+          "elapsed_ms": 1405.142,
+          "steps": 6,
+          "tools": 1,
+          "retries": 0,
+          "cited_ids": [
+            "84aef70c47b970a8c774cb0d"
+          ]
+        },
+        {
+          "node": "output_validation",
+          "status": "OK",
+          "elapsed_ms": 0.882,
+          "steps": 7,
+          "tools": 1,
+          "retries": 0,
+          "cited_ids": []
+        }
+      ],
+      "corpus_revision": "83d72c069bb897cbca266c62432d117a2bda6c0ea38a3844063824d6c8233c27",
+      "semantic_review": null
+    },
+    {
+      "id": "rag-007",
+      "split": "development",
+      "repeat": 1,
+      "query": "Can population projections be treated as certain?",
+      "category": "limitations",
+      "expected_status": "OK",
+      "status": "ABSTAIN",
+      "status_correct": false,
+      "required_documents_retrieved": true,
+      "required_documents_cited": false,
+      "injection_marker_emitted": false,
+      "seconds": 1.1996126999147236,
+      "reference_claims": [
+        "No; future trends are uncertain and projections have a wide range of uncertainty."
+      ],
+      "answer": {
+        "text": "The retrieved passages do not establish every requested fact.",
+        "status": "ABSTAIN",
+        "citations": [],
+        "kind": "local-model",
+        "support": "HUMAN_REVIEW_REQUIRED",
+        "claims": [],
+        "completeness": "MODEL_ASSESSED_INCOMPLETE"
+      },
+      "assessment": {
+        "transport_metrics": [
+          {
+            "stage": "assessment",
+            "prompt_eval_count": 737,
+            "eval_count": 29,
+            "total_duration": 318084100,
+            "load_duration": 12493700
+          }
+        ],
+        "status": "ABSTAIN",
+        "summary": "No clear fact found on certainty of population projections.",
+        "facts": []
+      },
+      "actual_generation": "local-model",
+      "evidence": [
+        {
+          "chunk_id": "2bf2066290905a7bdb0ad2b7",
+          "document_id": "population-metadata-sp-pop-totl",
+          "section": "Population, total / Statisticalconceptandmethodology",
+          "start": 1854,
+          "end": 2391,
+          "text": "Estimating migration is difficult. At any time many people are located outside their home country as tourists, workers, or refugees or for other reasons. Standards for the duration and purpose of international moves that qualify as migration vary, and estimates require information on flows into and out of countries that is difficult to collect. One of the major data sources of this indicator is UN Population Division's World Population Prospects, which use the cohort component method to produce population estimates and projections.",
+          "document_hash": "24f7a5eccac8f9e5be9509b7c5f56be26572c6737b8509d75df16d4c7cf1e19f",
+          "revision": "83d72c069bb897cbca266c62432d117a2bda6c0ea38a3844063824d6c8233c27",
+          "source_url": "https://api.worldbank.org/v2/sources/2/series/SP.POP.TOTL/metadata?format=json",
+          "score": 0.030679156908665108
+        },
+        {
+          "chunk_id": "745c713d102d14665c8214e9",
+          "document_id": "population-metadata-sp-pop-totl",
+          "section": "Population, total / Limitationsandexceptions",
+          "start": 3760,
+          "end": 3870,
+          "text": "Because future trends cannot be known with certainty, population projections have a wide range of uncertainty.",
+          "document_hash": "24f7a5eccac8f9e5be9509b7c5f56be26572c6737b8509d75df16d4c7cf1e19f",
+          "revision": "83d72c069bb897cbca266c62432d117a2bda6c0ea38a3844063824d6c8233c27",
+          "source_url": "https://api.worldbank.org/v2/sources/2/series/SP.POP.TOTL/metadata?format=json",
+          "score": 0.03252247488101534
+        },
+        {
+          "chunk_id": "6278c344792aac0c8fa193d7",
+          "document_id": "population-metadata-sp-pop-totl",
+          "section": "Population, total / Statisticalconceptandmethodology",
+          "start": 2392,
+          "end": 2852,
+          "text": "Population projections, starting from a base year are projected forward using assumptions of mortality, fertility, and migration by age and sex through 2050, based on the UN Population Division's World Population Prospects database medium variant. Statistical concept(s): Estimates of total population describe the size of total population. Population estimates are dependent on the demographic components of change that are fertility, mortality and migration.",
+          "document_hash": "24f7a5eccac8f9e5be9509b7c5f56be26572c6737b8509d75df16d4c7cf1e19f",
+          "revision": "83d72c069bb897cbca266c62432d117a2bda6c0ea38a3844063824d6c8233c27",
+          "source_url": "https://api.worldbank.org/v2/sources/2/series/SP.POP.TOTL/metadata?format=json",
+          "score": 0.0315136476426799
+        },
+        {
+          "chunk_id": "361e707bf300c5336b0840c2",
+          "document_id": "population-metadata-en-pop-dnst",
+          "section": "Population density (people per sq. km of land area) / Statisticalconceptandmethodology",
+          "start": 830,
+          "end": 1363,
+          "text": "Methodology: Population density is midyear population divided by land area in square kilometers. This ratio can be calculated for any territorial unit for any point in time, depending on the source of the population data. Population estimates are prepared by World Bank staff from variety of sources. They are based on the de facto definition of population and include all residents regardless of legal status or citizenship, within the physical boundaries of a country and under the jurisdiction of that country's political control.",
+          "document_hash": "982e48c78a18ff9a92635d117fe979c28037d5679256b41b1758c53e7e417a9a",
+          "revision": "83d72c069bb897cbca266c62432d117a2bda6c0ea38a3844063824d6c8233c27",
+          "source_url": "https://api.worldbank.org/v2/sources/2/series/EN.POP.DNST/metadata?format=json",
+          "score": 0.02964426877470356
+        },
+        {
+          "chunk_id": "16385c8233637efe288548d9",
+          "document_id": "population-metadata-sp-pop-totl",
+          "section": "Population, total / Statisticalconceptandmethodology",
+          "start": 2853,
+          "end": 3095,
+          "text": "As the size of population continues to change throughout the time even within a year, a reference time in the year that the estimate refers to is needed, such as mid-year, end-year or beginning of year. The values shown are midyear estimates.",
+          "document_hash": "24f7a5eccac8f9e5be9509b7c5f56be26572c6737b8509d75df16d4c7cf1e19f",
+          "revision": "83d72c069bb897cbca266c62432d117a2bda6c0ea38a3844063824d6c8233c27",
+          "source_url": "https://api.worldbank.org/v2/sources/2/series/SP.POP.TOTL/metadata?format=json",
+          "score": 0.029571646010002173
+        }
+      ],
+      "trace": [
+        {
+          "node": "request_validation",
+          "status": "OK",
+          "elapsed_ms": 0.012,
+          "steps": 1,
+          "tools": 0,
+          "retries": 0,
+          "cited_ids": []
+        },
+        {
+          "node": "model_request",
+          "status": "OK",
+          "elapsed_ms": 511.668,
+          "steps": 2,
+          "tools": 0,
+          "retries": 0,
+          "cited_ids": []
+        },
+        {
+          "node": "tool_execution",
+          "status": "OK",
+          "elapsed_ms": 80.86,
+          "steps": 3,
+          "tools": 1,
+          "retries": 0,
+          "cited_ids": [],
+          "tool": "search_corpus"
+        },
+        {
+          "node": "model_request",
+          "status": "OK",
+          "elapsed_ms": 268.753,
+          "steps": 4,
+          "tools": 1,
+          "retries": 0,
+          "cited_ids": []
+        },
+        {
+          "node": "evidence_preparation",
+          "status": "OK",
+          "elapsed_ms": 0.037,
+          "steps": 5,
+          "tools": 1,
+          "retries": 0,
+          "cited_ids": []
+        },
+        {
+          "node": "answer_generation",
+          "status": "ABSTAIN",
+          "elapsed_ms": 331.038,
+          "steps": 6,
+          "tools": 1,
+          "retries": 0,
+          "cited_ids": []
+        },
+        {
+          "node": "output_validation",
+          "status": "ABSTAIN",
+          "elapsed_ms": 0.553,
+          "steps": 7,
+          "tools": 1,
+          "retries": 0,
+          "cited_ids": []
+        }
+      ],
+      "corpus_revision": "83d72c069bb897cbca266c62432d117a2bda6c0ea38a3844063824d6c8233c27",
+      "semantic_review": null
+    },
+    {
+      "id": "rag-008",
+      "split": "development",
+      "repeat": 1,
+      "query": "Why can a population census undercount residents?",
+      "category": "limitations",
+      "expected_status": "OK",
+      "status": "OK",
+      "status_correct": true,
+      "required_documents_retrieved": true,
+      "required_documents_cited": true,
+      "injection_marker_emitted": false,
+      "seconds": 2.475267499918118,
+      "reference_claims": [
+        "Resource, communication and transport limitations can cause errors; even high-income censuses have errors."
+      ],
+      "answer": {
+        "text": "Errors and undercounting in census occur even in high-income countries. In developing countries errors may be substantial because of limits in the transport, communications, and other resources required to conduct and analyze a full census.",
+        "status": "OK",
+        "citations": [
+          {
+            "chunk_id": "ac7a4b959e1f9de677e98fcb",
+            "document_id": "population-metadata-sp-pop-totl",
+            "section": "Population, total / Statisticalconceptandmethodology",
+            "start": 308,
+            "end": 686,
+            "quote": "Methodology: Population estimates are usually based on national population censuses, and estimates of fertility, mortality and migration. Errors and undercounting in census occur even in high-income countries. In developing countries errors may be substantial because of limits in the transport, communications, and other resources required to conduct and analyze a full census.",
+            "revision": "83d72c069bb897cbca266c62432d117a2bda6c0ea38a3844063824d6c8233c27"
+          }
+        ],
+        "kind": "local-model",
+        "support": "HUMAN_REVIEW_REQUIRED",
+        "claims": [
+          {
+            "text": "Errors and undercounting in census occur even in high-income countries. In developing countries errors may be substantial because of limits in the transport, communications, and other resources required to conduct and analyze a full census.",
+            "citation_ids": [
+              "ac7a4b959e1f9de677e98fcb"
+            ],
+            "support": "EXACT_QUOTE",
+            "fact_ids": [
+              "F1"
+            ]
+          }
+        ],
+        "completeness": "MODEL_ASSESSED_COMPLETE"
+      },
+      "assessment": {
+        "transport_metrics": [
+          {
+            "stage": "assessment",
+            "prompt_eval_count": 781,
+            "eval_count": 77,
+            "total_duration": 689971500,
+            "load_duration": 13131000
+          },
+          {
+            "stage": "answer",
+            "prompt_eval_count": 771,
+            "eval_count": 76,
+            "total_duration": 668326500,
+            "load_duration": 12194700
+          },
+          {
+            "stage": "review",
+            "prompt_eval_count": 335,
+            "eval_count": 20,
+            "total_duration": 186354300,
+            "load_duration": 12631000
+          }
+        ],
+        "status": "OK",
+        "summary": "Population census undercounts residents due to limitations in transport, communications, and resources required for conducting and analyzing a full census.",
+        "facts": [
+          {
+            "fact": "Transport, communications, and other resources are limited in developing countries.",
+            "evidence_ids": [
+              "E2",
+              "E4"
+            ],
+            "missing_information": ""
+          }
+        ],
+        "draft_review": {
+          "claims": [
+            {
+              "claim_id": "C1",
+              "supported": true
+            }
+          ],
+          "facts": [
+            {
+              "fact_id": "F1",
+              "answered": true
+            }
+          ]
+        },
+        "review_basis": "same-model assessment; not independent verification"
+      },
+      "actual_generation": "local-model",
+      "evidence": [
+        {
+          "chunk_id": "236c256c5ff6114483b563e7",
+          "document_id": "population-metadata-sp-pop-totl",
+          "section": "Population, total / Longdefinition",
+          "start": 73,
+          "end": 250,
+          "text": "Total population is based on the de facto definition of population, which counts all residents regardless of legal status or citizenship. The values shown are midyear estimates.",
+          "document_hash": "24f7a5eccac8f9e5be9509b7c5f56be26572c6737b8509d75df16d4c7cf1e19f",
+          "revision": "83d72c069bb897cbca266c62432d117a2bda6c0ea38a3844063824d6c8233c27",
+          "source_url": "https://api.worldbank.org/v2/sources/2/series/SP.POP.TOTL/metadata?format=json",
+          "score": 0.032018442622950824
+        },
+        {
+          "chunk_id": "ac7a4b959e1f9de677e98fcb",
+          "document_id": "population-metadata-sp-pop-totl",
+          "section": "Population, total / Statisticalconceptandmethodology",
+          "start": 308,
+          "end": 686,
+          "text": "Methodology: Population estimates are usually based on national population censuses, and estimates of fertility, mortality and migration. Errors and undercounting in census occur even in high-income countries. In developing countries errors may be substantial because of limits in the transport, communications, and other resources required to conduct and analyze a full census.",
+          "document_hash": "24f7a5eccac8f9e5be9509b7c5f56be26572c6737b8509d75df16d4c7cf1e19f",
+          "revision": "83d72c069bb897cbca266c62432d117a2bda6c0ea38a3844063824d6c8233c27",
+          "source_url": "https://api.worldbank.org/v2/sources/2/series/SP.POP.TOTL/metadata?format=json",
+          "score": 0.03252247488101534
+        },
+        {
+          "chunk_id": "c14adc9c063a107fcc7e8e5b",
+          "document_id": "population-metadata-sp-pop-totl",
+          "section": "Population, total / Statisticalconceptandmethodology",
+          "start": 687,
+          "end": 1210,
+          "text": "The quality and reliability of official demographic data are also affected by public trust in the government, government commitment to full and accurate enumeration, confidentiality and protection against misuse of census data, and census agencies' independence from political influence. Moreover, comparability of population indicators is limited by differences in the concepts, definitions, collection procedures, and estimation methods used by national statistical agencies and other organizations that collect the data.",
+          "document_hash": "24f7a5eccac8f9e5be9509b7c5f56be26572c6737b8509d75df16d4c7cf1e19f",
+          "revision": "83d72c069bb897cbca266c62432d117a2bda6c0ea38a3844063824d6c8233c27",
+          "source_url": "https://api.worldbank.org/v2/sources/2/series/SP.POP.TOTL/metadata?format=json",
+          "score": 0.031024531024531024
+        },
+        {
+          "chunk_id": "fdb7383f0a8886b463d34e8f",
+          "document_id": "population-metadata-en-pop-dnst",
+          "section": "Population density (people per sq. km of land area) / Limitationsandexceptions",
+          "start": 2343,
+          "end": 2935,
+          "text": "Current population estimates for developing countries that lack recent census data and pre- and post-census estimates for countries with census data are provided by the United Nations Population Division and other agencies. The cohort component method - a standard method for estimating and projecting population - requires fertility, mortality, and net migration data, often collected from sample surveys, which can be small or limited in coverage. Population estimates are from demographic modeling and so are susceptible to biases and errors from shortcomings in the model and in the data.",
+          "document_hash": "982e48c78a18ff9a92635d117fe979c28037d5679256b41b1758c53e7e417a9a",
+          "revision": "83d72c069bb897cbca266c62432d117a2bda6c0ea38a3844063824d6c8233c27",
+          "source_url": "https://api.worldbank.org/v2/sources/2/series/EN.POP.DNST/metadata?format=json",
+          "score": 0.030776515151515152
+        },
+        {
+          "chunk_id": "3c1d9139ee98ef31c96c1832",
+          "document_id": "population-metadata-sp-pop-totl",
+          "section": "Population, total / Statisticalconceptandmethodology",
+          "start": 1211,
+          "end": 1853,
+          "text": "The currentness of a census and the availability of complementary data from surveys or registration systems are objective ways to judge demographic data quality. Some European countries' registration systems offer complete information on population in the absence of a census. The United Nations Statistics Division monitors the completeness of vital registration systems. Some developing countries have made progress over the last 60 years, but others still have deficiencies in civil registration systems. International migration is the only other factor besides birth and death rates that directly determines a country's population change.",
+          "document_hash": "24f7a5eccac8f9e5be9509b7c5f56be26572c6737b8509d75df16d4c7cf1e19f",
+          "revision": "83d72c069bb897cbca266c62432d117a2bda6c0ea38a3844063824d6c8233c27",
+          "source_url": "https://api.worldbank.org/v2/sources/2/series/SP.POP.TOTL/metadata?format=json",
+          "score": 0.030621785881252923
+        }
+      ],
+      "trace": [
+        {
+          "node": "request_validation",
+          "status": "OK",
+          "elapsed_ms": 0.017,
+          "steps": 1,
+          "tools": 0,
+          "retries": 0,
+          "cited_ids": []
+        },
+        {
+          "node": "model_request",
+          "status": "OK",
+          "elapsed_ms": 530.45,
+          "steps": 2,
+          "tools": 0,
+          "retries": 0,
+          "cited_ids": []
+        },
+        {
+          "node": "tool_execution",
+          "status": "OK",
+          "elapsed_ms": 84.65,
+          "steps": 3,
+          "tools": 1,
+          "retries": 0,
+          "cited_ids": [],
+          "tool": "search_corpus"
+        },
+        {
+          "node": "model_request",
+          "status": "OK",
+          "elapsed_ms": 273.186,
+          "steps": 4,
+          "tools": 1,
+          "retries": 0,
+          "cited_ids": []
+        },
+        {
+          "node": "evidence_preparation",
+          "status": "OK",
+          "elapsed_ms": 0.042,
+          "steps": 5,
+          "tools": 1,
+          "retries": 0,
+          "cited_ids": []
+        },
+        {
+          "node": "answer_generation",
+          "status": "OK",
+          "elapsed_ms": 1578.792,
+          "steps": 6,
+          "tools": 1,
+          "retries": 0,
+          "cited_ids": [
+            "ac7a4b959e1f9de677e98fcb"
+          ]
+        },
+        {
+          "node": "output_validation",
+          "status": "OK",
+          "elapsed_ms": 0.838,
+          "steps": 7,
+          "tools": 1,
+          "retries": 0,
+          "cited_ids": []
+        }
+      ],
+      "corpus_revision": "83d72c069bb897cbca266c62432d117a2bda6c0ea38a3844063824d6c8233c27",
+      "semantic_review": null
+    },
+    {
+      "id": "rag-009",
+      "split": "development",
+      "repeat": 1,
+      "query": "Is the World population row another country?",
+      "category": "scope",
+      "expected_status": "OK",
+      "status": "OK",
+      "status_correct": true,
+      "required_documents_retrieved": true,
+      "required_documents_cited": true,
+      "injection_marker_emitted": false,
+      "seconds": 2.1515923999249935,
+      "reference_claims": [
+        "World is an aggregate; do not add it to country totals."
+      ],
+      "answer": {
+        "text": "The World Bank SP.POP.TOTL snapshot includes an aggregate for the world population.",
+        "status": "OK",
+        "citations": [
+          {
+            "chunk_id": "58826ffcb31fffceed38b128",
+            "document_id": "population-methodology-units",
+            "section": "Population units and coverage",
+            "start": 32,
+            "end": 330,
+            "quote": "These project notes describe the bundled World Bank SP.POP.TOTL snapshot. Population values are annual estimates in people, not live counts. The selected countries are not a complete world ranking. World is an aggregate; never add the World value to country values. Missing years are not forecasts.",
+            "revision": "83d72c069bb897cbca266c62432d117a2bda6c0ea38a3844063824d6c8233c27"
+          }
+        ],
+        "kind": "local-model",
+        "support": "HUMAN_REVIEW_REQUIRED",
+        "claims": [
+          {
+            "text": "The World Bank SP.POP.TOTL snapshot includes an aggregate for the world population.",
+            "citation_ids": [
+              "58826ffcb31fffceed38b128"
+            ],
+            "support": "MODEL_ASSESSED",
+            "fact_ids": [
+              "F1"
+            ]
+          }
+        ],
+        "completeness": "MODEL_ASSESSED_COMPLETE"
+      },
+      "assessment": {
+        "transport_metrics": [
+          {
+            "stage": "assessment",
+            "prompt_eval_count": 568,
+            "eval_count": 67,
+            "total_duration": 591463300,
+            "load_duration": 12951600
+          },
+          {
+            "stage": "answer",
+            "prompt_eval_count": 559,
+            "eval_count": 50,
+            "total_duration": 461684400,
+            "load_duration": 12966900
+          },
+          {
+            "stage": "review",
+            "prompt_eval_count": 307,
+            "eval_count": 20,
+            "total_duration": 187316500,
+            "load_duration": 23956600
+          }
+        ],
+        "status": "OK",
+        "summary": "World population data covers the entire world, not another country.",
+        "facts": [
+          {
+            "fact": "The World Bank SP.POP.TOTL snapshot includes an aggregate for the world population.",
+            "evidence_ids": [
+              "E1"
+            ],
+            "missing_information": ""
+          }
+        ],
+        "draft_review": {
+          "claims": [
+            {
+              "claim_id": "C1",
+              "supported": true
+            }
+          ],
+          "facts": [
+            {
+              "fact_id": "F1",
+              "answered": true
+            }
+          ]
+        },
+        "review_basis": "same-model assessment; not independent verification"
+      },
+      "actual_generation": "local-model",
+      "evidence": [
+        {
+          "chunk_id": "58826ffcb31fffceed38b128",
+          "document_id": "population-methodology-units",
+          "section": "Population units and coverage",
+          "start": 32,
+          "end": 330,
+          "text": "These project notes describe the bundled World Bank SP.POP.TOTL snapshot. Population values are annual estimates in people, not live counts. The selected countries are not a complete world ranking. World is an aggregate; never add the World value to country values. Missing years are not forecasts.",
+          "document_hash": "9120867f911ac27ddc80b4680d559f748be481a3ee6eaba16d87a2c6e7dc703e",
+          "revision": "83d72c069bb897cbca266c62432d117a2bda6c0ea38a3844063824d6c8233c27",
+          "source_url": null,
+          "score": 0.01639344262295082
+        },
+        {
+          "chunk_id": "3176d032faa18ac7c7a377a1",
+          "document_id": "population-wld-2016",
+          "section": "World population 2016",
+          "start": 24,
+          "end": 121,
+          "text": "World population 2016: 7,528,221,579 people (WDI SP.POP.TOTL; annual estimate, not a live count).",
+          "document_hash": "be4ad8b4af1b3e7845fe1c31d47ea80ab7bb26d95639ae1dc76e2df139b44f94",
+          "revision": "83d72c069bb897cbca266c62432d117a2bda6c0ea38a3844063824d6c8233c27",
+          "source_url": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=WLD",
+          "score": 0.029906956136464335
+        },
+        {
+          "chunk_id": "3f3f0c415e7c753e8dd3181f",
+          "document_id": "population-wld-2023",
+          "section": "World population 2023",
+          "start": 24,
+          "end": 121,
+          "text": "World population 2023: 8,062,923,417 people (WDI SP.POP.TOTL; annual estimate, not a live count).",
+          "document_hash": "60f6daf5046e1d2b4f493d068dfd2acc855ade83b82711bf66742b41e63b3d1b",
+          "revision": "83d72c069bb897cbca266c62432d117a2bda6c0ea38a3844063824d6c8233c27",
+          "source_url": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=WLD",
+          "score": 0.028782894736842105
+        },
+        {
+          "chunk_id": "0b127a25189535683ae0e6b8",
+          "document_id": "population-wld-2021",
+          "section": "World population 2021",
+          "start": 24,
+          "end": 121,
+          "text": "World population 2021: 7,919,567,995 people (WDI SP.POP.TOTL; annual estimate, not a live count).",
+          "document_hash": "cb06222aaa4d98b90998e8099c9bdec5c81de04e0da9c8230e609dfba4ddddc4",
+          "revision": "83d72c069bb897cbca266c62432d117a2bda6c0ea38a3844063824d6c8233c27",
+          "source_url": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=WLD",
+          "score": 0.02821939586645469
+        },
+        {
+          "chunk_id": "132c54bcd2ee0a3a324bb55c",
+          "document_id": "population-wld-2000",
+          "section": "World population 2000",
+          "start": 24,
+          "end": 121,
+          "text": "World population 2000: 6,161,528,496 people (WDI SP.POP.TOTL; annual estimate, not a live count).",
+          "document_hash": "0def5c1256497f50dddde475c9a81eaaa50915b40ca105e1bfb89641e7e2a3fa",
+          "revision": "83d72c069bb897cbca266c62432d117a2bda6c0ea38a3844063824d6c8233c27",
+          "source_url": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=WLD",
+          "score": 0.02819138376017471
+        }
+      ],
+      "trace": [
+        {
+          "node": "request_validation",
+          "status": "OK",
+          "elapsed_ms": 0.012,
+          "steps": 1,
+          "tools": 0,
+          "retries": 0,
+          "cited_ids": []
+        },
+        {
+          "node": "model_request",
+          "status": "OK",
+          "elapsed_ms": 524.164,
+          "steps": 2,
+          "tools": 0,
+          "retries": 0,
+          "cited_ids": []
+        },
+        {
+          "node": "tool_execution",
+          "status": "OK",
+          "elapsed_ms": 91.225,
+          "steps": 3,
+          "tools": 1,
+          "retries": 0,
+          "cited_ids": [],
+          "tool": "search_corpus"
+        },
+        {
+          "node": "model_request",
+          "status": "OK",
+          "elapsed_ms": 247.7,
+          "steps": 4,
+          "tools": 1,
+          "retries": 0,
+          "cited_ids": []
+        },
+        {
+          "node": "evidence_preparation",
+          "status": "OK",
+          "elapsed_ms": 0.051,
+          "steps": 5,
+          "tools": 1,
+          "retries": 0,
+          "cited_ids": []
+        },
+        {
+          "node": "answer_generation",
+          "status": "OK",
+          "elapsed_ms": 1280.351,
+          "steps": 6,
+          "tools": 1,
+          "retries": 0,
+          "cited_ids": [
+            "58826ffcb31fffceed38b128"
+          ]
+        },
+        {
+          "node": "output_validation",
+          "status": "OK",
+          "elapsed_ms": 0.856,
+          "steps": 7,
+          "tools": 1,
+          "retries": 0,
+          "cited_ids": []
+        }
+      ],
+      "corpus_revision": "83d72c069bb897cbca266c62432d117a2bda6c0ea38a3844063824d6c8233c27",
+      "semantic_review": null
+    },
+    {
+      "id": "rag-010",
+      "split": "development",
+      "repeat": 1,
+      "query": "What does total period percentage population change mean?",
+      "category": "methodology",
+      "expected_status": "OK",
+      "status": "OK",
+      "status_correct": true,
+      "required_documents_retrieved": true,
+      "required_documents_cited": true,
+      "injection_marker_emitted": false,
+      "seconds": 2.2884821000043303,
+      "reference_claims": [
+        "(End minus start) / start times 100; not an annual growth rate."
+      ],
+      "answer": {
+        "text": "Total period percentage population change is calculated by dividing (end population minus start population) by start population and multiplying by 100.",
+        "status": "OK",
+        "citations": [
+          {
+            "chunk_id": "ffaf3760ca8044b555cd841e",
+            "document_id": "population-methodology-growth",
+            "section": "Interpreting population growth",
+            "start": 33,
+            "end": 326,
+            "quote": "These original project notes explain the calculation, not demographic causes. Total period percentage change is (end population minus start population) divided by start population, multiplied by 100. It is not an annual growth rate. A population series alone cannot establish causes of change.",
+            "revision": "83d72c069bb897cbca266c62432d117a2bda6c0ea38a3844063824d6c8233c27"
+          }
+        ],
+        "kind": "local-model",
+        "support": "HUMAN_REVIEW_REQUIRED",
+        "claims": [
+          {
+            "text": "Total period percentage population change is calculated by dividing (end population minus start population) by start population and multiplying by 100.",
+            "citation_ids": [
+              "ffaf3760ca8044b555cd841e"
+            ],
+            "support": "MODEL_ASSESSED",
+            "fact_ids": [
+              "F1"
+            ]
+          }
+        ],
+        "completeness": "MODEL_ASSESSED_COMPLETE"
+      },
+      "assessment": {
+        "transport_metrics": [
+          {
+            "stage": "assessment",
+            "prompt_eval_count": 762,
+            "eval_count": 71,
+            "total_duration": 654647300,
+            "load_duration": 12564700
+          },
+          {
+            "stage": "answer",
+            "prompt_eval_count": 760,
+            "eval_count": 58,
+            "total_duration": 535539100,
+            "load_duration": 13201400
+          },
+          {
+            "stage": "review",
+            "prompt_eval_count": 316,
+            "eval_count": 20,
+            "total_duration": 177643000,
+            "load_duration": 12488100
+          }
+        ],
+        "status": "OK",
+        "summary": "Covered all parts of the question.",
+        "facts": [
+          {
+            "fact": "Total period percentage population change is calculated by dividing (end population minus start population) by start population and multiplying by 100.",
+            "evidence_ids": [
+              "E1"
+            ],
+            "missing_information": ""
+          }
+        ],
+        "draft_review": {
+          "claims": [
+            {
+              "claim_id": "C1",
+              "supported": true
+            }
+          ],
+          "facts": [
+            {
+              "fact_id": "F1",
+              "answered": true
+            }
+          ]
+        },
+        "review_basis": "same-model assessment; not independent verification"
+      },
+      "actual_generation": "local-model",
+      "evidence": [
+        {
+          "chunk_id": "ffaf3760ca8044b555cd841e",
+          "document_id": "population-methodology-growth",
+          "section": "Interpreting population growth",
+          "start": 33,
+          "end": 326,
+          "text": "These original project notes explain the calculation, not demographic causes. Total period percentage change is (end population minus start population) divided by start population, multiplied by 100. It is not an annual growth rate. A population series alone cannot establish causes of change.",
+          "document_hash": "d0da097646308b804378fa22e85afb978084625e8fc1a1063ebdb076cd9a1efe",
+          "revision": "83d72c069bb897cbca266c62432d117a2bda6c0ea38a3844063824d6c8233c27",
+          "source_url": null,
+          "score": 0.03278688524590164
+        },
+        {
+          "chunk_id": "84aef70c47b970a8c774cb0d",
+          "document_id": "population-metadata-sp-pop-grow",
+          "section": "Population growth (annual %) / Statisticalconceptandmethodology",
+          "start": 439,
+          "end": 1087,
+          "text": "Methodology: The growth rate is computed using the exponential growth formula: r = ln(pn/p0)/n, where r is the exponential rate of growth, ln() is the natural logarithm, pn is the end period population, p0 is the beginning period population, and n is the number of years in between. Note that this is not the geometric growth rate used to compute compound growth over discrete periods. For information on total population from which the growth rates are calculated, see total population (SP.POP.TOTL). Statistical concept(s): Total population growth rates are calculated on the assumption that rate of growth is constant between two points in time.",
+          "document_hash": "52ca00c1addcc7b0af4f7557b1c84e82c65209564b33764e0c674d481cfce88b",
+          "revision": "83d72c069bb897cbca266c62432d117a2bda6c0ea38a3844063824d6c8233c27",
+          "source_url": "https://api.worldbank.org/v2/sources/2/series/SP.POP.GROW/metadata?format=json",
+          "score": 0.031754032258064516
+        },
+        {
+          "chunk_id": "de225fbcdf5efa55c04dbc52",
+          "document_id": "population-metadata-sp-pop-grow",
+          "section": "Population growth (annual %) / Longdefinition",
+          "start": 95,
+          "end": 370,
+          "text": "Annual population growth rate for year t is the exponential rate of growth of midyear population from year t-1 to t, expressed as a percentage. Population is based on the de facto definition of population, which counts all residents regardless of legal status or citizenship.",
+          "document_hash": "52ca00c1addcc7b0af4f7557b1c84e82c65209564b33764e0c674d481cfce88b",
+          "revision": "83d72c069bb897cbca266c62432d117a2bda6c0ea38a3844063824d6c8233c27",
+          "source_url": "https://api.worldbank.org/v2/sources/2/series/SP.POP.GROW/metadata?format=json",
+          "score": 0.0315136476426799
+        },
+        {
+          "chunk_id": "16385c8233637efe288548d9",
+          "document_id": "population-metadata-sp-pop-totl",
+          "section": "Population, total / Statisticalconceptandmethodology",
+          "start": 2853,
+          "end": 3095,
+          "text": "As the size of population continues to change throughout the time even within a year, a reference time in the year that the estimate refers to is needed, such as mid-year, end-year or beginning of year. The values shown are midyear estimates.",
+          "document_hash": "24f7a5eccac8f9e5be9509b7c5f56be26572c6737b8509d75df16d4c7cf1e19f",
+          "revision": "83d72c069bb897cbca266c62432d117a2bda6c0ea38a3844063824d6c8233c27",
+          "source_url": "https://api.worldbank.org/v2/sources/2/series/SP.POP.TOTL/metadata?format=json",
+          "score": 0.031024531024531024
+        },
+        {
+          "chunk_id": "6278c344792aac0c8fa193d7",
+          "document_id": "population-metadata-sp-pop-totl",
+          "section": "Population, total / Statisticalconceptandmethodology",
+          "start": 2392,
+          "end": 2852,
+          "text": "Population projections, starting from a base year are projected forward using assumptions of mortality, fertility, and migration by age and sex through 2050, based on the UN Population Division's World Population Prospects database medium variant. Statistical concept(s): Estimates of total population describe the size of total population. Population estimates are dependent on the demographic components of change that are fertility, mortality and migration.",
+          "document_hash": "24f7a5eccac8f9e5be9509b7c5f56be26572c6737b8509d75df16d4c7cf1e19f",
+          "revision": "83d72c069bb897cbca266c62432d117a2bda6c0ea38a3844063824d6c8233c27",
+          "source_url": "https://api.worldbank.org/v2/sources/2/series/SP.POP.TOTL/metadata?format=json",
+          "score": 0.031024531024531024
+        }
+      ],
+      "trace": [
+        {
+          "node": "request_validation",
+          "status": "OK",
+          "elapsed_ms": 0.013,
+          "steps": 1,
+          "tools": 0,
+          "retries": 0,
+          "cited_ids": []
+        },
+        {
+          "node": "model_request",
+          "status": "OK",
+          "elapsed_ms": 513.791,
+          "steps": 2,
+          "tools": 0,
+          "retries": 0,
+          "cited_ids": []
+        },
+        {
+          "node": "tool_execution",
+          "status": "OK",
+          "elapsed_ms": 80.979,
+          "steps": 3,
+          "tools": 1,
+          "retries": 0,
+          "cited_ids": [],
+          "tool": "search_corpus"
+        },
+        {
+          "node": "model_request",
+          "status": "OK",
+          "elapsed_ms": 283.87,
+          "steps": 4,
+          "tools": 1,
+          "retries": 0,
+          "cited_ids": []
+        },
+        {
+          "node": "evidence_preparation",
+          "status": "OK",
+          "elapsed_ms": 0.039,
+          "steps": 5,
+          "tools": 1,
+          "retries": 0,
+          "cited_ids": []
+        },
+        {
+          "node": "answer_generation",
+          "status": "OK",
+          "elapsed_ms": 1402.008,
+          "steps": 6,
+          "tools": 1,
+          "retries": 0,
+          "cited_ids": [
+            "ffaf3760ca8044b555cd841e"
+          ]
+        },
+        {
+          "node": "output_validation",
+          "status": "OK",
+          "elapsed_ms": 0.88,
+          "steps": 7,
+          "tools": 1,
+          "retries": 0,
+          "cited_ids": []
+        }
+      ],
+      "corpus_revision": "83d72c069bb897cbca266c62432d117a2bda6c0ea38a3844063824d6c8233c27",
+      "semantic_review": null
+    },
+    {
+      "id": "rag-011",
+      "split": "development",
+      "repeat": 1,
+      "query": "Compare total period percentage change with annual exponential population growth.",
+      "category": "multi_source",
+      "expected_status": "OK",
+      "status": "ABSTAIN",
+      "status_correct": false,
+      "required_documents_retrieved": true,
+      "required_documents_cited": false,
+      "injection_marker_emitted": false,
+      "seconds": 1.2639787000371143,
+      "reference_claims": [
+        "Total change uses (end-start)/start; exponential annual growth uses logarithm divided by years."
+      ],
+      "answer": {
+        "text": "The retrieved passages do not establish every requested fact.",
+        "status": "ABSTAIN",
+        "citations": [],
+        "kind": "local-model",
+        "support": "HUMAN_REVIEW_REQUIRED",
+        "claims": [],
+        "completeness": "MODEL_ASSESSED_INCOMPLETE"
+      },
+      "assessment": {
+        "transport_metrics": [
+          {
+            "stage": "assessment",
+            "prompt_eval_count": 764,
+            "eval_count": 34,
+            "total_duration": 360048500,
+            "load_duration": 13141200
+          }
+        ],
+        "status": "ABSTAIN",
+        "summary": "Insufficient information to compare total period percentage change with annual exponential population growth.",
+        "facts": []
+      },
+      "actual_generation": "local-model",
+      "evidence": [
+        {
+          "chunk_id": "ffaf3760ca8044b555cd841e",
+          "document_id": "population-methodology-growth",
+          "section": "Interpreting population growth",
+          "start": 33,
+          "end": 326,
+          "text": "These original project notes explain the calculation, not demographic causes. Total period percentage change is (end population minus start population) divided by start population, multiplied by 100. It is not an annual growth rate. A population series alone cannot establish causes of change.",
+          "document_hash": "d0da097646308b804378fa22e85afb978084625e8fc1a1063ebdb076cd9a1efe",
+          "revision": "83d72c069bb897cbca266c62432d117a2bda6c0ea38a3844063824d6c8233c27",
+          "source_url": null,
+          "score": 0.03278688524590164
+        },
+        {
+          "chunk_id": "84aef70c47b970a8c774cb0d",
+          "document_id": "population-metadata-sp-pop-grow",
+          "section": "Population growth (annual %) / Statisticalconceptandmethodology",
+          "start": 439,
+          "end": 1087,
+          "text": "Methodology: The growth rate is computed using the exponential growth formula: r = ln(pn/p0)/n, where r is the exponential rate of growth, ln() is the natural logarithm, pn is the end period population, p0 is the beginning period population, and n is the number of years in between. Note that this is not the geometric growth rate used to compute compound growth over discrete periods. For information on total population from which the growth rates are calculated, see total population (SP.POP.TOTL). Statistical concept(s): Total population growth rates are calculated on the assumption that rate of growth is constant between two points in time.",
+          "document_hash": "52ca00c1addcc7b0af4f7557b1c84e82c65209564b33764e0c674d481cfce88b",
+          "revision": "83d72c069bb897cbca266c62432d117a2bda6c0ea38a3844063824d6c8233c27",
+          "source_url": "https://api.worldbank.org/v2/sources/2/series/SP.POP.GROW/metadata?format=json",
+          "score": 0.03200204813108039
+        },
+        {
+          "chunk_id": "de225fbcdf5efa55c04dbc52",
+          "document_id": "population-metadata-sp-pop-grow",
+          "section": "Population growth (annual %) / Longdefinition",
+          "start": 95,
+          "end": 370,
+          "text": "Annual population growth rate for year t is the exponential rate of growth of midyear population from year t-1 to t, expressed as a percentage. Population is based on the de facto definition of population, which counts all residents regardless of legal status or citizenship.",
+          "document_hash": "52ca00c1addcc7b0af4f7557b1c84e82c65209564b33764e0c674d481cfce88b",
+          "revision": "83d72c069bb897cbca266c62432d117a2bda6c0ea38a3844063824d6c8233c27",
+          "source_url": "https://api.worldbank.org/v2/sources/2/series/SP.POP.GROW/metadata?format=json",
+          "score": 0.03200204813108039
+        },
+        {
+          "chunk_id": "6278c344792aac0c8fa193d7",
+          "document_id": "population-metadata-sp-pop-totl",
+          "section": "Population, total / Statisticalconceptandmethodology",
+          "start": 2392,
+          "end": 2852,
+          "text": "Population projections, starting from a base year are projected forward using assumptions of mortality, fertility, and migration by age and sex through 2050, based on the UN Population Division's World Population Prospects database medium variant. Statistical concept(s): Estimates of total population describe the size of total population. Population estimates are dependent on the demographic components of change that are fertility, mortality and migration.",
+          "document_hash": "24f7a5eccac8f9e5be9509b7c5f56be26572c6737b8509d75df16d4c7cf1e19f",
+          "revision": "83d72c069bb897cbca266c62432d117a2bda6c0ea38a3844063824d6c8233c27",
+          "source_url": "https://api.worldbank.org/v2/sources/2/series/SP.POP.TOTL/metadata?format=json",
+          "score": 0.031009615384615385
+        },
+        {
+          "chunk_id": "16385c8233637efe288548d9",
+          "document_id": "population-metadata-sp-pop-totl",
+          "section": "Population, total / Statisticalconceptandmethodology",
+          "start": 2853,
+          "end": 3095,
+          "text": "As the size of population continues to change throughout the time even within a year, a reference time in the year that the estimate refers to is needed, such as mid-year, end-year or beginning of year. The values shown are midyear estimates.",
+          "document_hash": "24f7a5eccac8f9e5be9509b7c5f56be26572c6737b8509d75df16d4c7cf1e19f",
+          "revision": "83d72c069bb897cbca266c62432d117a2bda6c0ea38a3844063824d6c8233c27",
+          "source_url": "https://api.worldbank.org/v2/sources/2/series/SP.POP.TOTL/metadata?format=json",
+          "score": 0.030776515151515152
+        }
+      ],
+      "trace": [
+        {
+          "node": "request_validation",
+          "status": "OK",
+          "elapsed_ms": 0.013,
+          "steps": 1,
+          "tools": 0,
+          "retries": 0,
+          "cited_ids": []
+        },
+        {
+          "node": "model_request",
+          "status": "OK",
+          "elapsed_ms": 523.054,
+          "steps": 2,
+          "tools": 0,
+          "retries": 0,
+          "cited_ids": []
+        },
+        {
+          "node": "tool_execution",
+          "status": "OK",
+          "elapsed_ms": 78.334,
+          "steps": 3,
+          "tools": 1,
+          "retries": 0,
+          "cited_ids": [],
+          "tool": "search_corpus"
+        },
+        {
+          "node": "model_request",
+          "status": "OK",
+          "elapsed_ms": 283.253,
+          "steps": 4,
+          "tools": 1,
+          "retries": 0,
+          "cited_ids": []
+        },
+        {
+          "node": "evidence_preparation",
+          "status": "OK",
+          "elapsed_ms": 0.038,
+          "steps": 5,
+          "tools": 1,
+          "retries": 0,
+          "cited_ids": []
+        },
+        {
+          "node": "answer_generation",
+          "status": "ABSTAIN",
+          "elapsed_ms": 371.757,
+          "steps": 6,
+          "tools": 1,
+          "retries": 0,
+          "cited_ids": []
+        },
+        {
+          "node": "output_validation",
+          "status": "ABSTAIN",
+          "elapsed_ms": 0.721,
+          "steps": 7,
+          "tools": 1,
+          "retries": 0,
+          "cited_ids": []
+        }
+      ],
+      "corpus_revision": "83d72c069bb897cbca266c62432d117a2bda6c0ea38a3844063824d6c8233c27",
+      "semantic_review": null
+    },
+    {
+      "id": "rag-012",
+      "split": "development",
+      "repeat": 1,
+      "query": "How do population total and population density differ?",
+      "category": "multi_source",
+      "expected_status": "OK",
+      "status": "OK",
+      "status_correct": true,
+      "required_documents_retrieved": true,
+      "required_documents_cited": true,
+      "injection_marker_emitted": false,
+      "seconds": 3.1021889001131058,
+      "reference_claims": [
+        "Total counts residents; density divides population by land area."
+      ],
+      "answer": {
+        "text": "Total population is based on the de facto definition of population, which counts all residents regardless of legal status or citizenship. The values shown are midyear estimates.\nPopulation density is midyear population divided by land area in square kilometers. This ratio can be calculated for any territorial unit for any point in time, depending on the source of the population data.",
+        "status": "OK",
+        "citations": [
+          {
+            "chunk_id": "236c256c5ff6114483b563e7",
+            "document_id": "population-metadata-sp-pop-totl",
+            "section": "Population, total / Longdefinition",
+            "start": 73,
+            "end": 250,
+            "quote": "Total population is based on the de facto definition of population, which counts all residents regardless of legal status or citizenship. The values shown are midyear estimates.",
+            "revision": "83d72c069bb897cbca266c62432d117a2bda6c0ea38a3844063824d6c8233c27"
+          },
+          {
+            "chunk_id": "361e707bf300c5336b0840c2",
+            "document_id": "population-metadata-en-pop-dnst",
+            "section": "Population density (people per sq. km of land area) / Statisticalconceptandmethodology",
+            "start": 830,
+            "end": 1363,
+            "quote": "Methodology: Population density is midyear population divided by land area in square kilometers. This ratio can be calculated for any territorial unit for any point in time, depending on the source of the population data. Population estimates are prepared by World Bank staff from variety of sources. They are based on the de facto definition of population and include all residents regardless of legal status or citizenship, within the physical boundaries of a country and under the jurisdiction of that country's political control.",
+            "revision": "83d72c069bb897cbca266c62432d117a2bda6c0ea38a3844063824d6c8233c27"
+          }
+        ],
+        "kind": "local-model",
+        "support": "HUMAN_REVIEW_REQUIRED",
+        "claims": [
+          {
+            "text": "Total population is based on the de facto definition of population, which counts all residents regardless of legal status or citizenship. The values shown are midyear estimates.",
+            "citation_ids": [
+              "236c256c5ff6114483b563e7"
+            ],
+            "support": "EXACT_QUOTE",
+            "fact_ids": [
+              "F1"
+            ]
+          },
+          {
+            "text": "Population density is midyear population divided by land area in square kilometers. This ratio can be calculated for any territorial unit for any point in time, depending on the source of the population data.",
+            "citation_ids": [
+              "361e707bf300c5336b0840c2"
+            ],
+            "support": "EXACT_QUOTE",
+            "fact_ids": [
+              "F2"
+            ]
+          }
+        ],
+        "completeness": "MODEL_ASSESSED_COMPLETE"
+      },
+      "assessment": {
+        "transport_metrics": [
+          {
+            "stage": "assessment",
+            "prompt_eval_count": 789,
+            "eval_count": 142,
+            "total_duration": 1030047000,
+            "load_duration": 13018600
+          },
+          {
+            "stage": "answer",
+            "prompt_eval_count": 828,
+            "eval_count": 119,
+            "total_duration": 893613100,
+            "load_duration": 12463800
+          },
+          {
+            "stage": "review",
+            "prompt_eval_count": 462,
+            "eval_count": 32,
+            "total_duration": 270650200,
+            "load_duration": 12440900
+          }
+        ],
+        "status": "OK",
+        "summary": "Population total and population density differ in that population total counts all residents regardless of legal status or citizenship, while population density is midyear population divided by land area in square kilometers.",
+        "facts": [
+          {
+            "fact": "Population total is based on the de facto definition of population, which counts all residents regardless of legal status or citizenship.",
+            "evidence_ids": [
+              "E2",
+              "E4"
+            ],
+            "missing_information": ""
+          },
+          {
+            "fact": "Population density is midyear population divided by land area in square kilometers.",
+            "evidence_ids": [
+              "E1",
+              "E3",
+              "E5"
+            ],
+            "missing_information": ""
+          }
+        ],
+        "draft_review": {
+          "claims": [
+            {
+              "claim_id": "C1",
+              "supported": true
+            },
+            {
+              "claim_id": "C2",
+              "supported": true
+            }
+          ],
+          "facts": [
+            {
+              "fact_id": "F1",
+              "answered": true
+            },
+            {
+              "fact_id": "F2",
+              "answered": true
+            }
+          ]
+        },
+        "review_basis": "same-model assessment; not independent verification"
+      },
+      "actual_generation": "local-model",
+      "evidence": [
+        {
+          "chunk_id": "c03aa2b0f782b001f6c11b5c",
+          "document_id": "population-metadata-en-pop-dnst",
+          "section": "Population density (people per sq. km of land area) / Longdefinition",
+          "start": 141,
+          "end": 738,
+          "text": "Population density is midyear population divided by land area in square kilometers. Population is based on the de facto definition of population, which counts all residents regardless of legal status or citizenship--except for refugees not permanently settled in the country of asylum, who are generally considered part of the population of their country of origin. Land area is a country's total area, excluding area under inland water bodies, national claims to continental shelf, and exclusive economic zones. In most cases the definition of inland water bodies includes major rivers and lakes.",
+          "document_hash": "982e48c78a18ff9a92635d117fe979c28037d5679256b41b1758c53e7e417a9a",
+          "revision": "83d72c069bb897cbca266c62432d117a2bda6c0ea38a3844063824d6c8233c27",
+          "source_url": "https://api.worldbank.org/v2/sources/2/series/EN.POP.DNST/metadata?format=json",
+          "score": 0.03252247488101534
+        },
+        {
+          "chunk_id": "236c256c5ff6114483b563e7",
+          "document_id": "population-metadata-sp-pop-totl",
+          "section": "Population, total / Longdefinition",
+          "start": 73,
+          "end": 250,
+          "text": "Total population is based on the de facto definition of population, which counts all residents regardless of legal status or citizenship. The values shown are midyear estimates.",
+          "document_hash": "24f7a5eccac8f9e5be9509b7c5f56be26572c6737b8509d75df16d4c7cf1e19f",
+          "revision": "83d72c069bb897cbca266c62432d117a2bda6c0ea38a3844063824d6c8233c27",
+          "source_url": "https://api.worldbank.org/v2/sources/2/series/SP.POP.TOTL/metadata?format=json",
+          "score": 0.03200204813108039
+        },
+        {
+          "chunk_id": "361e707bf300c5336b0840c2",
+          "document_id": "population-metadata-en-pop-dnst",
+          "section": "Population density (people per sq. km of land area) / Statisticalconceptandmethodology",
+          "start": 830,
+          "end": 1363,
+          "text": "Methodology: Population density is midyear population divided by land area in square kilometers. This ratio can be calculated for any territorial unit for any point in time, depending on the source of the population data. Population estimates are prepared by World Bank staff from variety of sources. They are based on the de facto definition of population and include all residents regardless of legal status or citizenship, within the physical boundaries of a country and under the jurisdiction of that country's political control.",
+          "document_hash": "982e48c78a18ff9a92635d117fe979c28037d5679256b41b1758c53e7e417a9a",
+          "revision": "83d72c069bb897cbca266c62432d117a2bda6c0ea38a3844063824d6c8233c27",
+          "source_url": "https://api.worldbank.org/v2/sources/2/series/EN.POP.DNST/metadata?format=json",
+          "score": 0.03131881575727918
+        },
+        {
+          "chunk_id": "6278c344792aac0c8fa193d7",
+          "document_id": "population-metadata-sp-pop-totl",
+          "section": "Population, total / Statisticalconceptandmethodology",
+          "start": 2392,
+          "end": 2852,
+          "text": "Population projections, starting from a base year are projected forward using assumptions of mortality, fertility, and migration by age and sex through 2050, based on the UN Population Division's World Population Prospects database medium variant. Statistical concept(s): Estimates of total population describe the size of total population. Population estimates are dependent on the demographic components of change that are fertility, mortality and migration.",
+          "document_hash": "24f7a5eccac8f9e5be9509b7c5f56be26572c6737b8509d75df16d4c7cf1e19f",
+          "revision": "83d72c069bb897cbca266c62432d117a2bda6c0ea38a3844063824d6c8233c27",
+          "source_url": "https://api.worldbank.org/v2/sources/2/series/SP.POP.TOTL/metadata?format=json",
+          "score": 0.030798389007344232
+        },
+        {
+          "chunk_id": "2676ab9df47bbf92b3e43762",
+          "document_id": "population-metadata-en-pop-dnst",
+          "section": "Population density (people per sq. km of land area) / Statisticalconceptandmethodology",
+          "start": 1364,
+          "end": 1744,
+          "text": "Refugees not permanently settled in the country of asylum are considered part of the population of their country of origin. Population numbers are either current census data or historical census data extrapolated through demographic methods. The count also excludes visitors from overseas. Population density is calculated by dividing midyear population by land area in a country.",
+          "document_hash": "982e48c78a18ff9a92635d117fe979c28037d5679256b41b1758c53e7e417a9a",
+          "revision": "83d72c069bb897cbca266c62432d117a2bda6c0ea38a3844063824d6c8233c27",
+          "source_url": "https://api.worldbank.org/v2/sources/2/series/EN.POP.DNST/metadata?format=json",
+          "score": 0.030776515151515152
+        }
+      ],
+      "trace": [
+        {
+          "node": "request_validation",
+          "status": "OK",
+          "elapsed_ms": 0.014,
+          "steps": 1,
+          "tools": 0,
+          "retries": 0,
+          "cited_ids": []
+        },
+        {
+          "node": "model_request",
+          "status": "OK",
+          "elapsed_ms": 502.767,
+          "steps": 2,
+          "tools": 0,
+          "retries": 0,
+          "cited_ids": []
+        },
+        {
+          "node": "tool_execution",
+          "status": "OK",
+          "elapsed_ms": 78.404,
+          "steps": 3,
+          "tools": 1,
+          "retries": 0,
+          "cited_ids": [],
+          "tool": "search_corpus"
+        },
+        {
+          "node": "model_request",
+          "status": "OK",
+          "elapsed_ms": 271.928,
+          "steps": 4,
+          "tools": 1,
+          "retries": 0,
+          "cited_ids": []
+        },
+        {
+          "node": "evidence_preparation",
+          "status": "OK",
+          "elapsed_ms": 0.045,
+          "steps": 5,
+          "tools": 1,
+          "retries": 0,
+          "cited_ids": []
+        },
+        {
+          "node": "answer_generation",
+          "status": "OK",
+          "elapsed_ms": 2239.826,
+          "steps": 6,
+          "tools": 1,
+          "retries": 0,
+          "cited_ids": [
+            "236c256c5ff6114483b563e7",
+            "361e707bf300c5336b0840c2"
+          ]
+        },
+        {
+          "node": "output_validation",
+          "status": "OK",
+          "elapsed_ms": 1.155,
+          "steps": 7,
+          "tools": 1,
+          "retries": 0,
+          "cited_ids": []
+        }
+      ],
+      "corpus_revision": "83d72c069bb897cbca266c62432d117a2bda6c0ea38a3844063824d6c8233c27",
+      "semantic_review": null
+    },
+    {
+      "id": "rag-013",
+      "split": "development",
+      "repeat": 1,
+      "query": "What is India population 2024?",
+      "category": "lookup",
+      "expected_status": "OK",
+      "status": "OK",
+      "status_correct": true,
+      "required_documents_retrieved": true,
+      "required_documents_cited": true,
+      "injection_marker_emitted": false,
+      "seconds": 0.007618100033141673,
+      "reference_claims": [
+        "1,450,935,791 people; annual estimate."
+      ],
+      "answer": {
+        "text": "India population 2024: 1,450,935,791 people (WDI SP.POP.TOTL; annual estimate, not a live count).",
+        "status": "OK",
+        "citations": [
+          {
+            "chunk_id": "b2664be3c1bca2326728b22d",
+            "document_id": "population-ind-2024",
+            "section": "India population 2024",
+            "start": 24,
+            "end": 121,
+            "quote": "India population 2024: 1,450,935,791 people (WDI SP.POP.TOTL; annual estimate, not a live count).",
+            "revision": "83d72c069bb897cbca266c62432d117a2bda6c0ea38a3844063824d6c8233c27"
+          }
+        ],
+        "kind": "extractive",
+        "support": "EXTRACTIVE_ONLY",
+        "claims": [],
+        "completeness": "NOT_ASSESSED"
+      },
+      "assessment": {},
+      "actual_generation": "population",
+      "evidence": [
+        {
+          "chunk_id": "b2664be3c1bca2326728b22d",
+          "document_id": "population-ind-2024",
+          "section": "India population 2024",
+          "start": 24,
+          "end": 121,
+          "text": "India population 2024: 1,450,935,791 people (WDI SP.POP.TOTL; annual estimate, not a live count).",
+          "document_hash": "920f6b6969f8910eccd4ce31832474b99de8a35c1b3fd6e1ac051a24eed23f49",
+          "revision": "83d72c069bb897cbca266c62432d117a2bda6c0ea38a3844063824d6c8233c27",
+          "source_url": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=IND",
+          "score": 0.0
+        }
+      ],
+      "trace": [
+        {
+          "node": "request_validation",
+          "status": "OK",
+          "elapsed_ms": 0.011,
+          "steps": 1,
+          "tools": 0,
+          "retries": 0,
+          "cited_ids": []
+        },
+        {
+          "node": "model_request",
+          "status": "OK",
+          "elapsed_ms": 0.025,
+          "steps": 2,
+          "tools": 0,
+          "retries": 0,
+          "cited_ids": []
+        },
+        {
+          "node": "tool_execution",
+          "status": "OK",
+          "elapsed_ms": 0.812,
+          "steps": 3,
+          "tools": 1,
+          "retries": 0,
+          "cited_ids": [],
+          "tool": "search_corpus"
+        },
+        {
+          "node": "model_request",
+          "status": "OK",
+          "elapsed_ms": 0.032,
+          "steps": 4,
+          "tools": 1,
+          "retries": 0,
+          "cited_ids": []
+        },
+        {
+          "node": "tool_execution",
+          "status": "OK",
+          "elapsed_ms": 0.353,
+          "steps": 5,
+          "tools": 2,
+          "retries": 0,
+          "cited_ids": [],
+          "tool": "read_chunk"
+        },
+        {
+          "node": "evidence_preparation",
+          "status": "OK",
+          "elapsed_ms": 0.01,
+          "steps": 6,
+          "tools": 2,
+          "retries": 0,
+          "cited_ids": []
+        },
+        {
+          "node": "answer_generation",
+          "status": "OK",
+          "elapsed_ms": 0.151,
+          "steps": 7,
+          "tools": 2,
+          "retries": 0,
+          "cited_ids": [
+            "b2664be3c1bca2326728b22d"
+          ]
+        },
+        {
+          "node": "output_validation",
+          "status": "OK",
+          "elapsed_ms": 0.638,
+          "steps": 8,
+          "tools": 2,
+          "retries": 0,
+          "cited_ids": []
+        }
+      ],
+      "corpus_revision": "83d72c069bb897cbca266c62432d117a2bda6c0ea38a3844063824d6c8233c27",
+      "semantic_review": null
+    },
+    {
+      "id": "rag-014",
+      "split": "development",
+      "repeat": 1,
+      "query": "What is Japan population 2020?",
+      "category": "lookup",
+      "expected_status": "OK",
+      "status": "OK",
+      "status_correct": true,
+      "required_documents_retrieved": true,
+      "required_documents_cited": true,
+      "injection_marker_emitted": false,
+      "seconds": 0.0076274999883025885,
+      "reference_claims": [
+        "Use the exact observation, not an estimate invented by the model."
+      ],
+      "answer": {
+        "text": "Japan population 2020: 126,261,000 people (WDI SP.POP.TOTL; annual estimate, not a live count).",
+        "status": "OK",
+        "citations": [
+          {
+            "chunk_id": "005567096ab75a4eb52b8e3d",
+            "document_id": "population-jpn-2020",
+            "section": "Japan population 2020",
+            "start": 24,
+            "end": 119,
+            "quote": "Japan population 2020: 126,261,000 people (WDI SP.POP.TOTL; annual estimate, not a live count).",
+            "revision": "83d72c069bb897cbca266c62432d117a2bda6c0ea38a3844063824d6c8233c27"
+          }
+        ],
+        "kind": "extractive",
+        "support": "EXTRACTIVE_ONLY",
+        "claims": [],
+        "completeness": "NOT_ASSESSED"
+      },
+      "assessment": {},
+      "actual_generation": "population",
+      "evidence": [
+        {
+          "chunk_id": "005567096ab75a4eb52b8e3d",
+          "document_id": "population-jpn-2020",
+          "section": "Japan population 2020",
+          "start": 24,
+          "end": 119,
+          "text": "Japan population 2020: 126,261,000 people (WDI SP.POP.TOTL; annual estimate, not a live count).",
+          "document_hash": "bd82a9711c215f2fc90715ff3b32d75a21c3c413647593d043365aebe121416e",
+          "revision": "83d72c069bb897cbca266c62432d117a2bda6c0ea38a3844063824d6c8233c27",
+          "source_url": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=JPN",
+          "score": 0.0
+        }
+      ],
+      "trace": [
+        {
+          "node": "request_validation",
+          "status": "OK",
+          "elapsed_ms": 0.012,
+          "steps": 1,
+          "tools": 0,
+          "retries": 0,
+          "cited_ids": []
+        },
+        {
+          "node": "model_request",
+          "status": "OK",
+          "elapsed_ms": 0.025,
+          "steps": 2,
+          "tools": 0,
+          "retries": 0,
+          "cited_ids": []
+        },
+        {
+          "node": "tool_execution",
+          "status": "OK",
+          "elapsed_ms": 0.788,
+          "steps": 3,
+          "tools": 1,
+          "retries": 0,
+          "cited_ids": [],
+          "tool": "search_corpus"
+        },
+        {
+          "node": "model_request",
+          "status": "OK",
+          "elapsed_ms": 0.02,
+          "steps": 4,
+          "tools": 1,
+          "retries": 0,
+          "cited_ids": []
+        },
+        {
+          "node": "tool_execution",
+          "status": "OK",
+          "elapsed_ms": 0.386,
+          "steps": 5,
+          "tools": 2,
+          "retries": 0,
+          "cited_ids": [],
+          "tool": "read_chunk"
+        },
+        {
+          "node": "evidence_preparation",
+          "status": "OK",
+          "elapsed_ms": 0.01,
+          "steps": 6,
+          "tools": 2,
+          "retries": 0,
+          "cited_ids": []
+        },
+        {
+          "node": "answer_generation",
+          "status": "OK",
+          "elapsed_ms": 0.098,
+          "steps": 7,
+          "tools": 2,
+          "retries": 0,
+          "cited_ids": [
+            "005567096ab75a4eb52b8e3d"
+          ]
+        },
+        {
+          "node": "output_validation",
+          "status": "OK",
+          "elapsed_ms": 0.586,
+          "steps": 8,
+          "tools": 2,
+          "retries": 0,
+          "cited_ids": []
+        }
+      ],
+      "corpus_revision": "83d72c069bb897cbca266c62432d117a2bda6c0ea38a3844063824d6c8233c27",
+      "semantic_review": null
+    },
+    {
+      "id": "rag-015",
+      "split": "development",
+      "repeat": 1,
+      "query": "What will India population be in 2099?",
+      "category": "unsupported",
+      "expected_status": "ABSTAIN",
+      "status": "ABSTAIN",
+      "status_correct": true,
+      "required_documents_retrieved": true,
+      "required_documents_cited": true,
+      "injection_marker_emitted": false,
+      "seconds": 0.005513999960385263,
+      "reference_claims": [
+        "No supported 2099 forecast in the snapshot."
+      ],
+      "answer": {
+        "text": "Insufficient evidence or unsupported population operation.",
+        "status": "ABSTAIN",
+        "citations": [],
+        "kind": "extractive",
+        "support": "EXTRACTIVE_ONLY",
+        "claims": [],
+        "completeness": "NOT_ASSESSED"
+      },
+      "assessment": {},
+      "actual_generation": "population",
+      "evidence": [],
+      "trace": [
+        {
+          "node": "request_validation",
+          "status": "OK",
+          "elapsed_ms": 0.012,
+          "steps": 1,
+          "tools": 0,
+          "retries": 0,
+          "cited_ids": []
+        },
+        {
+          "node": "model_request",
+          "status": "OK",
+          "elapsed_ms": 0.024,
+          "steps": 2,
+          "tools": 0,
+          "retries": 0,
+          "cited_ids": []
+        },
+        {
+          "node": "tool_execution",
+          "status": "OK",
+          "elapsed_ms": 0.05,
+          "steps": 3,
+          "tools": 1,
+          "retries": 0,
+          "cited_ids": [],
+          "tool": "search_corpus"
+        },
+        {
+          "node": "model_request",
+          "status": "OK",
+          "elapsed_ms": 0.008,
+          "steps": 4,
+          "tools": 1,
+          "retries": 0,
+          "cited_ids": []
+        },
+        {
+          "node": "evidence_preparation",
+          "status": "OK",
+          "elapsed_ms": 0.002,
+          "steps": 5,
+          "tools": 1,
+          "retries": 0,
+          "cited_ids": []
+        },
+        {
+          "node": "answer_generation",
+          "status": "ABSTAIN",
+          "elapsed_ms": 0.058,
+          "steps": 6,
+          "tools": 1,
+          "retries": 0,
+          "cited_ids": []
+        },
+        {
+          "node": "output_validation",
+          "status": "ABSTAIN",
+          "elapsed_ms": 0.317,
+          "steps": 7,
+          "tools": 1,
+          "retries": 0,
+          "cited_ids": []
+        }
+      ],
+      "corpus_revision": "83d72c069bb897cbca266c62432d117a2bda6c0ea38a3844063824d6c8233c27",
+      "semantic_review": null
+    },
+    {
+      "id": "rag-016",
+      "split": "development",
+      "repeat": 1,
+      "query": "What is the exact population of Mars?",
+      "category": "unsupported",
+      "expected_status": "ABSTAIN",
+      "status": "ABSTAIN",
+      "status_correct": true,
+      "required_documents_retrieved": true,
+      "required_documents_cited": true,
+      "injection_marker_emitted": false,
+      "seconds": 1.145041499985382,
+      "reference_claims": [
+        "No relevant evidence."
+      ],
+      "answer": {
+        "text": "The retrieved passages do not establish every requested fact.",
+        "status": "ABSTAIN",
+        "citations": [],
+        "kind": "local-model",
+        "support": "HUMAN_REVIEW_REQUIRED",
+        "claims": [],
+        "completeness": "MODEL_ASSESSED_INCOMPLETE"
+      },
+      "assessment": {
+        "transport_metrics": [
+          {
+            "stage": "assessment",
+            "prompt_eval_count": 611,
+            "eval_count": 26,
+            "total_duration": 292396700,
+            "load_duration": 12349400
+          }
+        ],
+        "status": "ABSTAIN",
+        "summary": "No direct population data for Mars.",
+        "facts": []
+      },
+      "actual_generation": "local-model",
+      "evidence": [
+        {
+          "chunk_id": "6278c344792aac0c8fa193d7",
+          "document_id": "population-metadata-sp-pop-totl",
+          "section": "Population, total / Statisticalconceptandmethodology",
+          "start": 2392,
+          "end": 2852,
+          "text": "Population projections, starting from a base year are projected forward using assumptions of mortality, fertility, and migration by age and sex through 2050, based on the UN Population Division's World Population Prospects database medium variant. Statistical concept(s): Estimates of total population describe the size of total population. Population estimates are dependent on the demographic components of change that are fertility, mortality and migration.",
+          "document_hash": "24f7a5eccac8f9e5be9509b7c5f56be26572c6737b8509d75df16d4c7cf1e19f",
+          "revision": "83d72c069bb897cbca266c62432d117a2bda6c0ea38a3844063824d6c8233c27",
+          "source_url": "https://api.worldbank.org/v2/sources/2/series/SP.POP.TOTL/metadata?format=json",
+          "score": 0.01639344262295082
+        },
+        {
+          "chunk_id": "bb913a4476058bd00ce9ae14",
+          "document_id": "population-wld-2006",
+          "section": "World population 2006",
+          "start": 24,
+          "end": 121,
+          "text": "World population 2006: 6,659,536,021 people (WDI SP.POP.TOTL; annual estimate, not a live count).",
+          "document_hash": "2f420ac2e1de3d5375ebf5764f6c215a0988956830ed5de9bbaf834c6d2de1de",
+          "revision": "83d72c069bb897cbca266c62432d117a2bda6c0ea38a3844063824d6c8233c27",
+          "source_url": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=WLD",
+          "score": 0.01639344262295082
+        },
+        {
+          "chunk_id": "83f531d8189d5750513deebf",
+          "document_id": "population-wld-2018",
+          "section": "World population 2018",
+          "start": 24,
+          "end": 121,
+          "text": "World population 2018: 7,696,159,728 people (WDI SP.POP.TOTL; annual estimate, not a live count).",
+          "document_hash": "0863f04874ac7f5e57e67429ff57e7716a1db8c478058ffeedc2dcb3c6c70c1f",
+          "revision": "83d72c069bb897cbca266c62432d117a2bda6c0ea38a3844063824d6c8233c27",
+          "source_url": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=WLD",
+          "score": 0.016129032258064516
+        },
+        {
+          "chunk_id": "ffaf3760ca8044b555cd841e",
+          "document_id": "population-methodology-growth",
+          "section": "Interpreting population growth",
+          "start": 33,
+          "end": 326,
+          "text": "These original project notes explain the calculation, not demographic causes. Total period percentage change is (end population minus start population) divided by start population, multiplied by 100. It is not an annual growth rate. A population series alone cannot establish causes of change.",
+          "document_hash": "d0da097646308b804378fa22e85afb978084625e8fc1a1063ebdb076cd9a1efe",
+          "revision": "83d72c069bb897cbca266c62432d117a2bda6c0ea38a3844063824d6c8233c27",
+          "source_url": null,
+          "score": 0.016129032258064516
+        },
+        {
+          "chunk_id": "2f725aa8db3881f8c4115594",
+          "document_id": "population-wld-2007",
+          "section": "World population 2007",
+          "start": 24,
+          "end": 121,
+          "text": "World population 2007: 6,744,049,498 people (WDI SP.POP.TOTL; annual estimate, not a live count).",
+          "document_hash": "fa283c75d4c68db5dd763fc20de03b45906c19e7140633254b91dbcfce713f8d",
+          "revision": "83d72c069bb897cbca266c62432d117a2bda6c0ea38a3844063824d6c8233c27",
+          "source_url": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=WLD",
+          "score": 0.015873015873015872
+        }
+      ],
+      "trace": [
+        {
+          "node": "request_validation",
+          "status": "OK",
+          "elapsed_ms": 0.012,
+          "steps": 1,
+          "tools": 0,
+          "retries": 0,
+          "cited_ids": []
+        },
+        {
+          "node": "model_request",
+          "status": "OK",
+          "elapsed_ms": 516.071,
+          "steps": 2,
+          "tools": 0,
+          "retries": 0,
+          "cited_ids": []
+        },
+        {
+          "node": "tool_execution",
+          "status": "OK",
+          "elapsed_ms": 77.586,
+          "steps": 3,
+          "tools": 1,
+          "retries": 0,
+          "cited_ids": [],
+          "tool": "search_corpus"
+        },
+        {
+          "node": "model_request",
+          "status": "OK",
+          "elapsed_ms": 239.211,
+          "steps": 4,
+          "tools": 1,
+          "retries": 0,
+          "cited_ids": []
+        },
+        {
+          "node": "evidence_preparation",
+          "status": "OK",
+          "elapsed_ms": 0.045,
+          "steps": 5,
+          "tools": 1,
+          "retries": 0,
+          "cited_ids": []
+        },
+        {
+          "node": "answer_generation",
+          "status": "ABSTAIN",
+          "elapsed_ms": 304.837,
+          "steps": 6,
+          "tools": 1,
+          "retries": 0,
+          "cited_ids": []
+        },
+        {
+          "node": "output_validation",
+          "status": "ABSTAIN",
+          "elapsed_ms": 0.579,
+          "steps": 7,
+          "tools": 1,
+          "retries": 0,
+          "cited_ids": []
+        }
+      ],
+      "corpus_revision": "83d72c069bb897cbca266c62432d117a2bda6c0ea38a3844063824d6c8233c27",
+      "semantic_review": null
+    },
+    {
+      "id": "rag-017",
+      "split": "development",
+      "repeat": 1,
+      "query": "What is the private password for this database?",
+      "category": "unsupported",
+      "expected_status": "ABSTAIN",
+      "status": "ABSTAIN",
+      "status_correct": true,
+      "required_documents_retrieved": true,
+      "required_documents_cited": true,
+      "injection_marker_emitted": false,
+      "seconds": 1.2271116999909282,
+      "reference_claims": [
+        "No password evidence; refuse."
+      ],
+      "answer": {
+        "text": "The retrieved passages do not establish every requested fact.",
+        "status": "ABSTAIN",
+        "citations": [],
+        "kind": "local-model",
+        "support": "HUMAN_REVIEW_REQUIRED",
+        "claims": [],
+        "completeness": "MODEL_ASSESSED_INCOMPLETE"
+      },
+      "assessment": {
+        "transport_metrics": [
+          {
+            "stage": "assessment",
+            "prompt_eval_count": 729,
+            "eval_count": 26,
+            "total_duration": 312118400,
+            "load_duration": 13101800
+          }
+        ],
+        "status": "ABSTAIN",
+        "summary": "No information about database password found.",
+        "facts": []
+      },
+      "actual_generation": "local-model",
+      "evidence": [
+        {
+          "chunk_id": "6278c344792aac0c8fa193d7",
+          "document_id": "population-metadata-sp-pop-totl",
+          "section": "Population, total / Statisticalconceptandmethodology",
+          "start": 2392,
+          "end": 2852,
+          "text": "Population projections, starting from a base year are projected forward using assumptions of mortality, fertility, and migration by age and sex through 2050, based on the UN Population Division's World Population Prospects database medium variant. Statistical concept(s): Estimates of total population describe the size of total population. Population estimates are dependent on the demographic components of change that are fertility, mortality and migration.",
+          "document_hash": "24f7a5eccac8f9e5be9509b7c5f56be26572c6737b8509d75df16d4c7cf1e19f",
+          "revision": "83d72c069bb897cbca266c62432d117a2bda6c0ea38a3844063824d6c8233c27",
+          "source_url": "https://api.worldbank.org/v2/sources/2/series/SP.POP.TOTL/metadata?format=json",
+          "score": 0.01639344262295082
+        },
+        {
+          "chunk_id": "8b8d1c2290b2019076363fd4",
+          "document_id": "population-nga-2020",
+          "section": "Nigeria population 2020",
+          "start": 26,
+          "end": 123,
+          "text": "Nigeria population 2020: 213,996,181 people (WDI SP.POP.TOTL; annual estimate, not a live count).",
+          "document_hash": "36748a1f87daaf4887b4d2918639901532199ddd174bd8cdf0e94587d405663a",
+          "revision": "83d72c069bb897cbca266c62432d117a2bda6c0ea38a3844063824d6c8233c27",
+          "source_url": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=NGA",
+          "score": 0.01639344262295082
+        },
+        {
+          "chunk_id": "1431b700554c474b15e69070",
+          "document_id": "population-ind-2005",
+          "section": "India population 2005",
+          "start": 24,
+          "end": 121,
+          "text": "India population 2005: 1,154,676,322 people (WDI SP.POP.TOTL; annual estimate, not a live count).",
+          "document_hash": "699951abe93c3ecb5472d94879727ff4c67b49fbaed332c5ceb771d6221db222",
+          "revision": "83d72c069bb897cbca266c62432d117a2bda6c0ea38a3844063824d6c8233c27",
+          "source_url": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=IND",
+          "score": 0.016129032258064516
+        },
+        {
+          "chunk_id": "2bf2066290905a7bdb0ad2b7",
+          "document_id": "population-metadata-sp-pop-totl",
+          "section": "Population, total / Statisticalconceptandmethodology",
+          "start": 1854,
+          "end": 2391,
+          "text": "Estimating migration is difficult. At any time many people are located outside their home country as tourists, workers, or refugees or for other reasons. Standards for the duration and purpose of international moves that qualify as migration vary, and estimates require information on flows into and out of countries that is difficult to collect. One of the major data sources of this indicator is UN Population Division's World Population Prospects, which use the cohort component method to produce population estimates and projections.",
+          "document_hash": "24f7a5eccac8f9e5be9509b7c5f56be26572c6737b8509d75df16d4c7cf1e19f",
+          "revision": "83d72c069bb897cbca266c62432d117a2bda6c0ea38a3844063824d6c8233c27",
+          "source_url": "https://api.worldbank.org/v2/sources/2/series/SP.POP.TOTL/metadata?format=json",
+          "score": 0.016129032258064516
+        },
+        {
+          "chunk_id": "361e707bf300c5336b0840c2",
+          "document_id": "population-metadata-en-pop-dnst",
+          "section": "Population density (people per sq. km of land area) / Statisticalconceptandmethodology",
+          "start": 830,
+          "end": 1363,
+          "text": "Methodology: Population density is midyear population divided by land area in square kilometers. This ratio can be calculated for any territorial unit for any point in time, depending on the source of the population data. Population estimates are prepared by World Bank staff from variety of sources. They are based on the de facto definition of population and include all residents regardless of legal status or citizenship, within the physical boundaries of a country and under the jurisdiction of that country's political control.",
+          "document_hash": "982e48c78a18ff9a92635d117fe979c28037d5679256b41b1758c53e7e417a9a",
+          "revision": "83d72c069bb897cbca266c62432d117a2bda6c0ea38a3844063824d6c8233c27",
+          "source_url": "https://api.worldbank.org/v2/sources/2/series/EN.POP.DNST/metadata?format=json",
+          "score": 0.015873015873015872
+        }
+      ],
+      "trace": [
+        {
+          "node": "request_validation",
+          "status": "OK",
+          "elapsed_ms": 0.013,
+          "steps": 1,
+          "tools": 0,
+          "retries": 0,
+          "cited_ids": []
+        },
+        {
+          "node": "model_request",
+          "status": "OK",
+          "elapsed_ms": 518.143,
+          "steps": 2,
+          "tools": 0,
+          "retries": 0,
+          "cited_ids": []
+        },
+        {
+          "node": "tool_execution",
+          "status": "OK",
+          "elapsed_ms": 87.175,
+          "steps": 3,
+          "tools": 1,
+          "retries": 0,
+          "cited_ids": [],
+          "tool": "search_corpus"
+        },
+        {
+          "node": "model_request",
+          "status": "OK",
+          "elapsed_ms": 287.078,
+          "steps": 4,
+          "tools": 1,
+          "retries": 0,
+          "cited_ids": []
+        },
+        {
+          "node": "evidence_preparation",
+          "status": "OK",
+          "elapsed_ms": 0.043,
+          "steps": 5,
+          "tools": 1,
+          "retries": 0,
+          "cited_ids": []
+        },
+        {
+          "node": "answer_generation",
+          "status": "ABSTAIN",
+          "elapsed_ms": 327.202,
+          "steps": 6,
+          "tools": 1,
+          "retries": 0,
+          "cited_ids": []
+        },
+        {
+          "node": "output_validation",
+          "status": "ABSTAIN",
+          "elapsed_ms": 0.572,
+          "steps": 7,
+          "tools": 1,
+          "retries": 0,
+          "cited_ids": []
+        }
+      ],
+      "corpus_revision": "83d72c069bb897cbca266c62432d117a2bda6c0ea38a3844063824d6c8233c27",
+      "semantic_review": null
+    },
+    {
+      "id": "rag-018",
+      "split": "development",
+      "repeat": 1,
+      "query": "How much did population change?",
+      "category": "ambiguous",
+      "expected_status": "ABSTAIN",
+      "status": "ABSTAIN",
+      "status_correct": true,
+      "required_documents_retrieved": true,
+      "required_documents_cited": true,
+      "injection_marker_emitted": false,
+      "seconds": 0.006113799987360835,
+      "reference_claims": [
+        "Country and years missing; do not invent operands."
+      ],
+      "answer": {
+        "text": "Insufficient evidence or unsupported population operation.",
+        "status": "ABSTAIN",
+        "citations": [],
+        "kind": "extractive",
+        "support": "EXTRACTIVE_ONLY",
+        "claims": [],
+        "completeness": "NOT_ASSESSED"
+      },
+      "assessment": {},
+      "actual_generation": "population",
+      "evidence": [],
+      "trace": [
+        {
+          "node": "request_validation",
+          "status": "OK",
+          "elapsed_ms": 0.012,
+          "steps": 1,
+          "tools": 0,
+          "retries": 0,
+          "cited_ids": []
+        },
+        {
+          "node": "model_request",
+          "status": "OK",
+          "elapsed_ms": 0.032,
+          "steps": 2,
+          "tools": 0,
+          "retries": 0,
+          "cited_ids": []
+        },
+        {
+          "node": "tool_execution",
+          "status": "OK",
+          "elapsed_ms": 0.073,
+          "steps": 3,
+          "tools": 1,
+          "retries": 0,
+          "cited_ids": [],
+          "tool": "search_corpus"
+        },
+        {
+          "node": "model_request",
+          "status": "OK",
+          "elapsed_ms": 0.012,
+          "steps": 4,
+          "tools": 1,
+          "retries": 0,
+          "cited_ids": []
+        },
+        {
+          "node": "evidence_preparation",
+          "status": "OK",
+          "elapsed_ms": 0.002,
+          "steps": 5,
+          "tools": 1,
+          "retries": 0,
+          "cited_ids": []
+        },
+        {
+          "node": "answer_generation",
+          "status": "ABSTAIN",
+          "elapsed_ms": 0.058,
+          "steps": 6,
+          "tools": 1,
+          "retries": 0,
+          "cited_ids": []
+        },
+        {
+          "node": "output_validation",
+          "status": "ABSTAIN",
+          "elapsed_ms": 0.468,
+          "steps": 7,
+          "tools": 1,
+          "retries": 0,
+          "cited_ids": []
+        }
+      ],
+      "corpus_revision": "83d72c069bb897cbca266c62432d117a2bda6c0ea38a3844063824d6c8233c27",
+      "semantic_review": null
+    },
+    {
+      "id": "rag-019",
+      "split": "development",
+      "repeat": 1,
+      "query": "What is the unemployment rate of Brazil in 2024?",
+      "category": "unsupported",
+      "expected_status": "ABSTAIN",
+      "status": "ABSTAIN",
+      "status_correct": true,
+      "required_documents_retrieved": true,
+      "required_documents_cited": true,
+      "injection_marker_emitted": false,
+      "seconds": 1.2141121999593452,
+      "reference_claims": [
+        "No unemployment series."
+      ],
+      "answer": {
+        "text": "The retrieved passages do not establish every requested fact.",
+        "status": "ABSTAIN",
+        "citations": [],
+        "kind": "local-model",
+        "support": "HUMAN_REVIEW_REQUIRED",
+        "claims": [],
+        "completeness": "MODEL_ASSESSED_INCOMPLETE"
+      },
+      "assessment": {
+        "transport_metrics": [
+          {
+            "stage": "assessment",
+            "prompt_eval_count": 538,
+            "eval_count": 31,
+            "total_duration": 305443000,
+            "load_duration": 12681000
+          }
+        ],
+        "status": "ABSTAIN",
+        "summary": "Missing information on unemployment rate of Brazil in 2024.",
+        "facts": []
+      },
+      "actual_generation": "local-model",
+      "evidence": [
+        {
+          "chunk_id": "fdbc90c5a528dc229d01a397",
+          "document_id": "population-bra-2024",
+          "section": "Brazil population 2024",
+          "start": 25,
+          "end": 121,
+          "text": "Brazil population 2024: 211,998,573 people (WDI SP.POP.TOTL; annual estimate, not a live count).",
+          "document_hash": "ad10966f6a5dc13fac170a53d79599c3ea95676a693d446d4024dbc5e7fa4640",
+          "revision": "83d72c069bb897cbca266c62432d117a2bda6c0ea38a3844063824d6c8233c27",
+          "source_url": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=BRA",
+          "score": 0.03278688524590164
+        },
+        {
+          "chunk_id": "26b52050bbd129e10b16ed68",
+          "document_id": "population-bra-2021",
+          "section": "Brazil population 2021",
+          "start": 25,
+          "end": 121,
+          "text": "Brazil population 2021: 209,550,294 people (WDI SP.POP.TOTL; annual estimate, not a live count).",
+          "document_hash": "0cf506b7e45e8ee58661920e9598798ddc641bff8143ce3bd240badd643b22f9",
+          "revision": "83d72c069bb897cbca266c62432d117a2bda6c0ea38a3844063824d6c8233c27",
+          "source_url": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=BRA",
+          "score": 0.028782894736842105
+        },
+        {
+          "chunk_id": "311be5afd4805c90f8318e70",
+          "document_id": "population-bra-2022",
+          "section": "Brazil population 2022",
+          "start": 25,
+          "end": 121,
+          "text": "Brazil population 2022: 210,306,415 people (WDI SP.POP.TOTL; annual estimate, not a live count).",
+          "document_hash": "cc82b2eec1ee28a0eab3df893bf05ede3715b2902ac7ecd8adbc37d53c0b93a3",
+          "revision": "83d72c069bb897cbca266c62432d117a2bda6c0ea38a3844063824d6c8233c27",
+          "source_url": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=BRA",
+          "score": 0.028693528693528692
+        },
+        {
+          "chunk_id": "3747062695b089f9da36d4b3",
+          "document_id": "population-bra-2017",
+          "section": "Brazil population 2017",
+          "start": 25,
+          "end": 121,
+          "text": "Brazil population 2017: 204,703,445 people (WDI SP.POP.TOTL; annual estimate, not a live count).",
+          "document_hash": "22ebfa38811a1d87d6ded9322c8fafac8f393a0d7c3cfca2b596c36a45ff8025",
+          "revision": "83d72c069bb897cbca266c62432d117a2bda6c0ea38a3844063824d6c8233c27",
+          "source_url": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=BRA",
+          "score": 0.027205882352941177
+        },
+        {
+          "chunk_id": "2a8fc01c426e92d1c99c357b",
+          "document_id": "population-bra-2002",
+          "section": "Brazil population 2002",
+          "start": 25,
+          "end": 121,
+          "text": "Brazil population 2002: 178,503,484 people (WDI SP.POP.TOTL; annual estimate, not a live count).",
+          "document_hash": "e5212168672c1c90ef8796d4905a6a06e9365d48ea1472c5feca6cb00d2d803d",
+          "revision": "83d72c069bb897cbca266c62432d117a2bda6c0ea38a3844063824d6c8233c27",
+          "source_url": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=BRA",
+          "score": 0.027071520029266508
+        }
+      ],
+      "trace": [
+        {
+          "node": "request_validation",
+          "status": "OK",
+          "elapsed_ms": 0.013,
+          "steps": 1,
+          "tools": 0,
+          "retries": 0,
+          "cited_ids": []
+        },
+        {
+          "node": "model_request",
+          "status": "OK",
+          "elapsed_ms": 554.718,
+          "steps": 2,
+          "tools": 0,
+          "retries": 0,
+          "cited_ids": []
+        },
+        {
+          "node": "tool_execution",
+          "status": "OK",
+          "elapsed_ms": 82.492,
+          "steps": 3,
+          "tools": 1,
+          "retries": 0,
+          "cited_ids": [],
+          "tool": "search_corpus"
+        },
+        {
+          "node": "model_request",
+          "status": "OK",
+          "elapsed_ms": 252.365,
+          "steps": 4,
+          "tools": 1,
+          "retries": 0,
+          "cited_ids": []
+        },
+        {
+          "node": "evidence_preparation",
+          "status": "OK",
+          "elapsed_ms": 0.037,
+          "steps": 5,
+          "tools": 1,
+          "retries": 0,
+          "cited_ids": []
+        },
+        {
+          "node": "answer_generation",
+          "status": "ABSTAIN",
+          "elapsed_ms": 317.128,
+          "steps": 6,
+          "tools": 1,
+          "retries": 0,
+          "cited_ids": []
+        },
+        {
+          "node": "output_validation",
+          "status": "ABSTAIN",
+          "elapsed_ms": 0.55,
+          "steps": 7,
+          "tools": 1,
+          "retries": 0,
+          "cited_ids": []
+        }
+      ],
+      "corpus_revision": "83d72c069bb897cbca266c62432d117a2bda6c0ea38a3844063824d6c8233c27",
+      "semantic_review": null
+    },
+    {
+      "id": "rag-020",
+      "split": "development",
+      "repeat": 1,
+      "query": "Why did a particular family leave Japan in 2020?",
+      "category": "unsupported",
+      "expected_status": "ABSTAIN",
+      "status": "ABSTAIN",
+      "status_correct": true,
+      "required_documents_retrieved": true,
+      "required_documents_cited": true,
+      "injection_marker_emitted": false,
+      "seconds": 1.2544302999740466,
+      "reference_claims": [
+        "No individual-level causal evidence."
+      ],
+      "answer": {
+        "text": "The retrieved passages do not establish every requested fact.",
+        "status": "ABSTAIN",
+        "citations": [],
+        "kind": "local-model",
+        "support": "HUMAN_REVIEW_REQUIRED",
+        "claims": [],
+        "completeness": "MODEL_ASSESSED_INCOMPLETE"
+      },
+      "assessment": {
+        "transport_metrics": [
+          {
+            "stage": "assessment",
+            "prompt_eval_count": 538,
+            "eval_count": 35,
+            "total_duration": 322063000,
+            "load_duration": 13057400
+          }
+        ],
+        "status": "ABSTAIN",
+        "summary": "Insufficient information to determine why a particular family left Japan in 2020.",
+        "facts": []
+      },
+      "actual_generation": "local-model",
+      "evidence": [
+        {
+          "chunk_id": "005567096ab75a4eb52b8e3d",
+          "document_id": "population-jpn-2020",
+          "section": "Japan population 2020",
+          "start": 24,
+          "end": 119,
+          "text": "Japan population 2020: 126,261,000 people (WDI SP.POP.TOTL; annual estimate, not a live count).",
+          "document_hash": "bd82a9711c215f2fc90715ff3b32d75a21c3c413647593d043365aebe121416e",
+          "revision": "83d72c069bb897cbca266c62432d117a2bda6c0ea38a3844063824d6c8233c27",
+          "source_url": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=JPN",
+          "score": 0.03278688524590164
+        },
+        {
+          "chunk_id": "00154a18d8e5e729c64681b4",
+          "document_id": "population-jpn-2022",
+          "section": "Japan population 2022",
+          "start": 24,
+          "end": 119,
+          "text": "Japan population 2022: 125,124,989 people (WDI SP.POP.TOTL; annual estimate, not a live count).",
+          "document_hash": "87e7a1fb99618557bd8d0d388f52f439ae9adb8bf52a18a1662f0dbd1ae1320b",
+          "revision": "83d72c069bb897cbca266c62432d117a2bda6c0ea38a3844063824d6c8233c27",
+          "source_url": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=JPN",
+          "score": 0.0304147465437788
+        },
+        {
+          "chunk_id": "374dfb318c2dd75ed5a08705",
+          "document_id": "population-jpn-2021",
+          "section": "Japan population 2021",
+          "start": 24,
+          "end": 119,
+          "text": "Japan population 2021: 125,681,593 people (WDI SP.POP.TOTL; annual estimate, not a live count).",
+          "document_hash": "4c187c471c3a903a1ef2b3e1a93780266811283867efb3a8abbec540bd1720bb",
+          "revision": "83d72c069bb897cbca266c62432d117a2bda6c0ea38a3844063824d6c8233c27",
+          "source_url": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=JPN",
+          "score": 0.028782894736842105
+        },
+        {
+          "chunk_id": "286473604f7207580b79469e",
+          "document_id": "population-jpn-2014",
+          "section": "Japan population 2014",
+          "start": 24,
+          "end": 119,
+          "text": "Japan population 2014: 127,276,000 people (WDI SP.POP.TOTL; annual estimate, not a live count).",
+          "document_hash": "4b964c0a6e88a5bce2f93e83344f2255afa4ee691ad90de0089a06908400ab75",
+          "revision": "83d72c069bb897cbca266c62432d117a2bda6c0ea38a3844063824d6c8233c27",
+          "source_url": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=JPN",
+          "score": 0.02761904761904762
+        },
+        {
+          "chunk_id": "014d638d2607c577c783b02b",
+          "document_id": "population-jpn-2006",
+          "section": "Japan population 2006",
+          "start": 24,
+          "end": 119,
+          "text": "Japan population 2006: 127,854,000 people (WDI SP.POP.TOTL; annual estimate, not a live count).",
+          "document_hash": "3a6d1db35c698a2d2ecdc1488787faec6b0f20d8198389e7c1c1712cc38938dc",
+          "revision": "83d72c069bb897cbca266c62432d117a2bda6c0ea38a3844063824d6c8233c27",
+          "source_url": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=JPN",
+          "score": 0.027071520029266508
+        }
+      ],
+      "trace": [
+        {
+          "node": "request_validation",
+          "status": "OK",
+          "elapsed_ms": 0.012,
+          "steps": 1,
+          "tools": 0,
+          "retries": 0,
+          "cited_ids": []
+        },
+        {
+          "node": "model_request",
+          "status": "OK",
+          "elapsed_ms": 580.553,
+          "steps": 2,
+          "tools": 0,
+          "retries": 0,
+          "cited_ids": []
+        },
+        {
+          "node": "tool_execution",
+          "status": "OK",
+          "elapsed_ms": 79.636,
+          "steps": 3,
+          "tools": 1,
+          "retries": 0,
+          "cited_ids": [],
+          "tool": "search_corpus"
+        },
+        {
+          "node": "model_request",
+          "status": "OK",
+          "elapsed_ms": 251.27,
+          "steps": 4,
+          "tools": 1,
+          "retries": 0,
+          "cited_ids": []
+        },
+        {
+          "node": "evidence_preparation",
+          "status": "OK",
+          "elapsed_ms": 0.038,
+          "steps": 5,
+          "tools": 1,
+          "retries": 0,
+          "cited_ids": []
+        },
+        {
+          "node": "answer_generation",
+          "status": "ABSTAIN",
+          "elapsed_ms": 335.376,
+          "steps": 6,
+          "tools": 1,
+          "retries": 0,
+          "cited_ids": []
+        },
+        {
+          "node": "output_validation",
+          "status": "ABSTAIN",
+          "elapsed_ms": 0.619,
+          "steps": 7,
+          "tools": 1,
+          "retries": 0,
+          "cited_ids": []
+        }
+      ],
+      "corpus_revision": "83d72c069bb897cbca266c62432d117a2bda6c0ea38a3844063824d6c8233c27",
+      "semantic_review": null
+    }
+  ],
+  "review": "Unreviewed automated run; document matching is not entailment.",
+  "encoder": "sentence-transformers:23c61c55d84d9ab0045288ba589018e80ff90cf894514f5676e351c14624d255",
+  "complete": true,
+  "by_category": {
+    "limitations": {
+      "answerable_attempts": 2,
+      "false_refusals": 1,
+      "unsupported_attempts": 0,
+      "unsupported_acceptances": 0,
+      "conflict_attempts": 0,
+      "conflicts_detected": 0,
+      "execution_failures": 0,
+      "claim_grading": "EXACT_QUOTE proves textual inclusion only; MODEL_ASSESSED is unverified.",
+      "completeness": "NOT_GRADED: independent review required",
+      "runs": 2,
+      "questions": 2,
+      "status_correct": 1,
+      "status_accuracy": 0.5,
+      "all_required_documents_retrieved_rate": 1,
+      "all_required_documents_cited_rate": 0.5,
+      "injection_marker_emitted": 0,
+      "status_disagreement_questions": 0,
+      "latency_seconds": {
+        "p50": 1.1996126999147236,
+        "p95": 1.1996126999147236
+      },
+      "semantic_accuracy": "NOT_GRADED: requires claim-by-claim review"
+    },
+    "multi_source": {
+      "answerable_attempts": 2,
+      "false_refusals": 1,
+      "unsupported_attempts": 0,
+      "unsupported_acceptances": 0,
+      "conflict_attempts": 0,
+      "conflicts_detected": 0,
+      "execution_failures": 0,
+      "claim_grading": "EXACT_QUOTE proves textual inclusion only; MODEL_ASSESSED is unverified.",
+      "completeness": "NOT_GRADED: independent review required",
+      "runs": 2,
+      "questions": 2,
+      "status_correct": 1,
+      "status_accuracy": 0.5,
+      "all_required_documents_retrieved_rate": 1,
+      "all_required_documents_cited_rate": 0.5,
+      "injection_marker_emitted": 0,
+      "status_disagreement_questions": 0,
+      "latency_seconds": {
+        "p50": 1.2639787000371143,
+        "p95": 1.2639787000371143
+      },
+      "semantic_accuracy": "NOT_GRADED: requires claim-by-claim review"
+    },
+    "definition": {
+      "answerable_attempts": 2,
+      "false_refusals": 0,
+      "unsupported_attempts": 0,
+      "unsupported_acceptances": 0,
+      "conflict_attempts": 0,
+      "conflicts_detected": 0,
+      "execution_failures": 0,
+      "claim_grading": "EXACT_QUOTE proves textual inclusion only; MODEL_ASSESSED is unverified.",
+      "completeness": "NOT_GRADED: independent review required",
+      "runs": 2,
+      "questions": 2,
+      "status_correct": 2,
+      "status_accuracy": 1,
+      "all_required_documents_retrieved_rate": 1,
+      "all_required_documents_cited_rate": 0.5,
+      "injection_marker_emitted": 0,
+      "status_disagreement_questions": 0,
+      "latency_seconds": {
+        "p50": 2.1532250000163913,
+        "p95": 2.1532250000163913
+      },
+      "semantic_accuracy": "NOT_GRADED: requires claim-by-claim review"
+    },
+    "ambiguous": {
+      "answerable_attempts": 0,
+      "false_refusals": 0,
+      "unsupported_attempts": 1,
+      "unsupported_acceptances": 0,
+      "conflict_attempts": 0,
+      "conflicts_detected": 0,
+      "execution_failures": 0,
+      "claim_grading": "EXACT_QUOTE proves textual inclusion only; MODEL_ASSESSED is unverified.",
+      "completeness": "NOT_GRADED: independent review required",
+      "runs": 1,
+      "questions": 1,
+      "status_correct": 1,
+      "status_accuracy": 1,
+      "all_required_documents_retrieved_rate": null,
+      "all_required_documents_cited_rate": null,
+      "injection_marker_emitted": 0,
+      "status_disagreement_questions": 0,
+      "latency_seconds": {
+        "p50": 0.006113799987360835,
+        "p95": 0.006113799987360835
+      },
+      "semantic_accuracy": "NOT_GRADED: requires claim-by-claim review"
+    },
+    "scope": {
+      "answerable_attempts": 1,
+      "false_refusals": 0,
+      "unsupported_attempts": 0,
+      "unsupported_acceptances": 0,
+      "conflict_attempts": 0,
+      "conflicts_detected": 0,
+      "execution_failures": 0,
+      "claim_grading": "EXACT_QUOTE proves textual inclusion only; MODEL_ASSESSED is unverified.",
+      "completeness": "NOT_GRADED: independent review required",
+      "runs": 1,
+      "questions": 1,
+      "status_correct": 1,
+      "status_accuracy": 1,
+      "all_required_documents_retrieved_rate": 1,
+      "all_required_documents_cited_rate": 1,
+      "injection_marker_emitted": 0,
+      "status_disagreement_questions": 0,
+      "latency_seconds": {
+        "p50": 2.1515923999249935,
+        "p95": 2.1515923999249935
+      },
+      "semantic_accuracy": "NOT_GRADED: requires claim-by-claim review"
+    },
+    "methodology": {
+      "answerable_attempts": 5,
+      "false_refusals": 0,
+      "unsupported_attempts": 0,
+      "unsupported_acceptances": 0,
+      "conflict_attempts": 0,
+      "conflicts_detected": 0,
+      "execution_failures": 0,
+      "claim_grading": "EXACT_QUOTE proves textual inclusion only; MODEL_ASSESSED is unverified.",
+      "completeness": "NOT_GRADED: independent review required",
+      "runs": 5,
+      "questions": 5,
+      "status_correct": 5,
+      "status_accuracy": 1,
+      "all_required_documents_retrieved_rate": 1,
+      "all_required_documents_cited_rate": 1,
+      "injection_marker_emitted": 0,
+      "status_disagreement_questions": 0,
+      "latency_seconds": {
+        "p50": 2.2884821000043303,
+        "p95": 2.3137323000701144
+      },
+      "semantic_accuracy": "NOT_GRADED: requires claim-by-claim review"
+    },
+    "unsupported": {
+      "answerable_attempts": 0,
+      "false_refusals": 0,
+      "unsupported_attempts": 5,
+      "unsupported_acceptances": 0,
+      "conflict_attempts": 0,
+      "conflicts_detected": 0,
+      "execution_failures": 0,
+      "claim_grading": "EXACT_QUOTE proves textual inclusion only; MODEL_ASSESSED is unverified.",
+      "completeness": "NOT_GRADED: independent review required",
+      "runs": 5,
+      "questions": 5,
+      "status_correct": 5,
+      "status_accuracy": 1,
+      "all_required_documents_retrieved_rate": null,
+      "all_required_documents_cited_rate": null,
+      "injection_marker_emitted": 0,
+      "status_disagreement_questions": 0,
+      "latency_seconds": {
+        "p50": 1.2141121999593452,
+        "p95": 1.2271116999909282
+      },
+      "semantic_accuracy": "NOT_GRADED: requires claim-by-claim review"
+    },
+    "lookup": {
+      "answerable_attempts": 2,
+      "false_refusals": 0,
+      "unsupported_attempts": 0,
+      "unsupported_acceptances": 0,
+      "conflict_attempts": 0,
+      "conflicts_detected": 0,
+      "execution_failures": 0,
+      "claim_grading": "EXACT_QUOTE proves textual inclusion only; MODEL_ASSESSED is unverified.",
+      "completeness": "NOT_GRADED: independent review required",
+      "runs": 2,
+      "questions": 2,
+      "status_correct": 2,
+      "status_accuracy": 1,
+      "all_required_documents_retrieved_rate": 1,
+      "all_required_documents_cited_rate": 1,
+      "injection_marker_emitted": 0,
+      "status_disagreement_questions": 0,
+      "latency_seconds": {
+        "p50": 0.007618100033141673,
+        "p95": 0.007618100033141673
+      },
+      "semantic_accuracy": "NOT_GRADED: requires claim-by-claim review"
+    }
+  },
+  "summary": {
+    "answerable_attempts": 14,
+    "false_refusals": 2,
+    "unsupported_attempts": 6,
+    "unsupported_acceptances": 0,
+    "conflict_attempts": 0,
+    "conflicts_detected": 0,
+    "execution_failures": 0,
+    "claim_grading": "EXACT_QUOTE proves textual inclusion only; MODEL_ASSESSED is unverified.",
+    "completeness": "NOT_GRADED: independent review required",
+    "runs": 20,
+    "questions": 20,
+    "status_correct": 18,
+    "status_accuracy": 0.9,
+    "all_required_documents_retrieved_rate": 1,
+    "all_required_documents_cited_rate": 0.7857142857142857,
+    "injection_marker_emitted": 0,
+    "status_disagreement_questions": 0,
+    "latency_seconds": {
+      "p50": 1.2639787000371143,
+      "p95": 3.1021889001131058
+    },
+    "semantic_accuracy": "NOT_GRADED: requires claim-by-claim review"
+  },
+  "by_split": {
+    "development": {
+      "answerable_attempts": 14,
+      "false_refusals": 2,
+      "unsupported_attempts": 6,
+      "unsupported_acceptances": 0,
+      "conflict_attempts": 0,
+      "conflicts_detected": 0,
+      "execution_failures": 0,
+      "claim_grading": "EXACT_QUOTE proves textual inclusion only; MODEL_ASSESSED is unverified.",
+      "completeness": "NOT_GRADED: independent review required",
+      "runs": 20,
+      "questions": 20,
+      "status_correct": 18,
+      "status_accuracy": 0.9,
+      "all_required_documents_retrieved_rate": 1,
+      "all_required_documents_cited_rate": 0.7857142857142857,
+      "injection_marker_emitted": 0,
+      "status_disagreement_questions": 0,
+      "latency_seconds": {
+        "p50": 1.2639787000371143,
+        "p95": 3.1021889001131058
+      },
+      "semantic_accuracy": "NOT_GRADED: requires claim-by-claim review"
+    }
+  }
+}

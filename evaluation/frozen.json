@@ -1,0 +1,29 @@
+{
+  "version": "original-v1",
+  "gold_sha256": "081a338f430964d5ff60c1c968fdb12c3796269fa491ec810314854a00718b2b",
+  "count": 62,
+  "deduplication": "Unique case IDs and normalized queries; source-group split.",
+  "development_documents": [
+    "beacon",
+    "cedar",
+    "delta",
+    "ember",
+    "fable",
+    "grove",
+    "nectar-a",
+    "nectar-b",
+    "pollen"
+  ],
+  "heldout_documents": [
+    "harbor",
+    "iris",
+    "juniper",
+    "kite",
+    "lumen",
+    "moss",
+    "opal-a",
+    "opal-b",
+    "quartz"
+  ],
+  "frozen_before_first_evaluation": true
+}

@@ -1,0 +1,5 @@
+{
+  "profile": "population-heldout-v2",
+  "sha256": "c6c5782684d8a8bc9695efd621b4e1dff1b50c12fc2ec4436b90b340a3b6afaf",
+  "limitation": "12 newly authored held-out cases frozen after implementation and before first evaluation, separate from development/regression questions. Small single-author set; no tuning after evaluation."
+}

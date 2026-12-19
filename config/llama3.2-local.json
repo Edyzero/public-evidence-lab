@@ -1,0 +1,5 @@
+{
+  "url": "http://127.0.0.1:11434",
+  "model": "llama3.2:latest",
+  "ledger": "llama3.2-ledger.json"
+}

@@ -1,0 +1,18 @@
+{
+  "run_sha256": "9b373da084b4727a466d02d71852d12b7e46aa7e8636d76e5c3ed02bf8b6075f",
+  "reviewer_type": "assistant",
+  "records": [
+    {
+      "id": "rag-036",
+      "repeat": 1,
+      "acceptable_passage_groups": [
+        [
+          "2676ab9df47bbf92b3e43762",
+          "c03aa2b0f782b001f6c11b5c",
+          "96845f200a72e913bbdf4348"
+        ]
+      ],
+      "rationale": "Each of these density passages explicitly states the country-of-origin rule."
+    }
+  ]
+}

@@ -1,0 +1,197 @@
+{
+  "profile": "real-local-model-development",
+  "model": "llama3.2:latest",
+  "model_digest": "a80c4f17acd55265feec403c7aef86be0c25983ab279d83f3bcd3abbcb5b8b72",
+  "cases": [
+    {
+      "query": "What is India population 2024?",
+      "status": "OK",
+      "answer": {
+        "text": "India population 2024: 1,450,935,791 people (WDI SP.POP.TOTL; annual estimate, not a live count).",
+        "status": "OK",
+        "citations": [
+          {
+            "chunk_id": "b2664be3c1bca2326728b22d",
+            "document_id": "population-ind-2024",
+            "section": "India population 2024",
+            "start": 24,
+            "end": 121,
+            "quote": "India population 2024: 1,450,935,791 people (WDI SP.POP.TOTL; annual estimate, not a live count).",
+            "revision": "96e7639acc0c6e7043e0fa74d68acb7deae91f1673bb68e412d200a3634ac398"
+          }
+        ],
+        "kind": "local-model",
+        "support": "HUMAN_REVIEW_REQUIRED"
+      },
+      "seconds": 2.021145200000319,
+      "trace": [
+        {
+          "node": "request_validation",
+          "status": "OK",
+          "elapsed_ms": 0.017,
+          "steps": 1,
+          "tools": 0,
+          "retries": 0,
+          "cited_ids": []
+        },
+        {
+          "node": "model_request",
+          "status": "OK",
+          "elapsed_ms": 721.908,
+          "steps": 2,
+          "tools": 0,
+          "retries": 0,
+          "cited_ids": []
+        },
+        {
+          "node": "tool_execution",
+          "status": "OK",
+          "elapsed_ms": 434.228,
+          "steps": 3,
+          "tools": 1,
+          "retries": 0,
+          "cited_ids": [],
+          "tool": "search_corpus"
+        },
+        {
+          "node": "model_request",
+          "status": "OK",
+          "elapsed_ms": 341.36,
+          "steps": 4,
+          "tools": 1,
+          "retries": 0,
+          "cited_ids": []
+        },
+        {
+          "node": "evidence_preparation",
+          "status": "OK",
+          "elapsed_ms": 0.038,
+          "steps": 5,
+          "tools": 1,
+          "retries": 0,
+          "cited_ids": []
+        },
+        {
+          "node": "answer_generation",
+          "status": "OK",
+          "elapsed_ms": 511.793,
+          "steps": 6,
+          "tools": 1,
+          "retries": 0,
+          "cited_ids": [
+            "b2664be3c1bca2326728b22d"
+          ]
+        },
+        {
+          "node": "output_validation",
+          "status": "OK",
+          "elapsed_ms": 0.884,
+          "steps": 7,
+          "tools": 1,
+          "retries": 0,
+          "cited_ids": []
+        }
+      ],
+      "review_export": "PASS (temporary test state only)",
+      "expected_support_selected": true
+    },
+    {
+      "query": "What does total period percentage population change mean?",
+      "status": "OK",
+      "answer": {
+        "text": "The total period percentage population change refers to the difference in population between two points in time, divided by the original population at that point, and then multiplied by 100. It represents the percentage change in population over a specific period.",
+        "status": "OK",
+        "citations": [
+          {
+            "chunk_id": "ffaf3760ca8044b555cd841e",
+            "document_id": "population-methodology-growth",
+            "section": "Interpreting population growth",
+            "start": 33,
+            "end": 326,
+            "quote": "These original project notes explain the calculation, not demographic causes. Total period percentage change is (end population minus start population) divided by start population, multiplied by 100. It is not an annual growth rate. A population series alone cannot establish causes of change.",
+            "revision": "96e7639acc0c6e7043e0fa74d68acb7deae91f1673bb68e412d200a3634ac398"
+          }
+        ],
+        "kind": "local-model",
+        "support": "HUMAN_REVIEW_REQUIRED"
+      },
+      "seconds": 1.3825913000000583,
+      "trace": [
+        {
+          "node": "request_validation",
+          "status": "OK",
+          "elapsed_ms": 0.013,
+          "steps": 1,
+          "tools": 0,
+          "retries": 0,
+          "cited_ids": []
+        },
+        {
+          "node": "model_request",
+          "status": "OK",
+          "elapsed_ms": 398.808,
+          "steps": 2,
+          "tools": 0,
+          "retries": 0,
+          "cited_ids": []
+        },
+        {
+          "node": "tool_execution",
+          "status": "OK",
+          "elapsed_ms": 96.443,
+          "steps": 3,
+          "tools": 1,
+          "retries": 0,
+          "cited_ids": [],
+          "tool": "search_corpus"
+        },
+        {
+          "node": "model_request",
+          "status": "OK",
+          "elapsed_ms": 302.439,
+          "steps": 4,
+          "tools": 1,
+          "retries": 0,
+          "cited_ids": []
+        },
+        {
+          "node": "evidence_preparation",
+          "status": "OK",
+          "elapsed_ms": 0.044,
+          "steps": 5,
+          "tools": 1,
+          "retries": 0,
+          "cited_ids": []
+        },
+        {
+          "node": "answer_generation",
+          "status": "OK",
+          "elapsed_ms": 576.364,
+          "steps": 6,
+          "tools": 1,
+          "retries": 0,
+          "cited_ids": [
+            "ffaf3760ca8044b555cd841e"
+          ]
+        },
+        {
+          "node": "output_validation",
+          "status": "OK",
+          "elapsed_ms": 1.076,
+          "steps": 7,
+          "tools": 1,
+          "retries": 0,
+          "cited_ids": []
+        }
+      ],
+      "review_export": "PASS (temporary test state only)",
+      "expected_support_selected": true
+    }
+  ],
+  "prior_failures": [
+    "INVALID_TOOL: arguments",
+    "EMPTY_EVIDENCE: premature answer",
+    "INVALID_OUTPUT: missing citations"
+  ],
+  "note": "Two development checks, not a model benchmark or accuracy guarantee."
+}

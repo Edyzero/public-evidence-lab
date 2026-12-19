@@ -1,0 +1,56 @@
+[
+  {
+    "command": [
+      "docker",
+      "build",
+      "--target",
+      "verification",
+      "--tag",
+      "public-evidence-lab:verification",
+      "."
+    ],
+    "exit_code": 0,
+    "output": "#0 building with \"desktop-linux\" instance using docker driver\n\n#1 [internal] load build definition from Dockerfile\n#1 transferring dockerfile: 931B done\n#1 DONE 0.0s\n\n#2 [internal] load metadata for docker.io/library/python:3.12-slim@sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016\n#2 DONE 0.0s\n\n#3 [internal] load .dockerignore\n#3 transferring context: 217B done\n#3 DONE 0.0s\n\n#4 [internal] load build context\n#4 transferring context: 17.57kB done\n#4 DONE 0.0s\n\n#5 [runtime  1/10] FROM docker.io/library/python:3.12-slim@sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016\n#5 resolve docker.io/library/python:3.12-slim@sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016 0.0s done\n#5 DONE 0.0s\n\n#6 [runtime  2/10] WORKDIR /app\n#6 CACHED\n\n#7 [runtime  3/10] RUN pip install --no-cache-dir uv==0.13.10\n#7 CACHED\n\n#8 [runtime  4/10] COPY pyproject.toml uv.lock README.md LICENSE LICENSE-FIXTURES ./\n#8 CACHED\n\n#9 [runtime  5/10] COPY src ./src\n#9 DONE 0.0s\n\n#10 [runtime  6/10] RUN uv sync --locked --no-dev\n#10 0.293 Using CPython 3.12.16 interpreter at: /usr/local/bin/python3\n#10 0.293 Creating virtual environment at: .venv\n#10 0.316 Resolved 102 packages in 13ms\n#10 0.339    Building public-evidence-lab @ file:///app\n#10 0.506 Downloading zstandard (5.3MiB)\n#10 0.507 Downloading pydantic-core (2.2MiB)\n#10 0.507 Downloading numpy (15.0MiB)\n#10 0.763  Downloaded pydantic-core\n#10 0.870  Downloaded zstandard\n#10 1.069       Built public-evidence-lab @ file:///app\n#10 1.086  Downloaded numpy\n#10 1.087 Prepared 46 packages in 769ms\n#10 1.161 Installed 46 packages in 73ms\n#10 1.161  + annotated-doc==0.0.7\n#10 1.161  + annotated-types==0.8.0\n#10 1.161  + anyio==4.16.0\n#10 1.161  + certifi==2026.11.20\n#10 1.161  + charset-normalizer==3.5.3\n#10 1.161  + click==8.5.1\n#10 1.161  + distro==1.9.0\n#10 1.161  + fastapi==0.165.0\n#10 1.161  + h11==0.16.0\n#10 1.161  + httpcore==1.0.9\n#10 1.161  + httpcore2==2.16.2\n#10 1.161  + httpx==0.29.0\n#10 1.161  + httpx2==2.16.2\n#10 1.161  + idna==3.20\n#10 1.161  + jsonpatch==1.48\n#10 1.161  + jsonpointer==3.12\n#10 1.161  + langchain-core==1.8.5\n#10 1.161  + langchain-protocol==0.0.22\n#10 1.161  + langgraph==1.2.24\n#10 1.161  + langgraph-checkpoint==4.3.2\n#10 1.161  + langgraph-prebuilt==1.1.3\n#10 1.161  + langgraph-sdk==0.4.14\n#10 1.161  + langsmith==0.16.3\n#10 1.161  + numpy==2.5.5\n#10 1.161  + opentelemetry-api==1.45.2\n#10 1.161  + orjson==3.13.0\n#10 1.161  + ormsgpack==1.13.1\n#10 1.161  + packaging==26.4\n#10 1.161  + public-evidence-lab==0.1.0 (from file:///app)\n#10 1.161  + pydantic==2.14.4\n#10 1.161  + pydantic-core==2.50.5\n#10 1.161  + pyyaml==6.0.4\n#10 1.161  + requests==2.34.2\n#10 1.161  + requests-toolbelt==1.0.0\n#10 1.161  + sniffio==1.3.1\n#10 1.161  + starlette==1.10.0\n#10 1.161  + tenacity==9.2.1\n#10 1.162  + truststore==0.10.5\n#10 1.162  + typing-extensions==4.16.0\n#10 1.162  + typing-inspection==0.4.5\n#10 1.162  + urllib3==2.8.0\n#10 1.162  + uuid-utils==0.20.0\n#10 1.162  + uvicorn==0.55.0\n#10 1.162  + websockets==17.4\n#10 1.162  + xxhash==4.1.0\n#10 1.162  + zstandard==0.25.0\n#10 DONE 1.3s\n\n#11 [runtime  7/10] COPY tools ./tools\n#11 DONE 0.1s\n\n#12 [runtime  8/10] COPY third_party ./third_party\n#12 DONE 0.1s\n\n#13 [runtime  9/10] COPY config ./config\n#13 DONE 0.0s\n\n#14 [runtime 10/10] RUN useradd --create-home lab && mkdir /app/state && chown lab:lab /app/state\n#14 DONE 0.3s\n\n#15 [verification 1/3] RUN uv sync --locked\n#15 0.252 Resolved 102 packages in 0.88ms\n#15 0.325 Downloading pygments (1.2MiB)\n#15 0.357 Downloading ruff (10.2MiB)\n#15 0.422  Downloaded pygments\n#15 0.589  Downloaded ruff\n#15 0.589 Prepared 6 packages in 333ms\n#15 0.638 Installed 7 packages in 48ms\n#15 0.638  + build==1.6.1\n#15 0.638  + iniconfig==2.3.1\n#15 0.638  + pluggy==1.7.0\n#15 0.638  + pygments==2.21.0\n#15 0.638  + pyproject-hooks==1.3.3\n#15 0.638  + pytest==9.2.0\n#15 0.638  + ruff==0.17.6\n#15 DONE 0.7s\n\n#16 [verification 2/3] COPY tests ./tests\n#16 DONE 0.1s\n\n#17 [verification 3/3] COPY evaluation ./evaluation\n#17 DONE 0.1s\n\n#18 exporting to image\n#18 exporting layers\n#18 exporting layers 2.5s done\n#18 exporting manifest sha256:829c04c6f0ff6ba4d31d18cb1c4134e6ee8a8004dd17a8943bf4a2f1e0bb2cd1 0.0s done\n#18 exporting config sha256:5d0042d9323b2dbf95941b77c1097ffbd092f130af88d28d82cc72a674c39e48 0.0s done\n#18 exporting attestation manifest sha256:f181bb91caccf2cee97d70ec91ead51df1da6f1fcebb35d56c4ab8a1a543bcd4 0.0s done\n#18 exporting manifest list sha256:8c65968831018918f67f31f1b59ccbc9193ca8294559e05117fd0443735af37d 0.0s done\n#18 naming to docker.io/library/public-evidence-lab:verification done\n#18 unpacking to docker.io/library/public-evidence-lab:verification\n#18 unpacking to docker.io/library/public-evidence-lab:verification 1.6s done\n#18 DONE 4.2s\n\nView build details: docker-desktop://dashboard/build/desktop-linux/desktop-linux/j6k1bagkfzlnsdrcq7omphzhf\n"
+  },
+  {
+    "command": [
+      "docker",
+      "run",
+      "--rm",
+      "--network",
+      "none",
+      "public-evidence-lab:verification"
+    ],
+    "exit_code": 0,
+    "output": "........................................................................ [ 34%]\n........................................................................ [ 68%]\n....................................s.............................       [100%]\n209 passed, 1 skipped in 10.05s\n"
+  },
+  {
+    "command": [
+      "docker",
+      "run",
+      "--rm",
+      "--network",
+      "none",
+      "public-evidence-lab:verification",
+      "/app/.venv/bin/python",
+      "tools/smoke_demo.py",
+      "--output",
+      "/tmp/startup.json"
+    ],
+    "exit_code": 0,
+    "output": "{\"status\": \"PASS\", \"starts\": 2, \"numeric_http_queries\": 2, \"restart_behavior\": \"Prior pending approvals rejected; corpus rebuilt from hashes.\", \"python\": \"3.12.16\", \"platform\": \"linux\"}\n"
+  },
+  {
+    "command": [
+      "docker",
+      "build",
+      "--target",
+      "runtime",
+      "--tag",
+      "public-evidence-lab:grounding",
+      "."
+    ],
+    "exit_code": 0,
+    "output": "#0 building with \"desktop-linux\" instance using docker driver\n\n#1 [internal] load build definition from Dockerfile\n#1 transferring dockerfile: 931B done\n#1 DONE 0.0s\n\n#2 [internal] load metadata for docker.io/library/python:3.12-slim@sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016\n#2 DONE 0.0s\n\n#3 [internal] load .dockerignore\n#3 transferring context: 217B done\n#3 DONE 0.0s\n\n#4 [runtime  1/10] FROM docker.io/library/python:3.12-slim@sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016\n#4 resolve docker.io/library/python:3.12-slim@sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016 0.0s done\n#4 DONE 0.0s\n\n#5 [internal] load build context\n#5 transferring context: 4.32kB done\n#5 DONE 0.0s\n\n#6 [runtime  5/10] COPY src ./src\n#6 CACHED\n\n#7 [runtime  4/10] COPY pyproject.toml uv.lock README.md LICENSE LICENSE-FIXTURES ./\n#7 CACHED\n\n#8 [runtime  3/10] RUN pip install --no-cache-dir uv==0.13.10\n#8 CACHED\n\n#9 [runtime  7/10] COPY tools ./tools\n#9 CACHED\n\n#10 [runtime  9/10] COPY config ./config\n#10 CACHED\n\n#11 [runtime  8/10] COPY third_party ./third_party\n#11 CACHED\n\n#12 [runtime  2/10] WORKDIR /app\n#12 CACHED\n\n#13 [runtime  6/10] RUN uv sync --locked --no-dev\n#13 CACHED\n\n#14 [runtime 10/10] RUN useradd --create-home lab && mkdir /app/state && chown lab:lab /app/state\n#14 CACHED\n\n#15 exporting to image\n#15 exporting layers done\n#15 exporting manifest sha256:9c3dd9dbbf57d18fd45f39479657b33edc119b1bef3eacb880be794f7d8c22f0 0.0s done\n#15 exporting config sha256:93c402cc0c79b6a1d962b7e9fbea2f75c5776fcbb076df3c1ecf673e969c2d55\n#15 exporting config sha256:93c402cc0c79b6a1d962b7e9fbea2f75c5776fcbb076df3c1ecf673e969c2d55 0.0s done\n#15 exporting attestation manifest sha256:816d7c24d573747c3ec3a170c5d8391219f202f2c5e30cdd103e59102e73be48 0.0s done\n#15 exporting manifest list sha256:40fe99ba4df4a48fab10df30dede14f4f9ccda21302e173e5fe9f65482d87076 0.0s done\n#15 naming to docker.io/library/public-evidence-lab:grounding done\n#15 unpacking to docker.io/library/public-evidence-lab:grounding done\n#15 DONE 0.1s\n\nView build details: docker-desktop://dashboard/build/desktop-linux/desktop-linux/aat4vrfjqczz7w38q4ixd12hd\n"
+  }
+]

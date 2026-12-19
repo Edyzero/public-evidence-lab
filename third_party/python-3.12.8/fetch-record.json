@@ -1,0 +1,30 @@
+[
+  {
+    "path": "LICENSE",
+    "url": "https://raw.githubusercontent.com/python/cpython/v3.12.8/LICENSE",
+    "sha256": "3b2f81fe21d181c499c59a256c8e1968455d6689d269aa85373bfb6af41da3bf",
+    "bytes": 13936,
+    "retrieved_at": "2026-11-30T02:18:40.718127+00:00"
+  },
+  {
+    "path": "Doc/license.rst",
+    "url": "https://raw.githubusercontent.com/python/cpython/v3.12.8/Doc/license.rst",
+    "sha256": "bad93f2d7f71f6729b12cf0080951ace371acaf5e3fd6835118d53cd4bfd9120",
+    "bytes": 53905,
+    "retrieved_at": "2026-11-30T02:18:40.845745+00:00"
+  },
+  {
+    "path": "Doc/copyright.rst",
+    "url": "https://raw.githubusercontent.com/python/cpython/v3.12.8/Doc/copyright.rst",
+    "sha256": "9e5e6634a7f5444dd83da55ccb265bac825abf72ecddccf7e394f284636bd9df",
+    "bytes": 451,
+    "retrieved_at": "2026-11-30T02:18:40.957044+00:00"
+  },
+  {
+    "path": "Doc/tutorial/controlflow.rst",
+    "url": "https://raw.githubusercontent.com/python/cpython/v3.12.8/Doc/tutorial/controlflow.rst",
+    "sha256": "1e589edc233e3654a8a64073e1cce668304453c1d64e163955df8e08dec73f66",
+    "bytes": 40828,
+    "retrieved_at": "2026-11-30T02:18:41.071949+00:00"
+  }
+]

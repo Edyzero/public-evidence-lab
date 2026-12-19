@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-01",
+  "profile": "analyst",
+  "corpus_revision": "f0e52bdbd0e5580f4b33a3f5509370b9a6143526f9b58d2a41ee1c2b44f33e1e",
+  "checks": [
+    {
+      "task": "China minus India 2024",
+      "status": "PASS",
+      "observed": "-41,960,791 with both raw operands cited"
+    },
+    {
+      "task": "Unavailable 2099 numeric request",
+      "status": "PASS",
+      "observed": "ABSTAIN"
+    },
+    {
+      "task": "Explanatory RAG",
+      "status": "FUNCTIONAL",
+      "observed": "Retrieved official methodology and generated cited prose; comparison answer incomplete, not a quality pass"
+    },
+    {
+      "task": "Switch model mode to numeric mode",
+      "status": "PASS",
+      "observed": "Exact population records label; deterministic calculation"
+    }
+  ],
+  "approval": "No user report approved during browser testing.",
+  "screenshot": "docs/assets/analyst-preview.jpg"
+}

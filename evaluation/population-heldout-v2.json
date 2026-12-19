@@ -1,0 +1,111 @@
+[
+  {
+    "query": "How many people lived in Brazil in 2007?",
+    "countries": [
+      "bra"
+    ],
+    "years": [
+      2007
+    ],
+    "operation": "lookup"
+  },
+  {
+    "query": "What was the population of Pakistan in 2011?",
+    "countries": [
+      "pak"
+    ],
+    "years": [
+      2011
+    ],
+    "operation": "lookup"
+  },
+  {
+    "query": "US population 2006",
+    "countries": [
+      "usa"
+    ],
+    "years": [
+      2006
+    ],
+    "operation": "lookup"
+  },
+  {
+    "query": "How much did China grow from 2002 to 2018?",
+    "countries": [
+      "chn"
+    ],
+    "years": [
+      2002,
+      2018
+    ],
+    "operation": "growth"
+  },
+  {
+    "query": "Compare Indonesia and Nigeria in 2017",
+    "countries": [
+      "idn",
+      "nga"
+    ],
+    "years": [
+      2017
+    ],
+    "operation": "difference"
+  },
+  {
+    "query": "World population change 2001 2019",
+    "countries": [
+      "wld"
+    ],
+    "years": [
+      2001,
+      2019
+    ],
+    "operation": "growth"
+  },
+  {
+    "query": "Japan versus Brazil population 2009",
+    "countries": [
+      "jpn",
+      "bra"
+    ],
+    "years": [
+      2009
+    ],
+    "operation": "difference"
+  },
+  {
+    "query": "United States population growth 2013 2023",
+    "countries": [
+      "usa"
+    ],
+    "years": [
+      2013,
+      2023
+    ],
+    "operation": "growth"
+  },
+  {
+    "query": "Nigeria population in 2027",
+    "countries": [],
+    "years": [],
+    "operation": "abstain"
+  },
+  {
+    "query": "Why was India's population larger in 2019?",
+    "countries": [],
+    "years": [],
+    "operation": "abstain"
+  },
+  {
+    "query": "France population 2021",
+    "countries": [],
+    "years": [],
+    "operation": "abstain"
+  },
+  {
+    "query": "India population density in 2014",
+    "countries": [],
+    "years": [],
+    "operation": "abstain"
+  }
+]

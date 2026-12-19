@@ -1,0 +1,25 @@
+{
+  "platform": "Windows",
+  "runs": [
+    {
+      "workers": 1,
+      "requests": 40,
+      "ok": 40,
+      "p50_seconds": 0.008235299999796553,
+      "p95_seconds": 0.00882139999885112,
+      "queue_p95_ms": 0.0006000009307172149,
+      "requests_per_second": 119.52440045814606
+    },
+    {
+      "workers": 4,
+      "requests": 40,
+      "ok": 40,
+      "p50_seconds": 0.031414400000358,
+      "p95_seconds": 0.03387300000031246,
+      "queue_p95_ms": 23.792299998603994,
+      "requests_per_second": 125.30888640510622
+    }
+  ],
+  "scope": "numeric HTTP only",
+  "limits": "Warm localhost requests; no LLM, cloud, or multi-user isolation claim."
+}

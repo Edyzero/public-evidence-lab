@@ -1,0 +1,49 @@
+name: offline-fixture
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  check:
+    strategy:
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7
+        with:
+          python-version: '3.12'
+      - name: Explicit dependency setup
+        run: |
+          python -m pip install uv==0.13.10
+          uv sync --locked
+      - name: Lint
+        run: uv run --offline --no-sync ruff check .
+      - name: Offline fixture tests
+        run: uv run --offline --no-sync pytest -q -m "not local_model"
+      - name: Documentation and hygiene
+        run: |
+          uv run --offline --no-sync python tools/validate_docs.py
+          uv run --offline --no-sync python tools/hygiene.py
+      - name: Build package
+        run: uv build
+      - name: Clean process startup and restart boundary
+        run: uv run --offline --no-sync python tools/smoke_demo.py
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        with:
+          name: startup-${{ matrix.os }}
+          path: reports/startup-smoke.json
+  container:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          persist-credentials: false
+      - name: Build locked Linux verification image
+        run: docker build --target verification -t public-evidence-lab:verification .
+      - name: Test with external networking disabled
+        run: |
+          docker run --rm --network none public-evidence-lab:verification
+          docker run --rm --network none public-evidence-lab:verification /app/.venv/bin/python tools/smoke_demo.py --output /tmp/startup.json

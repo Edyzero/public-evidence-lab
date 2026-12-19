@@ -1,0 +1,12 @@
+SPDX-License-Identifier: CC0-1.0
+
+The original synthetic data in src/public_evidence_lab/fixtures/ and evaluation/
+is offered under Creative Commons CC0 1.0 Universal.
+
+To the extent possible under law, the contributors waive all copyright and related
+or neighboring rights in these original fixtures. They are provided without warranty.
+The complete legal instrument is https://creativecommons.org/publicdomain/zero/1.0/legalcode
+
+These fixtures describe fictional software for education, not real product policy.
+This dedication does not apply to Python documentation, dependency packages, model
+weights, or any third-party source material.

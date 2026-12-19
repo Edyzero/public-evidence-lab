@@ -1,0 +1,4 @@
+# Preserve source snapshots, frozen evaluations and report digests on every platform.
+* -text
+*.jpg binary
+*.png binary

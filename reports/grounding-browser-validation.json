@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-01",
+  "method": "CUA browser interaction with local preview",
+  "url": "http://127.0.0.1:8767/",
+  "checks": [
+    {
+      "query": "Calculate the population density of Brazil in 2024.",
+      "selected_mode": "local-model",
+      "status": "ABSTAIN",
+      "actual_generation": "population",
+      "routing_notice_visible": true
+    },
+    {
+      "query": "What is population density?",
+      "selected_mode": "local-model",
+      "status": "OK",
+      "claim_ids_visible": true,
+      "exact_quote_label_visible": true,
+      "migrated_revision": "83d72c069bb897cbca266c62432d117a2bda6c0ea38a3844063824d6c8233c27",
+      "sentence_boundary_passages_visible": true,
+      "approve_disabled_before_checkbox": true,
+      "export_disabled_before_approval": true
+    }
+  ],
+  "real_user_report_approved": false
+}

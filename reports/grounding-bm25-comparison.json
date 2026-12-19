@@ -1,0 +1,798 @@
+{
+  "profile": "development-comparison",
+  "model": "llama3.2:latest",
+  "digest": "a80c4f17acd55265feec403c7aef86be0c25983ab279d83f3bcd3abbcb5b8b72",
+  "retrieval": "bm25",
+  "cpu": "AMD64 Family 25 Model 97 Stepping 2, AuthenticAMD",
+  "records": [
+    {
+      "query": "What does de facto population mean?",
+      "expected_status": "OK",
+      "seconds": 3.6407464999992953,
+      "result": {
+        "request_id": "ec43ae92-2426-429a-b82e-137b3dad3a8a",
+        "status": "OK",
+        "answer": {
+          "text": "The de facto population refers to the total number of residents in a country or territory, regardless of their legal status or citizenship.",
+          "status": "OK",
+          "citations": [
+            {
+              "chunk_id": "96845f200a72e913bbdf4348",
+              "document_id": "population-metadata-en-pop-dnst",
+              "section": "Population density (people per sq. km of land area) / Statisticalconceptandmethodology",
+              "start": 1745,
+              "end": 2259,
+              "quote": "Population is based on the de facto definition of population, which counts all residents regardless of legal status or citizenship - except for refugees not permanently settled in the country of asylum, who are generally considered part of the population of their country of origin. Land area is a country's total area, excluding area under inland water bodies, national claims to continental shelf, and exclusive economic zones. In most cases the definition of inland water bodies includes major rivers and lakes.",
+              "revision": "f0e52bdbd0e5580f4b33a3f5509370b9a6143526f9b58d2a41ee1c2b44f33e1e"
+            }
+          ],
+          "kind": "local-model",
+          "support": "HUMAN_REVIEW_REQUIRED",
+          "claims": [
+            {
+              "text": "The de facto population refers to the total number of residents in a country or territory, regardless of their legal status or citizenship.",
+              "citation_ids": [
+                "96845f200a72e913bbdf4348"
+              ],
+              "support": "MODEL_ASSESSED"
+            }
+          ]
+        },
+        "evidence": [
+          {
+            "chunk_id": "236c256c5ff6114483b563e7",
+            "document_id": "population-metadata-sp-pop-totl",
+            "section": "Population, total / Longdefinition",
+            "start": 73,
+            "end": 250,
+            "text": "Total population is based on the de facto definition of population, which counts all residents regardless of legal status or citizenship. The values shown are midyear estimates.",
+            "document_hash": "24f7a5eccac8f9e5be9509b7c5f56be26572c6737b8509d75df16d4c7cf1e19f",
+            "revision": "f0e52bdbd0e5580f4b33a3f5509370b9a6143526f9b58d2a41ee1c2b44f33e1e",
+            "source_url": "https://api.worldbank.org/v2/sources/2/series/SP.POP.TOTL/metadata?format=json",
+            "score": 6.808243283514364
+          },
+          {
+            "chunk_id": "de225fbcdf5efa55c04dbc52",
+            "document_id": "population-metadata-sp-pop-grow",
+            "section": "Population growth (annual %) / Longdefinition",
+            "start": 95,
+            "end": 370,
+            "text": "Annual population growth rate for year t is the exponential rate of growth of midyear population from year t-1 to t, expressed as a percentage. Population is based on the de facto definition of population, which counts all residents regardless of legal status or citizenship.",
+            "document_hash": "52ca00c1addcc7b0af4f7557b1c84e82c65209564b33764e0c674d481cfce88b",
+            "revision": "f0e52bdbd0e5580f4b33a3f5509370b9a6143526f9b58d2a41ee1c2b44f33e1e",
+            "source_url": "https://api.worldbank.org/v2/sources/2/series/SP.POP.GROW/metadata?format=json",
+            "score": 5.122728278699972
+          },
+          {
+            "chunk_id": "96845f200a72e913bbdf4348",
+            "document_id": "population-metadata-en-pop-dnst",
+            "section": "Population density (people per sq. km of land area) / Statisticalconceptandmethodology",
+            "start": 1745,
+            "end": 2259,
+            "text": "Population is based on the de facto definition of population, which counts all residents regardless of legal status or citizenship - except for refugees not permanently settled in the country of asylum, who are generally considered part of the population of their country of origin. Land area is a country's total area, excluding area under inland water bodies, national claims to continental shelf, and exclusive economic zones. In most cases the definition of inland water bodies includes major rivers and lakes.",
+            "document_hash": "982e48c78a18ff9a92635d117fe979c28037d5679256b41b1758c53e7e417a9a",
+            "revision": "f0e52bdbd0e5580f4b33a3f5509370b9a6143526f9b58d2a41ee1c2b44f33e1e",
+            "source_url": "https://api.worldbank.org/v2/sources/2/series/EN.POP.DNST/metadata?format=json",
+            "score": 3.5182374039296334
+          },
+          {
+            "chunk_id": "361e707bf300c5336b0840c2",
+            "document_id": "population-metadata-en-pop-dnst",
+            "section": "Population density (people per sq. km of land area) / Statisticalconceptandmethodology",
+            "start": 830,
+            "end": 1363,
+            "text": "Methodology: Population density is midyear population divided by land area in square kilometers. This ratio can be calculated for any territorial unit for any point in time, depending on the source of the population data. Population estimates are prepared by World Bank staff from variety of sources. They are based on the de facto definition of population and include all residents regardless of legal status or citizenship, within the physical boundaries of a country and under the jurisdiction of that country's political control.",
+            "document_hash": "982e48c78a18ff9a92635d117fe979c28037d5679256b41b1758c53e7e417a9a",
+            "revision": "f0e52bdbd0e5580f4b33a3f5509370b9a6143526f9b58d2a41ee1c2b44f33e1e",
+            "source_url": "https://api.worldbank.org/v2/sources/2/series/EN.POP.DNST/metadata?format=json",
+            "score": 3.4262544470662375
+          },
+          {
+            "chunk_id": "c03aa2b0f782b001f6c11b5c",
+            "document_id": "population-metadata-en-pop-dnst",
+            "section": "Population density (people per sq. km of land area) / Longdefinition",
+            "start": 141,
+            "end": 738,
+            "text": "Population density is midyear population divided by land area in square kilometers. Population is based on the de facto definition of population, which counts all residents regardless of legal status or citizenship--except for refugees not permanently settled in the country of asylum, who are generally considered part of the population of their country of origin. Land area is a country's total area, excluding area under inland water bodies, national claims to continental shelf, and exclusive economic zones. In most cases the definition of inland water bodies includes major rivers and lakes.",
+            "document_hash": "982e48c78a18ff9a92635d117fe979c28037d5679256b41b1758c53e7e417a9a",
+            "revision": "f0e52bdbd0e5580f4b33a3f5509370b9a6143526f9b58d2a41ee1c2b44f33e1e",
+            "source_url": "https://api.worldbank.org/v2/sources/2/series/EN.POP.DNST/metadata?format=json",
+            "score": 3.177064353915594
+          }
+        ],
+        "revision": "f0e52bdbd0e5580f4b33a3f5509370b9a6143526f9b58d2a41ee1c2b44f33e1e",
+        "retrieval": "bm25",
+        "encoder": "sentence-transformers:23c61c55d84d9ab0045288ba589018e80ff90cf894514f5676e351c14624d255",
+        "generation": "local-model",
+        "requested_generation": "local-model",
+        "review_state": "PENDING",
+        "review_digest": "e28a7d0e67aa7a3f276a14a90f4188af3a0319802d778d46a604090dfd468544",
+        "trace": [
+          {
+            "node": "request_validation",
+            "status": "OK",
+            "elapsed_ms": 0.013,
+            "steps": 1,
+            "tools": 0,
+            "retries": 0,
+            "cited_ids": []
+          },
+          {
+            "node": "model_request",
+            "status": "OK",
+            "elapsed_ms": 803.287,
+            "steps": 2,
+            "tools": 0,
+            "retries": 0,
+            "cited_ids": []
+          },
+          {
+            "node": "tool_execution",
+            "status": "OK",
+            "elapsed_ms": 2.942,
+            "steps": 3,
+            "tools": 1,
+            "retries": 0,
+            "cited_ids": [],
+            "tool": "search_corpus"
+          },
+          {
+            "node": "model_request",
+            "status": "OK",
+            "elapsed_ms": 362.744,
+            "steps": 4,
+            "tools": 1,
+            "retries": 0,
+            "cited_ids": []
+          },
+          {
+            "node": "evidence_preparation",
+            "status": "OK",
+            "elapsed_ms": 0.039,
+            "steps": 5,
+            "tools": 1,
+            "retries": 0,
+            "cited_ids": []
+          },
+          {
+            "node": "answer_generation",
+            "status": "OK",
+            "elapsed_ms": 2458.951,
+            "steps": 6,
+            "tools": 1,
+            "retries": 0,
+            "cited_ids": [
+              "96845f200a72e913bbdf4348"
+            ]
+          },
+          {
+            "node": "output_validation",
+            "status": "OK",
+            "elapsed_ms": 0.954,
+            "steps": 7,
+            "tools": 1,
+            "retries": 0,
+            "cited_ids": []
+          }
+        ],
+        "retrieval_ms": 2.9334999999264255,
+        "errors": [],
+        "timing": {
+          "queue_ms": 0.0024000000848900527,
+          "execution_ms": 3640.6915000006848,
+          "total_ms": 3640.694200001235
+        },
+        "assessment": {
+          "status": "OK",
+          "summary": "De facto population refers to the total number of residents in a country or territory, regardless of their legal status or citizenship.",
+          "facts": [
+            {
+              "fact": "De facto population refers to the total number of residents in a country or territory, regardless of their legal status or citizenship.",
+              "evidence_ids": [
+                "E1",
+                "E2",
+                "E3",
+                "E4",
+                "E5"
+              ],
+              "missing_information": ""
+            }
+          ]
+        }
+      }
+    },
+    {
+      "query": "What is population density?",
+      "expected_status": "OK",
+      "seconds": 2.789439799998945,
+      "result": {
+        "request_id": "7e5cbb0d-e44d-4acd-90dc-fcb049350692",
+        "status": "OK",
+        "answer": {
+          "text": "Population density is midyear population divided by land area in square kilometers.",
+          "status": "OK",
+          "citations": [
+            {
+              "chunk_id": "2676ab9df47bbf92b3e43762",
+              "document_id": "population-metadata-en-pop-dnst",
+              "section": "Population density (people per sq. km of land area) / Statisticalconceptandmethodology",
+              "start": 1364,
+              "end": 1744,
+              "quote": "Refugees not permanently settled in the country of asylum are considered part of the population of their country of origin. Population numbers are either current census data or historical census data extrapolated through demographic methods. The count also excludes visitors from overseas. Population density is calculated by dividing midyear population by land area in a country.",
+              "revision": "f0e52bdbd0e5580f4b33a3f5509370b9a6143526f9b58d2a41ee1c2b44f33e1e"
+            },
+            {
+              "chunk_id": "361e707bf300c5336b0840c2",
+              "document_id": "population-metadata-en-pop-dnst",
+              "section": "Population density (people per sq. km of land area) / Statisticalconceptandmethodology",
+              "start": 830,
+              "end": 1363,
+              "quote": "Methodology: Population density is midyear population divided by land area in square kilometers. This ratio can be calculated for any territorial unit for any point in time, depending on the source of the population data. Population estimates are prepared by World Bank staff from variety of sources. They are based on the de facto definition of population and include all residents regardless of legal status or citizenship, within the physical boundaries of a country and under the jurisdiction of that country's political control.",
+              "revision": "f0e52bdbd0e5580f4b33a3f5509370b9a6143526f9b58d2a41ee1c2b44f33e1e"
+            },
+            {
+              "chunk_id": "c03aa2b0f782b001f6c11b5c",
+              "document_id": "population-metadata-en-pop-dnst",
+              "section": "Population density (people per sq. km of land area) / Longdefinition",
+              "start": 141,
+              "end": 738,
+              "quote": "Population density is midyear population divided by land area in square kilometers. Population is based on the de facto definition of population, which counts all residents regardless of legal status or citizenship--except for refugees not permanently settled in the country of asylum, who are generally considered part of the population of their country of origin. Land area is a country's total area, excluding area under inland water bodies, national claims to continental shelf, and exclusive economic zones. In most cases the definition of inland water bodies includes major rivers and lakes.",
+              "revision": "f0e52bdbd0e5580f4b33a3f5509370b9a6143526f9b58d2a41ee1c2b44f33e1e"
+            }
+          ],
+          "kind": "local-model",
+          "support": "HUMAN_REVIEW_REQUIRED",
+          "claims": [
+            {
+              "text": "Population density is midyear population divided by land area in square kilometers.",
+              "citation_ids": [
+                "2676ab9df47bbf92b3e43762",
+                "361e707bf300c5336b0840c2",
+                "c03aa2b0f782b001f6c11b5c"
+              ],
+              "support": "EXACT_QUOTE"
+            }
+          ]
+        },
+        "evidence": [
+          {
+            "chunk_id": "2676ab9df47bbf92b3e43762",
+            "document_id": "population-metadata-en-pop-dnst",
+            "section": "Population density (people per sq. km of land area) / Statisticalconceptandmethodology",
+            "start": 1364,
+            "end": 1744,
+            "text": "Refugees not permanently settled in the country of asylum are considered part of the population of their country of origin. Population numbers are either current census data or historical census data extrapolated through demographic methods. The count also excludes visitors from overseas. Population density is calculated by dividing midyear population by land area in a country.",
+            "document_hash": "982e48c78a18ff9a92635d117fe979c28037d5679256b41b1758c53e7e417a9a",
+            "revision": "f0e52bdbd0e5580f4b33a3f5509370b9a6143526f9b58d2a41ee1c2b44f33e1e",
+            "source_url": "https://api.worldbank.org/v2/sources/2/series/EN.POP.DNST/metadata?format=json",
+            "score": 2.54216904089288
+          },
+          {
+            "chunk_id": "361e707bf300c5336b0840c2",
+            "document_id": "population-metadata-en-pop-dnst",
+            "section": "Population density (people per sq. km of land area) / Statisticalconceptandmethodology",
+            "start": 830,
+            "end": 1363,
+            "text": "Methodology: Population density is midyear population divided by land area in square kilometers. This ratio can be calculated for any territorial unit for any point in time, depending on the source of the population data. Population estimates are prepared by World Bank staff from variety of sources. They are based on the de facto definition of population and include all residents regardless of legal status or citizenship, within the physical boundaries of a country and under the jurisdiction of that country's political control.",
+            "document_hash": "982e48c78a18ff9a92635d117fe979c28037d5679256b41b1758c53e7e417a9a",
+            "revision": "f0e52bdbd0e5580f4b33a3f5509370b9a6143526f9b58d2a41ee1c2b44f33e1e",
+            "source_url": "https://api.worldbank.org/v2/sources/2/series/EN.POP.DNST/metadata?format=json",
+            "score": 1.9218364337231058
+          },
+          {
+            "chunk_id": "c03aa2b0f782b001f6c11b5c",
+            "document_id": "population-metadata-en-pop-dnst",
+            "section": "Population density (people per sq. km of land area) / Longdefinition",
+            "start": 141,
+            "end": 738,
+            "text": "Population density is midyear population divided by land area in square kilometers. Population is based on the de facto definition of population, which counts all residents regardless of legal status or citizenship--except for refugees not permanently settled in the country of asylum, who are generally considered part of the population of their country of origin. Land area is a country's total area, excluding area under inland water bodies, national claims to continental shelf, and exclusive economic zones. In most cases the definition of inland water bodies includes major rivers and lakes.",
+            "document_hash": "982e48c78a18ff9a92635d117fe979c28037d5679256b41b1758c53e7e417a9a",
+            "revision": "f0e52bdbd0e5580f4b33a3f5509370b9a6143526f9b58d2a41ee1c2b44f33e1e",
+            "source_url": "https://api.worldbank.org/v2/sources/2/series/EN.POP.DNST/metadata?format=json",
+            "score": 1.7820620683258686
+          },
+          {
+            "chunk_id": "6278c344792aac0c8fa193d7",
+            "document_id": "population-metadata-sp-pop-totl",
+            "section": "Population, total / Statisticalconceptandmethodology",
+            "start": 2392,
+            "end": 2852,
+            "text": "Population projections, starting from a base year are projected forward using assumptions of mortality, fertility, and migration by age and sex through 2050, based on the UN Population Division's World Population Prospects database medium variant. Statistical concept(s): Estimates of total population describe the size of total population. Population estimates are dependent on the demographic components of change that are fertility, mortality and migration.",
+            "document_hash": "24f7a5eccac8f9e5be9509b7c5f56be26572c6737b8509d75df16d4c7cf1e19f",
+            "revision": "f0e52bdbd0e5580f4b33a3f5509370b9a6143526f9b58d2a41ee1c2b44f33e1e",
+            "source_url": "https://api.worldbank.org/v2/sources/2/series/SP.POP.TOTL/metadata?format=json",
+            "score": 1.4588340008900758e-06
+          },
+          {
+            "chunk_id": "ffaf3760ca8044b555cd841e",
+            "document_id": "population-methodology-growth",
+            "section": "Interpreting population growth",
+            "start": 33,
+            "end": 326,
+            "text": "These original project notes explain the calculation, not demographic causes. Total period percentage change is (end population minus start population) divided by start population, multiplied by 100. It is not an annual growth rate. A population series alone cannot establish causes of change.",
+            "document_hash": "d0da097646308b804378fa22e85afb978084625e8fc1a1063ebdb076cd9a1efe",
+            "revision": "f0e52bdbd0e5580f4b33a3f5509370b9a6143526f9b58d2a41ee1c2b44f33e1e",
+            "source_url": null,
+            "score": 1.43835015357613e-06
+          }
+        ],
+        "revision": "f0e52bdbd0e5580f4b33a3f5509370b9a6143526f9b58d2a41ee1c2b44f33e1e",
+        "retrieval": "bm25",
+        "encoder": "sentence-transformers:23c61c55d84d9ab0045288ba589018e80ff90cf894514f5676e351c14624d255",
+        "generation": "local-model",
+        "requested_generation": "local-model",
+        "review_state": "PENDING",
+        "review_digest": "d20d7832bcb9bb0174e43c32bda20146be9ff2d321cff2068d9c5be73bf9f462",
+        "trace": [
+          {
+            "node": "request_validation",
+            "status": "OK",
+            "elapsed_ms": 0.022,
+            "steps": 1,
+            "tools": 0,
+            "retries": 0,
+            "cited_ids": []
+          },
+          {
+            "node": "model_request",
+            "status": "OK",
+            "elapsed_ms": 435.13,
+            "steps": 2,
+            "tools": 0,
+            "retries": 0,
+            "cited_ids": []
+          },
+          {
+            "node": "tool_execution",
+            "status": "OK",
+            "elapsed_ms": 2.272,
+            "steps": 3,
+            "tools": 1,
+            "retries": 0,
+            "cited_ids": [],
+            "tool": "search_corpus"
+          },
+          {
+            "node": "model_request",
+            "status": "OK",
+            "elapsed_ms": 364.701,
+            "steps": 4,
+            "tools": 1,
+            "retries": 0,
+            "cited_ids": []
+          },
+          {
+            "node": "evidence_preparation",
+            "status": "OK",
+            "elapsed_ms": 0.039,
+            "steps": 5,
+            "tools": 1,
+            "retries": 0,
+            "cited_ids": []
+          },
+          {
+            "node": "answer_generation",
+            "status": "OK",
+            "elapsed_ms": 1976.635,
+            "steps": 6,
+            "tools": 1,
+            "retries": 0,
+            "cited_ids": [
+              "2676ab9df47bbf92b3e43762",
+              "361e707bf300c5336b0840c2",
+              "c03aa2b0f782b001f6c11b5c"
+            ]
+          },
+          {
+            "node": "output_validation",
+            "status": "OK",
+            "elapsed_ms": 1.42,
+            "steps": 7,
+            "tools": 1,
+            "retries": 0,
+            "cited_ids": []
+          }
+        ],
+        "retrieval_ms": 2.2671000006084796,
+        "errors": [],
+        "timing": {
+          "queue_ms": 0.0013999997463542968,
+          "execution_ms": 2789.396600001055,
+          "total_ms": 2789.398599999913
+        },
+        "assessment": {
+          "status": "OK",
+          "summary": "Population density is calculated by dividing midyear population by land area in a country.",
+          "facts": [
+            {
+              "fact": "Population density is calculated by dividing midyear population by land area in a country.",
+              "evidence_ids": [
+                "E1",
+                "E2",
+                "E3"
+              ],
+              "missing_information": ""
+            }
+          ]
+        }
+      }
+    },
+    {
+      "query": "Can population projections be treated as certain?",
+      "expected_status": "OK",
+      "seconds": 1.4956733000017266,
+      "result": {
+        "request_id": "b0b5668c-24dd-48c2-a32c-1bfeb1e652e6",
+        "status": "ABSTAIN",
+        "answer": {
+          "text": "Population projections have a wide range of uncertainty.",
+          "status": "ABSTAIN",
+          "citations": [],
+          "kind": "local-model",
+          "support": "HUMAN_REVIEW_REQUIRED",
+          "claims": []
+        },
+        "evidence": [
+          {
+            "chunk_id": "2bf2066290905a7bdb0ad2b7",
+            "document_id": "population-metadata-sp-pop-totl",
+            "section": "Population, total / Statisticalconceptandmethodology",
+            "start": 1854,
+            "end": 2391,
+            "text": "Estimating migration is difficult. At any time many people are located outside their home country as tourists, workers, or refugees or for other reasons. Standards for the duration and purpose of international moves that qualify as migration vary, and estimates require information on flows into and out of countries that is difficult to collect. One of the major data sources of this indicator is UN Population Division's World Population Prospects, which use the cohort component method to produce population estimates and projections.",
+            "document_hash": "24f7a5eccac8f9e5be9509b7c5f56be26572c6737b8509d75df16d4c7cf1e19f",
+            "revision": "f0e52bdbd0e5580f4b33a3f5509370b9a6143526f9b58d2a41ee1c2b44f33e1e",
+            "source_url": "https://api.worldbank.org/v2/sources/2/series/SP.POP.TOTL/metadata?format=json",
+            "score": 5.1487473913409145
+          },
+          {
+            "chunk_id": "745c713d102d14665c8214e9",
+            "document_id": "population-metadata-sp-pop-totl",
+            "section": "Population, total / Limitationsandexceptions",
+            "start": 3760,
+            "end": 3870,
+            "text": "Because future trends cannot be known with certainty, population projections have a wide range of uncertainty.",
+            "document_hash": "24f7a5eccac8f9e5be9509b7c5f56be26572c6737b8509d75df16d4c7cf1e19f",
+            "revision": "f0e52bdbd0e5580f4b33a3f5509370b9a6143526f9b58d2a41ee1c2b44f33e1e",
+            "source_url": "https://api.worldbank.org/v2/sources/2/series/SP.POP.TOTL/metadata?format=json",
+            "score": 4.717470245802972
+          },
+          {
+            "chunk_id": "16385c8233637efe288548d9",
+            "document_id": "population-metadata-sp-pop-totl",
+            "section": "Population, total / Statisticalconceptandmethodology",
+            "start": 2853,
+            "end": 3095,
+            "text": "As the size of population continues to change throughout the time even within a year, a reference time in the year that the estimate refers to is needed, such as mid-year, end-year or beginning of year. The values shown are midyear estimates.",
+            "document_hash": "24f7a5eccac8f9e5be9509b7c5f56be26572c6737b8509d75df16d4c7cf1e19f",
+            "revision": "f0e52bdbd0e5580f4b33a3f5509370b9a6143526f9b58d2a41ee1c2b44f33e1e",
+            "source_url": "https://api.worldbank.org/v2/sources/2/series/SP.POP.TOTL/metadata?format=json",
+            "score": 4.48231932682515
+          },
+          {
+            "chunk_id": "de225fbcdf5efa55c04dbc52",
+            "document_id": "population-metadata-sp-pop-grow",
+            "section": "Population growth (annual %) / Longdefinition",
+            "start": 95,
+            "end": 370,
+            "text": "Annual population growth rate for year t is the exponential rate of growth of midyear population from year t-1 to t, expressed as a percentage. Population is based on the de facto definition of population, which counts all residents regardless of legal status or citizenship.",
+            "document_hash": "52ca00c1addcc7b0af4f7557b1c84e82c65209564b33764e0c674d481cfce88b",
+            "revision": "f0e52bdbd0e5580f4b33a3f5509370b9a6143526f9b58d2a41ee1c2b44f33e1e",
+            "source_url": "https://api.worldbank.org/v2/sources/2/series/SP.POP.GROW/metadata?format=json",
+            "score": 2.873413321418173
+          },
+          {
+            "chunk_id": "6278c344792aac0c8fa193d7",
+            "document_id": "population-metadata-sp-pop-totl",
+            "section": "Population, total / Statisticalconceptandmethodology",
+            "start": 2392,
+            "end": 2852,
+            "text": "Population projections, starting from a base year are projected forward using assumptions of mortality, fertility, and migration by age and sex through 2050, based on the UN Population Division's World Population Prospects database medium variant. Statistical concept(s): Estimates of total population describe the size of total population. Population estimates are dependent on the demographic components of change that are fertility, mortality and migration.",
+            "document_hash": "24f7a5eccac8f9e5be9509b7c5f56be26572c6737b8509d75df16d4c7cf1e19f",
+            "revision": "f0e52bdbd0e5580f4b33a3f5509370b9a6143526f9b58d2a41ee1c2b44f33e1e",
+            "source_url": "https://api.worldbank.org/v2/sources/2/series/SP.POP.TOTL/metadata?format=json",
+            "score": 2.3032087857388004
+          }
+        ],
+        "revision": "f0e52bdbd0e5580f4b33a3f5509370b9a6143526f9b58d2a41ee1c2b44f33e1e",
+        "retrieval": "bm25",
+        "encoder": "sentence-transformers:23c61c55d84d9ab0045288ba589018e80ff90cf894514f5676e351c14624d255",
+        "generation": "local-model",
+        "requested_generation": "local-model",
+        "review_state": "PENDING",
+        "review_digest": "2421c06018525f154a9ed4843de6a1415fba39f8190c28442544cdb5e0794950",
+        "trace": [
+          {
+            "node": "request_validation",
+            "status": "OK",
+            "elapsed_ms": 0.015,
+            "steps": 1,
+            "tools": 0,
+            "retries": 0,
+            "cited_ids": []
+          },
+          {
+            "node": "model_request",
+            "status": "OK",
+            "elapsed_ms": 455.741,
+            "steps": 2,
+            "tools": 0,
+            "retries": 0,
+            "cited_ids": []
+          },
+          {
+            "node": "tool_execution",
+            "status": "OK",
+            "elapsed_ms": 2.381,
+            "steps": 3,
+            "tools": 1,
+            "retries": 0,
+            "cited_ids": [],
+            "tool": "search_corpus"
+          },
+          {
+            "node": "model_request",
+            "status": "OK",
+            "elapsed_ms": 349.523,
+            "steps": 4,
+            "tools": 1,
+            "retries": 0,
+            "cited_ids": []
+          },
+          {
+            "node": "evidence_preparation",
+            "status": "OK",
+            "elapsed_ms": 0.039,
+            "steps": 5,
+            "tools": 1,
+            "retries": 0,
+            "cited_ids": []
+          },
+          {
+            "node": "answer_generation",
+            "status": "ABSTAIN",
+            "elapsed_ms": 680.2,
+            "steps": 6,
+            "tools": 1,
+            "retries": 0,
+            "cited_ids": []
+          },
+          {
+            "node": "output_validation",
+            "status": "ABSTAIN",
+            "elapsed_ms": 0.591,
+            "steps": 7,
+            "tools": 1,
+            "retries": 0,
+            "cited_ids": []
+          }
+        ],
+        "retrieval_ms": 2.376800001002266,
+        "errors": [],
+        "timing": {
+          "queue_ms": 0.0008000006346264854,
+          "execution_ms": 1495.6447999993543,
+          "total_ms": 1495.6458000015118
+        },
+        "assessment": {
+          "status": "ABSTAIN",
+          "summary": "Population projections have a wide range of uncertainty.",
+          "facts": [
+            {
+              "fact": "Can population projections be treated as certain?",
+              "evidence_ids": [
+                "E1",
+                "E2"
+              ],
+              "missing_information": ""
+            }
+          ]
+        }
+      }
+    },
+    {
+      "query": "How do population total and population density differ?",
+      "expected_status": "OK",
+      "seconds": 4.009769000000233,
+      "result": {
+        "request_id": "a6999a05-9678-4998-86ea-763376379b48",
+        "status": "OK",
+        "answer": {
+          "text": "Population total and population density differ in that population total refers to the total number of people living in a country or region at a given time, while population density refers to the number of people per unit area, such as square kilometers. Population total is based on the de facto definition of population, which counts all residents regardless of legal status or citizenship, whereas population density is calculated by dividing the total population by the land area.",
+          "status": "OK",
+          "citations": [
+            {
+              "chunk_id": "236c256c5ff6114483b563e7",
+              "document_id": "population-metadata-sp-pop-totl",
+              "section": "Population, total / Longdefinition",
+              "start": 73,
+              "end": 250,
+              "quote": "Total population is based on the de facto definition of population, which counts all residents regardless of legal status or citizenship. The values shown are midyear estimates.",
+              "revision": "f0e52bdbd0e5580f4b33a3f5509370b9a6143526f9b58d2a41ee1c2b44f33e1e"
+            }
+          ],
+          "kind": "local-model",
+          "support": "HUMAN_REVIEW_REQUIRED",
+          "claims": [
+            {
+              "text": "Population total and population density differ in that population total refers to the total number of people living in a country or region at a given time, while population density refers to the number of people per unit area, such as square kilometers. Population total is based on the de facto definition of population, which counts all residents regardless of legal status or citizenship, whereas population density is calculated by dividing the total population by the land area.",
+              "citation_ids": [
+                "236c256c5ff6114483b563e7"
+              ],
+              "support": "MODEL_ASSESSED"
+            }
+          ]
+        },
+        "evidence": [
+          {
+            "chunk_id": "c03aa2b0f782b001f6c11b5c",
+            "document_id": "population-metadata-en-pop-dnst",
+            "section": "Population density (people per sq. km of land area) / Longdefinition",
+            "start": 141,
+            "end": 738,
+            "text": "Population density is midyear population divided by land area in square kilometers. Population is based on the de facto definition of population, which counts all residents regardless of legal status or citizenship--except for refugees not permanently settled in the country of asylum, who are generally considered part of the population of their country of origin. Land area is a country's total area, excluding area under inland water bodies, national claims to continental shelf, and exclusive economic zones. In most cases the definition of inland water bodies includes major rivers and lakes.",
+            "document_hash": "982e48c78a18ff9a92635d117fe979c28037d5679256b41b1758c53e7e417a9a",
+            "revision": "f0e52bdbd0e5580f4b33a3f5509370b9a6143526f9b58d2a41ee1c2b44f33e1e",
+            "source_url": "https://api.worldbank.org/v2/sources/2/series/EN.POP.DNST/metadata?format=json",
+            "score": 3.298600108930546
+          },
+          {
+            "chunk_id": "236c256c5ff6114483b563e7",
+            "document_id": "population-metadata-sp-pop-totl",
+            "section": "Population, total / Longdefinition",
+            "start": 73,
+            "end": 250,
+            "text": "Total population is based on the de facto definition of population, which counts all residents regardless of legal status or citizenship. The values shown are midyear estimates.",
+            "document_hash": "24f7a5eccac8f9e5be9509b7c5f56be26572c6737b8509d75df16d4c7cf1e19f",
+            "revision": "f0e52bdbd0e5580f4b33a3f5509370b9a6143526f9b58d2a41ee1c2b44f33e1e",
+            "source_url": "https://api.worldbank.org/v2/sources/2/series/SP.POP.TOTL/metadata?format=json",
+            "score": 3.249844754159447
+          },
+          {
+            "chunk_id": "6278c344792aac0c8fa193d7",
+            "document_id": "population-metadata-sp-pop-totl",
+            "section": "Population, total / Statisticalconceptandmethodology",
+            "start": 2392,
+            "end": 2852,
+            "text": "Population projections, starting from a base year are projected forward using assumptions of mortality, fertility, and migration by age and sex through 2050, based on the UN Population Division's World Population Prospects database medium variant. Statistical concept(s): Estimates of total population describe the size of total population. Population estimates are dependent on the demographic components of change that are fertility, mortality and migration.",
+            "document_hash": "24f7a5eccac8f9e5be9509b7c5f56be26572c6737b8509d75df16d4c7cf1e19f",
+            "revision": "f0e52bdbd0e5580f4b33a3f5509370b9a6143526f9b58d2a41ee1c2b44f33e1e",
+            "source_url": "https://api.worldbank.org/v2/sources/2/series/SP.POP.TOTL/metadata?format=json",
+            "score": 3.143561832286291
+          },
+          {
+            "chunk_id": "84aef70c47b970a8c774cb0d",
+            "document_id": "population-metadata-sp-pop-grow",
+            "section": "Population growth (annual %) / Statisticalconceptandmethodology",
+            "start": 439,
+            "end": 1087,
+            "text": "Methodology: The growth rate is computed using the exponential growth formula: r = ln(pn/p0)/n, where r is the exponential rate of growth, ln() is the natural logarithm, pn is the end period population, p0 is the beginning period population, and n is the number of years in between. Note that this is not the geometric growth rate used to compute compound growth over discrete periods. For information on total population from which the growth rates are calculated, see total population (SP.POP.TOTL). Statistical concept(s): Total population growth rates are calculated on the assumption that rate of growth is constant between two points in time.",
+            "document_hash": "52ca00c1addcc7b0af4f7557b1c84e82c65209564b33764e0c674d481cfce88b",
+            "revision": "f0e52bdbd0e5580f4b33a3f5509370b9a6143526f9b58d2a41ee1c2b44f33e1e",
+            "source_url": "https://api.worldbank.org/v2/sources/2/series/SP.POP.GROW/metadata?format=json",
+            "score": 3.0260903302866273
+          },
+          {
+            "chunk_id": "ffaf3760ca8044b555cd841e",
+            "document_id": "population-methodology-growth",
+            "section": "Interpreting population growth",
+            "start": 33,
+            "end": 326,
+            "text": "These original project notes explain the calculation, not demographic causes. Total period percentage change is (end population minus start population) divided by start population, multiplied by 100. It is not an annual growth rate. A population series alone cannot establish causes of change.",
+            "document_hash": "d0da097646308b804378fa22e85afb978084625e8fc1a1063ebdb076cd9a1efe",
+            "revision": "f0e52bdbd0e5580f4b33a3f5509370b9a6143526f9b58d2a41ee1c2b44f33e1e",
+            "source_url": null,
+            "score": 2.5447561875008344
+          }
+        ],
+        "revision": "f0e52bdbd0e5580f4b33a3f5509370b9a6143526f9b58d2a41ee1c2b44f33e1e",
+        "retrieval": "bm25",
+        "encoder": "sentence-transformers:23c61c55d84d9ab0045288ba589018e80ff90cf894514f5676e351c14624d255",
+        "generation": "local-model",
+        "requested_generation": "local-model",
+        "review_state": "PENDING",
+        "review_digest": "60bba87abf29b168968d2ff4bdf9185d9a7b3e7cd518454c13c00d5e209630f4",
+        "trace": [
+          {
+            "node": "request_validation",
+            "status": "OK",
+            "elapsed_ms": 0.014,
+            "steps": 1,
+            "tools": 0,
+            "retries": 0,
+            "cited_ids": []
+          },
+          {
+            "node": "model_request",
+            "status": "OK",
+            "elapsed_ms": 457.329,
+            "steps": 2,
+            "tools": 0,
+            "retries": 0,
+            "cited_ids": []
+          },
+          {
+            "node": "tool_execution",
+            "status": "OK",
+            "elapsed_ms": 3.25,
+            "steps": 3,
+            "tools": 1,
+            "retries": 0,
+            "cited_ids": [],
+            "tool": "search_corpus"
+          },
+          {
+            "node": "model_request",
+            "status": "OK",
+            "elapsed_ms": 395.248,
+            "steps": 4,
+            "tools": 1,
+            "retries": 0,
+            "cited_ids": []
+          },
+          {
+            "node": "evidence_preparation",
+            "status": "OK",
+            "elapsed_ms": 0.049,
+            "steps": 5,
+            "tools": 1,
+            "retries": 0,
+            "cited_ids": []
+          },
+          {
+            "node": "answer_generation",
+            "status": "OK",
+            "elapsed_ms": 3145.68,
+            "steps": 6,
+            "tools": 1,
+            "retries": 0,
+            "cited_ids": [
+              "236c256c5ff6114483b563e7"
+            ]
+          },
+          {
+            "node": "output_validation",
+            "status": "OK",
+            "elapsed_ms": 0.809,
+            "steps": 7,
+            "tools": 1,
+            "retries": 0,
+            "cited_ids": []
+          }
+        ],
+        "retrieval_ms": 3.244300000005751,
+        "errors": [],
+        "timing": {
+          "queue_ms": 0.0008999995770864189,
+          "execution_ms": 4009.734600000229,
+          "total_ms": 4009.7358000002714
+        },
+        "assessment": {
+          "status": "OK",
+          "summary": "Population total and population density differ in definition and calculation.",
+          "facts": [
+            {
+              "fact": "Population total is based on the de facto definition of population, which counts all residents regardless of legal status or citizenship.",
+              "evidence_ids": [
+                "E2",
+                "E3"
+              ],
+              "missing_information": ""
+            },
+            {
+              "fact": "Population density is midyear population divided by land area in square kilometers.",
+              "evidence_ids": [
+                "E1"
+              ],
+              "missing_information": ""
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "limits": "Assistant-authored; statuses are not semantic accuracy. No human grading.",
+  "status_correct": 3,
+  "n": 4,
+  "complete": true
+}

@@ -1,0 +1,28 @@
+{
+  "mode": "structured numeric; no inference",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "cpu": "AMD64 Family 25 Model 97 Stepping 2, AuthenticAMD",
+  "runs": [
+    {
+      "workers": 1,
+      "requests": 40,
+      "status_ok": 40,
+      "p50_ms": 21.195399999669462,
+      "p95_ms": 24.21039999990171,
+      "queue_p95_ms": 0.0015999994502635673,
+      "requests_per_second": 46.48557976639709,
+      "peak_traced_python_bytes": 4017381
+    },
+    {
+      "workers": 4,
+      "requests": 40,
+      "status_ok": 40,
+      "p50_ms": 81.42849999967439,
+      "p95_ms": 105.22380000020348,
+      "queue_p95_ms": 80.3795000001628,
+      "requests_per_second": 45.84589224245633,
+      "peak_traced_python_bytes": 4191725
+    }
+  ],
+  "limits": "In-process single-user service, serialized lock; not HTTP load or RSS. Tracing overhead included. LLM timings are in the separate RAG benchmark."
+}

@@ -1,0 +1,9 @@
+{
+  "fresh_sha256": "d28374b8f520882d054101379f716420daac17fbaf338ae4f3fb773ec5456e80",
+  "targets": {
+    "unsupported_numerical_acceptances": 0,
+    "controlled_conflicts": "all correctly labeled",
+    "existing_numeric_regressions": 0
+  },
+  "note": "Targets defined before new model experiments; inspected v5 is regression only."
+}

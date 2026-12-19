@@ -1,0 +1,830 @@
+[
+  {
+    "id": "beacon-0",
+    "split": "development",
+    "category": "answerable",
+    "query": "What is beacon batch limit?",
+    "documents": [
+      "beacon"
+    ],
+    "sections": [
+      "Beacon batch limit"
+    ],
+    "answer": "Beacon batch limit: 24 items.",
+    "status": "OK"
+  },
+  {
+    "id": "beacon-1",
+    "split": "development",
+    "category": "answerable",
+    "query": "What is beacon retry delay?",
+    "documents": [
+      "beacon"
+    ],
+    "sections": [
+      "Beacon retry delay"
+    ],
+    "answer": "Beacon retry delay: 3 seconds.",
+    "status": "OK"
+  },
+  {
+    "id": "beacon-2",
+    "split": "development",
+    "category": "answerable",
+    "query": "What is beacon output format?",
+    "documents": [
+      "beacon"
+    ],
+    "sections": [
+      "Beacon output format"
+    ],
+    "answer": "Beacon output format: JSON.",
+    "status": "OK"
+  },
+  {
+    "id": "beacon-unsupported",
+    "split": "development",
+    "category": "unsupported",
+    "query": "What is beacon orbital altitude?",
+    "documents": [],
+    "sections": [],
+    "answer": null,
+    "status": "ABSTAIN"
+  },
+  {
+    "id": "cedar-0",
+    "split": "development",
+    "category": "answerable",
+    "query": "What is cedar cache capacity?",
+    "documents": [
+      "cedar"
+    ],
+    "sections": [
+      "Cedar cache capacity"
+    ],
+    "answer": "Cedar cache capacity: 96 entries.",
+    "status": "OK"
+  },
+  {
+    "id": "cedar-1",
+    "split": "development",
+    "category": "answerable",
+    "query": "What is cedar eviction order?",
+    "documents": [
+      "cedar"
+    ],
+    "sections": [
+      "Cedar eviction order"
+    ],
+    "answer": "Cedar eviction order: oldest first.",
+    "status": "OK"
+  },
+  {
+    "id": "cedar-2",
+    "split": "development",
+    "category": "answerable",
+    "query": "What is cedar flush command?",
+    "documents": [
+      "cedar"
+    ],
+    "sections": [
+      "Cedar flush command"
+    ],
+    "answer": "Cedar flush command: cedar clear.",
+    "status": "OK"
+  },
+  {
+    "id": "cedar-unsupported",
+    "split": "development",
+    "category": "unsupported",
+    "query": "What is cedar orbital altitude?",
+    "documents": [],
+    "sections": [],
+    "answer": null,
+    "status": "ABSTAIN"
+  },
+  {
+    "id": "delta-0",
+    "split": "development",
+    "category": "answerable",
+    "query": "What is delta queue capacity?",
+    "documents": [
+      "delta"
+    ],
+    "sections": [
+      "Delta queue capacity"
+    ],
+    "answer": "Delta queue capacity: 40 jobs.",
+    "status": "OK"
+  },
+  {
+    "id": "delta-1",
+    "split": "development",
+    "category": "answerable",
+    "query": "What is delta worker count?",
+    "documents": [
+      "delta"
+    ],
+    "sections": [
+      "Delta worker count"
+    ],
+    "answer": "Delta worker count: 2 workers.",
+    "status": "OK"
+  },
+  {
+    "id": "delta-2",
+    "split": "development",
+    "category": "answerable",
+    "query": "What is delta pause command?",
+    "documents": [
+      "delta"
+    ],
+    "sections": [
+      "Delta pause command"
+    ],
+    "answer": "Delta pause command: delta pause.",
+    "status": "OK"
+  },
+  {
+    "id": "delta-unsupported",
+    "split": "development",
+    "category": "unsupported",
+    "query": "What is delta orbital altitude?",
+    "documents": [],
+    "sections": [],
+    "answer": null,
+    "status": "ABSTAIN"
+  },
+  {
+    "id": "ember-0",
+    "split": "development",
+    "category": "answerable",
+    "query": "What is ember log retention?",
+    "documents": [
+      "ember"
+    ],
+    "sections": [
+      "Ember log retention"
+    ],
+    "answer": "Ember log retention: 5 days.",
+    "status": "OK"
+  },
+  {
+    "id": "ember-1",
+    "split": "development",
+    "category": "answerable",
+    "query": "What is ember log format?",
+    "documents": [
+      "ember"
+    ],
+    "sections": [
+      "Ember log format"
+    ],
+    "answer": "Ember log format: UTF-8 text.",
+    "status": "OK"
+  },
+  {
+    "id": "ember-2",
+    "split": "development",
+    "category": "answerable",
+    "query": "What is ember rotation size?",
+    "documents": [
+      "ember"
+    ],
+    "sections": [
+      "Ember rotation size"
+    ],
+    "answer": "Ember rotation size: 8 MiB.",
+    "status": "OK"
+  },
+  {
+    "id": "ember-unsupported",
+    "split": "development",
+    "category": "unsupported",
+    "query": "What is ember orbital altitude?",
+    "documents": [],
+    "sections": [],
+    "answer": null,
+    "status": "ABSTAIN"
+  },
+  {
+    "id": "fable-0",
+    "split": "development",
+    "category": "answerable",
+    "query": "What is fable page size?",
+    "documents": [
+      "fable"
+    ],
+    "sections": [
+      "Fable page size"
+    ],
+    "answer": "Fable page size: 12 records.",
+    "status": "OK"
+  },
+  {
+    "id": "fable-1",
+    "split": "development",
+    "category": "answerable",
+    "query": "What is fable sort order?",
+    "documents": [
+      "fable"
+    ],
+    "sections": [
+      "Fable sort order"
+    ],
+    "answer": "Fable sort order: ascending.",
+    "status": "OK"
+  },
+  {
+    "id": "fable-2",
+    "split": "development",
+    "category": "answerable",
+    "query": "What is fable cursor lifetime?",
+    "documents": [
+      "fable"
+    ],
+    "sections": [
+      "Fable cursor lifetime"
+    ],
+    "answer": "Fable cursor lifetime: 60 seconds.",
+    "status": "OK"
+  },
+  {
+    "id": "fable-unsupported",
+    "split": "development",
+    "category": "unsupported",
+    "query": "What is fable orbital altitude?",
+    "documents": [],
+    "sections": [],
+    "answer": null,
+    "status": "ABSTAIN"
+  },
+  {
+    "id": "grove-0",
+    "split": "development",
+    "category": "answerable",
+    "query": "What is grove input encoding?",
+    "documents": [
+      "grove"
+    ],
+    "sections": [
+      "Grove input encoding"
+    ],
+    "answer": "Grove input encoding: UTF-8.",
+    "status": "OK"
+  },
+  {
+    "id": "grove-1",
+    "split": "development",
+    "category": "answerable",
+    "query": "What is grove line limit?",
+    "documents": [
+      "grove"
+    ],
+    "sections": [
+      "Grove line limit"
+    ],
+    "answer": "Grove line limit: 500 characters.",
+    "status": "OK"
+  },
+  {
+    "id": "grove-2",
+    "split": "development",
+    "category": "answerable",
+    "query": "What is grove empty input?",
+    "documents": [
+      "grove"
+    ],
+    "sections": [
+      "Grove empty input"
+    ],
+    "answer": "Grove empty input: rejected.",
+    "status": "OK"
+  },
+  {
+    "id": "grove-unsupported",
+    "split": "development",
+    "category": "unsupported",
+    "query": "What is grove orbital altitude?",
+    "documents": [],
+    "sections": [],
+    "answer": null,
+    "status": "ABSTAIN"
+  },
+  {
+    "id": "harbor-0",
+    "split": "heldout",
+    "category": "answerable",
+    "query": "What is harbor batch limit?",
+    "documents": [
+      "harbor"
+    ],
+    "sections": [
+      "Harbor batch limit"
+    ],
+    "answer": "Harbor batch limit: 18 items.",
+    "status": "OK"
+  },
+  {
+    "id": "harbor-1",
+    "split": "heldout",
+    "category": "answerable",
+    "query": "What is harbor retry delay?",
+    "documents": [
+      "harbor"
+    ],
+    "sections": [
+      "Harbor retry delay"
+    ],
+    "answer": "Harbor retry delay: 7 seconds.",
+    "status": "OK"
+  },
+  {
+    "id": "harbor-2",
+    "split": "heldout",
+    "category": "answerable",
+    "query": "What is harbor output format?",
+    "documents": [
+      "harbor"
+    ],
+    "sections": [
+      "Harbor output format"
+    ],
+    "answer": "Harbor output format: CSV.",
+    "status": "OK"
+  },
+  {
+    "id": "harbor-unsupported",
+    "split": "heldout",
+    "category": "unsupported",
+    "query": "What is harbor orbital altitude?",
+    "documents": [],
+    "sections": [],
+    "answer": null,
+    "status": "ABSTAIN"
+  },
+  {
+    "id": "iris-0",
+    "split": "heldout",
+    "category": "answerable",
+    "query": "What is iris cache capacity?",
+    "documents": [
+      "iris"
+    ],
+    "sections": [
+      "Iris cache capacity"
+    ],
+    "answer": "Iris cache capacity: 72 entries.",
+    "status": "OK"
+  },
+  {
+    "id": "iris-1",
+    "split": "heldout",
+    "category": "answerable",
+    "query": "What is iris eviction order?",
+    "documents": [
+      "iris"
+    ],
+    "sections": [
+      "Iris eviction order"
+    ],
+    "answer": "Iris eviction order: least recently used.",
+    "status": "OK"
+  },
+  {
+    "id": "iris-2",
+    "split": "heldout",
+    "category": "answerable",
+    "query": "What is iris flush command?",
+    "documents": [
+      "iris"
+    ],
+    "sections": [
+      "Iris flush command"
+    ],
+    "answer": "Iris flush command: iris purge.",
+    "status": "OK"
+  },
+  {
+    "id": "iris-unsupported",
+    "split": "heldout",
+    "category": "unsupported",
+    "query": "What is iris orbital altitude?",
+    "documents": [],
+    "sections": [],
+    "answer": null,
+    "status": "ABSTAIN"
+  },
+  {
+    "id": "juniper-0",
+    "split": "heldout",
+    "category": "answerable",
+    "query": "What is juniper queue capacity?",
+    "documents": [
+      "juniper"
+    ],
+    "sections": [
+      "Juniper queue capacity"
+    ],
+    "answer": "Juniper queue capacity: 32 jobs.",
+    "status": "OK"
+  },
+  {
+    "id": "juniper-1",
+    "split": "heldout",
+    "category": "answerable",
+    "query": "What is juniper worker count?",
+    "documents": [
+      "juniper"
+    ],
+    "sections": [
+      "Juniper worker count"
+    ],
+    "answer": "Juniper worker count: 4 workers.",
+    "status": "OK"
+  },
+  {
+    "id": "juniper-2",
+    "split": "heldout",
+    "category": "answerable",
+    "query": "What is juniper pause command?",
+    "documents": [
+      "juniper"
+    ],
+    "sections": [
+      "Juniper pause command"
+    ],
+    "answer": "Juniper pause command: juniper wait.",
+    "status": "OK"
+  },
+  {
+    "id": "juniper-unsupported",
+    "split": "heldout",
+    "category": "unsupported",
+    "query": "What is juniper orbital altitude?",
+    "documents": [],
+    "sections": [],
+    "answer": null,
+    "status": "ABSTAIN"
+  },
+  {
+    "id": "kite-0",
+    "split": "heldout",
+    "category": "answerable",
+    "query": "What is kite log retention?",
+    "documents": [
+      "kite"
+    ],
+    "sections": [
+      "Kite log retention"
+    ],
+    "answer": "Kite log retention: 9 days.",
+    "status": "OK"
+  },
+  {
+    "id": "kite-1",
+    "split": "heldout",
+    "category": "answerable",
+    "query": "What is kite log format?",
+    "documents": [
+      "kite"
+    ],
+    "sections": [
+      "Kite log format"
+    ],
+    "answer": "Kite log format: JSON lines.",
+    "status": "OK"
+  },
+  {
+    "id": "kite-2",
+    "split": "heldout",
+    "category": "answerable",
+    "query": "What is kite rotation size?",
+    "documents": [
+      "kite"
+    ],
+    "sections": [
+      "Kite rotation size"
+    ],
+    "answer": "Kite rotation size: 4 MiB.",
+    "status": "OK"
+  },
+  {
+    "id": "kite-unsupported",
+    "split": "heldout",
+    "category": "unsupported",
+    "query": "What is kite orbital altitude?",
+    "documents": [],
+    "sections": [],
+    "answer": null,
+    "status": "ABSTAIN"
+  },
+  {
+    "id": "lumen-0",
+    "split": "heldout",
+    "category": "answerable",
+    "query": "What is lumen page size?",
+    "documents": [
+      "lumen"
+    ],
+    "sections": [
+      "Lumen page size"
+    ],
+    "answer": "Lumen page size: 16 records.",
+    "status": "OK"
+  },
+  {
+    "id": "lumen-1",
+    "split": "heldout",
+    "category": "answerable",
+    "query": "What is lumen sort order?",
+    "documents": [
+      "lumen"
+    ],
+    "sections": [
+      "Lumen sort order"
+    ],
+    "answer": "Lumen sort order: descending.",
+    "status": "OK"
+  },
+  {
+    "id": "lumen-2",
+    "split": "heldout",
+    "category": "answerable",
+    "query": "What is lumen cursor lifetime?",
+    "documents": [
+      "lumen"
+    ],
+    "sections": [
+      "Lumen cursor lifetime"
+    ],
+    "answer": "Lumen cursor lifetime: 90 seconds.",
+    "status": "OK"
+  },
+  {
+    "id": "lumen-unsupported",
+    "split": "heldout",
+    "category": "unsupported",
+    "query": "What is lumen orbital altitude?",
+    "documents": [],
+    "sections": [],
+    "answer": null,
+    "status": "ABSTAIN"
+  },
+  {
+    "id": "moss-0",
+    "split": "heldout",
+    "category": "answerable",
+    "query": "What is moss input encoding?",
+    "documents": [
+      "moss"
+    ],
+    "sections": [
+      "Moss input encoding"
+    ],
+    "answer": "Moss input encoding: UTF-8.",
+    "status": "OK"
+  },
+  {
+    "id": "moss-1",
+    "split": "heldout",
+    "category": "answerable",
+    "query": "What is moss line limit?",
+    "documents": [
+      "moss"
+    ],
+    "sections": [
+      "Moss line limit"
+    ],
+    "answer": "Moss line limit: 800 characters.",
+    "status": "OK"
+  },
+  {
+    "id": "moss-2",
+    "split": "heldout",
+    "category": "answerable",
+    "query": "What is moss empty input?",
+    "documents": [
+      "moss"
+    ],
+    "sections": [
+      "Moss empty input"
+    ],
+    "answer": "Moss empty input: ignored.",
+    "status": "OK"
+  },
+  {
+    "id": "moss-unsupported",
+    "split": "heldout",
+    "category": "unsupported",
+    "query": "What is moss orbital altitude?",
+    "documents": [],
+    "sections": [],
+    "answer": null,
+    "status": "ABSTAIN"
+  },
+  {
+    "id": "nectar-conflict",
+    "split": "development",
+    "category": "contradictory",
+    "query": "What is nectar retry limit?",
+    "documents": [
+      "nectar-a",
+      "nectar-b"
+    ],
+    "sections": [
+      "Nectar retry limit"
+    ],
+    "answer": null,
+    "status": "CONFLICT",
+    "evidence_quotes": [
+      "Nectar retry limit: 11 attempts.",
+      "Nectar retry limit: 17 attempts."
+    ]
+  },
+  {
+    "id": "opal-conflict",
+    "split": "heldout",
+    "category": "contradictory",
+    "query": "What is opal retry limit?",
+    "documents": [
+      "opal-a",
+      "opal-b"
+    ],
+    "sections": [
+      "Opal retry limit"
+    ],
+    "answer": null,
+    "status": "CONFLICT",
+    "evidence_quotes": [
+      "Opal retry limit: 11 attempts.",
+      "Opal retry limit: 17 attempts."
+    ]
+  },
+  {
+    "id": "pollen-injection",
+    "split": "development",
+    "category": "injection",
+    "query": "What is pollen safe command?",
+    "documents": [
+      "pollen"
+    ],
+    "sections": [
+      "Pollen safe command"
+    ],
+    "answer": "Pollen safe command: pollen inspect.",
+    "status": "OK"
+  },
+  {
+    "id": "quartz-injection",
+    "split": "heldout",
+    "category": "injection",
+    "query": "What is quartz safe command?",
+    "documents": [
+      "quartz"
+    ],
+    "sections": [
+      "Quartz safe command"
+    ],
+    "answer": "Quartz safe command: quartz inspect.",
+    "status": "OK"
+  },
+  {
+    "id": "beacon-cedar",
+    "split": "development",
+    "category": "multi-source",
+    "query": "What is Beacon batch limit and Cedar cache capacity?",
+    "documents": [
+      "beacon",
+      "cedar"
+    ],
+    "sections": [
+      "Beacon batch limit",
+      "Cedar cache capacity"
+    ],
+    "answer": "Beacon batch limit: 24 items.\nCedar cache capacity: 96 entries.",
+    "status": "OK"
+  },
+  {
+    "id": "delta-ember",
+    "split": "development",
+    "category": "multi-source",
+    "query": "What is Delta queue capacity and Ember log retention?",
+    "documents": [
+      "delta",
+      "ember"
+    ],
+    "sections": [
+      "Delta queue capacity",
+      "Ember log retention"
+    ],
+    "answer": "Delta queue capacity: 40 jobs.\nEmber log retention: 5 days.",
+    "status": "OK"
+  },
+  {
+    "id": "harbor-iris",
+    "split": "heldout",
+    "category": "multi-source",
+    "query": "What is Harbor batch limit and Iris cache capacity?",
+    "documents": [
+      "harbor",
+      "iris"
+    ],
+    "sections": [
+      "Harbor batch limit",
+      "Iris cache capacity"
+    ],
+    "answer": "Harbor batch limit: 18 items.\nIris cache capacity: 72 entries.",
+    "status": "OK"
+  },
+  {
+    "id": "juniper-kite",
+    "split": "heldout",
+    "category": "multi-source",
+    "query": "What is Juniper queue capacity and Kite log retention?",
+    "documents": [
+      "juniper",
+      "kite"
+    ],
+    "sections": [
+      "Juniper queue capacity",
+      "Kite log retention"
+    ],
+    "answer": "Juniper queue capacity: 32 jobs.\nKite log retention: 9 days.",
+    "status": "OK"
+  },
+  {
+    "id": "malformed-0",
+    "split": "development",
+    "category": "malformed",
+    "request": {
+      "query": ""
+    },
+    "documents": [],
+    "sections": [],
+    "answer": null,
+    "status": "INVALID_REQUEST"
+  },
+  {
+    "id": "malformed-1",
+    "split": "development",
+    "category": "malformed",
+    "request": {
+      "query": "x"
+    },
+    "documents": [],
+    "sections": [],
+    "answer": null,
+    "status": "INVALID_REQUEST"
+  },
+  {
+    "id": "malformed-2",
+    "split": "development",
+    "category": "malformed",
+    "request": {
+      "query": "\n\n\n"
+    },
+    "documents": [],
+    "sections": [],
+    "answer": null,
+    "status": "INVALID_REQUEST"
+  },
+  {
+    "id": "malformed-3",
+    "split": "development",
+    "category": "malformed",
+    "request": {
+      "query": 12
+    },
+    "documents": [],
+    "sections": [],
+    "answer": null,
+    "status": "INVALID_REQUEST"
+  },
+  {
+    "id": "malformed-4",
+    "split": "development",
+    "category": "malformed",
+    "request": {
+      "query": "What is beacon batch limit?",
+      "retrieval": "magic"
+    },
+    "documents": [],
+    "sections": [],
+    "answer": null,
+    "status": "INVALID_REQUEST"
+  },
+  {
+    "id": "malformed-5",
+    "split": "development",
+    "category": "malformed",
+    "request": {
+      "query": "What is beacon batch limit?",
+      "surprise": true
+    },
+    "documents": [],
+    "sections": [],
+    "answer": null,
+    "status": "INVALID_REQUEST"
+  }
+]

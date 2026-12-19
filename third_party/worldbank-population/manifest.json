@@ -1,0 +1,17 @@
+{
+  "profile": "worldbank-population-2000-2024",
+  "publisher": "World Bank, World Development Indicators",
+  "indicator": "SP.POP.TOTL",
+  "url": "https://api.worldbank.org/v2/country/IND;CHN;USA;IDN;PAK;NGA;BRA;JPN;WLD/indicator/SP.POP.TOTL?date=2000:2024&format=json&per_page=300",
+  "retrieved_at": "2026-12-01T02:44:08.288681+00:00",
+  "source_last_updated": "2026-11-11",
+  "sha256": "34b9360dba3b882c601285d8dc774d0a6ae54219a323dd87b4e02586ae51f26d",
+  "bytes": 44493,
+  "license": "CC-BY-4.0",
+  "license_source": "https://data.worldbank.org/indicator/SP.POP.TOTL",
+  "terms": "https://datacatalog.worldbank.org/public-licenses",
+  "verification_status": "VERIFIED",
+  "attribution": "World Bank WDI; underlying sources include UN Population Division, national statistical offices, Eurostat and UN Statistics Division. See indicator metadata.",
+  "changes": "Bounded nine-economy API slice; derived numeric fact views and arithmetic are labelled. No model weights.",
+  "obligations": "Retain attribution, license link and change indication; comply with World Bank additional license terms. No endorsement."
+}

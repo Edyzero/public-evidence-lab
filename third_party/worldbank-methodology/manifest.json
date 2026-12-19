@@ -1,0 +1,41 @@
+{
+  "retrieved_at": "2026-12-01T07:07:26.027257+00:00",
+  "documents": [
+    {
+      "code": "SP.POP.TOTL",
+      "file": "sp-pop-totl.json",
+      "sha256": "f2b3d8d1ca680cba56b75e2086e50b39bda001077d983b8b2774a169a7fd0a4d",
+      "source_url": "https://api.worldbank.org/v2/sources/2/series/SP.POP.TOTL/metadata?format=json",
+      "title": "Population, total",
+      "license": "CC-BY-4.0",
+      "license_url": "https://datacatalog.worldbank.org/public-licenses#cc-by",
+      "reference_period": "1960-2025",
+      "publication_date": null
+    },
+    {
+      "code": "SP.POP.GROW",
+      "file": "sp-pop-grow.json",
+      "sha256": "f947a96936f89c753e32982a16e1bd64fbb271d0b7792991a52382fe45104d53",
+      "source_url": "https://api.worldbank.org/v2/sources/2/series/SP.POP.GROW/metadata?format=json",
+      "title": "Population growth (annual %)",
+      "license": "CC-BY-4.0",
+      "license_url": "https://datacatalog.worldbank.org/public-licenses#cc-by",
+      "reference_period": "1961-2025",
+      "publication_date": null
+    },
+    {
+      "code": "EN.POP.DNST",
+      "file": "en-pop-dnst.json",
+      "sha256": "304322f0380ea7e9d935879a4db1ce60c6cdf365d07a11b7aa00141da8e30d9d",
+      "source_url": "https://api.worldbank.org/v2/sources/2/series/EN.POP.DNST/metadata?format=json",
+      "title": "Population density (people per sq. km of land area)",
+      "license": "CC-BY-4.0",
+      "license_url": "https://datacatalog.worldbank.org/public-licenses#cc-by",
+      "reference_period": "1961-2024",
+      "publication_date": null
+    }
+  ],
+  "attribution": "World Bank, World Development Indicators indicator metadata.",
+  "changes": "Raw API JSON retained. Definitions, methodology and limitations rendered as headed text with normalized whitespace. Administrative metadata remains in source records and the manifest.",
+  "version": "Content-addressed snapshot; upstream publication dates not supplied."
+}

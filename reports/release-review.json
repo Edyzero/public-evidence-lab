@@ -1,0 +1,83 @@
+{
+  "run_sha256": "1daf95b84b299d8f369a9a4ba5c0443633f91d377532b23576eb7efd1cdc478d",
+  "reviewer_type": "assistant",
+  "reviewer_id": "Implementation assistant",
+  "sampling": "Purposive diagnostic examples, first repeat only. Chosen after inspecting outputs. No population inference.",
+  "records": [
+    {
+      "id": "rag-007",
+      "repeat": 1,
+      "completeness": "incorrect",
+      "appropriate_status": false,
+      "rationale": "The model declined despite retrieving a passage explicitly describing uncertainty in projections.",
+      "claims": []
+    },
+    {
+      "id": "rag-012",
+      "repeat": 1,
+      "completeness": "complete",
+      "appropriate_status": true,
+      "rationale": "Both measures are defined and distinguish count from density.",
+      "claims": [
+        {
+          "text": "Total population is based on the de facto definition of population, which counts all residents regardless of legal status or citizenship. The values shown are midyear estimates.",
+          "citation_ids": [
+            "236c256c5ff6114483b563e7"
+          ],
+          "support": "supported",
+          "rationale": "The cited total-population definition explicitly covers residents and the midyear reference."
+        },
+        {
+          "text": "Population density is midyear population divided by land area in square kilometers. This ratio can be calculated for any territorial unit for any point in time, depending on the source of the population data.",
+          "citation_ids": [
+            "361e707bf300c5336b0840c2"
+          ],
+          "support": "supported",
+          "rationale": "The cited methodology gives the midyear numerator and land-area denominator."
+        }
+      ]
+    },
+    {
+      "id": "rag-041",
+      "repeat": 1,
+      "completeness": "incorrect",
+      "appropriate_status": false,
+      "rationale": "The model confuses a population count with total percentage change and omits the growth-rate comparison.",
+      "claims": [
+        {
+          "text": "A population total is calculated as the end period population minus the start period population, divided by the start period population, multiplied by 100.",
+          "citation_ids": [
+            "ffaf3760ca8044b555cd841e"
+          ],
+          "support": "unsupported",
+          "rationale": "The cited formula describes percentage change between two dates. It cannot define a population count."
+        },
+        {
+          "text": "Population density is midyear population divided by land area in square kilometers.",
+          "citation_ids": [
+            "c03aa2b0f782b001f6c11b5c"
+          ],
+          "support": "supported",
+          "rationale": "The cited passage explicitly gives the density formula."
+        }
+      ]
+    },
+    {
+      "id": "rag-044",
+      "repeat": 1,
+      "completeness": "partial",
+      "appropriate_status": true,
+      "rationale": "The cited formula is correct. The explanation omits the annual exponential rate and the difference in time basis.",
+      "claims": [
+        {
+          "text": "Total period percentage change is (end population minus start population) divided by start population, multiplied by 100.",
+          "citation_ids": [
+            "ffaf3760ca8044b555cd841e"
+          ],
+          "support": "supported",
+          "rationale": "The project note states the formula verbatim."
+        }
+      ]
+    }
+  ]
+}

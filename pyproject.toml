@@ -1,0 +1,35 @@
+[build-system]
+requires = ["hatchling==1.33.0"]
+build-backend = "hatchling.build"
+
+[project]
+name = "public-evidence-lab"
+version = "0.1.0"
+description = "Original educational local-first evidence inspection and bounded RAG lab"
+readme = "README.md"
+requires-python = ">=3.12,<3.14"
+license = "MIT"
+dependencies = ["fastapi", "uvicorn", "pydantic>=2", "langgraph", "numpy", "httpx"]
+
+[project.optional-dependencies]
+semantic = ["sentence-transformers"]
+
+[dependency-groups]
+dev = ["pytest", "ruff", "build"]
+
+[project.scripts]
+evidence-lab = "public_evidence_lab.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/public_evidence_lab"]
+
+[tool.ruff]
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = ["local_model: opt-in real loopback model integration"]
+

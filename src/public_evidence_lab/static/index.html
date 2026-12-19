@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="lab-token" content="CSRF_TOKEN"><title>Public Evidence Lab</title><link rel="stylesheet" href="/style.css"></head>
+<body><header><span class="badge">LOCAL • EDUCATIONAL</span><h1>Public Evidence Lab</h1>
+<p>Ask a question. Inspect its evidence. Decide what deserves your approval.</p></header>
+<main><section><h2>01 / Ask</h2><p>Demo corpus: original, synthetic PebbleKit documentation. No real product policy.</p>
+<div id="guided-examples" aria-label="Example analyst tasks"></div>
+<form id="query-form"><label for="query">Question</label><input id="query" maxlength="500" required value="What is beacon batch limit?">
+<div class="options"><label>Retrieval<select id="retrieval"><option>bm25</option><option>dense</option><option>hybrid</option></select></label>
+<label>Generation<select id="generation"><option value="fixture">Fixture / extractive</option><option value="local-model">Local model / opt-in</option></select></label></div>
+<p class="hint">Dense defaults to token-hash cosine, not learned semantics. A missing local model returns MODEL_NOT_AVAILABLE.</p>
+<button type="submit" id="ask">Find evidence</button></form>
+<p class="examples">Try “What is opal retry limit?” or “What is harbor batch limit and iris cache capacity?”</p></section>
+<section aria-live="polite"><h2>02 / Inspect</h2><p id="status">Ready. No model account or runtime network required.</p>
+<pre id="answer"></pre><div id="claims"></div><p id="metadata"></p><div id="evidence"></div>
+<details><summary>Execution trace — no private reasoning</summary><pre id="trace"></pre></details></section>
+<section><h2>03 / Review & export</h2><p>Approval applies to this exact answer, its citations, and this corpus revision. Check the evidence first.</p>
+<label class="check"><input type="checkbox" id="review-check" disabled>I reviewed the displayed answer and exact citations.</label>
+<button id="approve" disabled>Approve displayed report</button><button id="export" disabled>Export JSON + Markdown locally</button>
+<p id="export-status"></p><div id="downloads"></div></section></main>
+<footer>Structural citation validity does not prove semantic support. Conflicts remain visible even after review.</footer>
+<script src="/app.js" defer></script></body></html>

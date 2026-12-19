@@ -1,0 +1,5 @@
+{
+  "url": "http://127.0.0.1:11434",
+  "model": "deepseek-r1:14b",
+  "ledger": "deepseek-r1-ledger.json"
+}

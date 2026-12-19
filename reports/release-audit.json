@@ -1,0 +1,29 @@
+{
+  "reviewer_type": "assistant",
+  "reviewer_id": "Implementation assistant",
+  "reviewed_attempts": 4,
+  "total_attempts": 120,
+  "status_judgments": 4,
+  "appropriate_status_count": 2,
+  "reviewed_claims": 5,
+  "supported_claims": 4,
+  "unsupported_claims": 1,
+  "contradicted_claims": 0,
+  "complete_answers": 1,
+  "sampling": "Purposive diagnostic examples, first repeat only. Chosen after inspecting outputs. No population inference.",
+  "by_category": {
+    "limitations": {
+      "reviewed_attempts": 1,
+      "complete_answers": 0,
+      "reviewed_claims": 0,
+      "supported_claims": 0
+    },
+    "multi_source": {
+      "reviewed_attempts": 3,
+      "complete_answers": 1,
+      "reviewed_claims": 5,
+      "supported_claims": 4
+    }
+  },
+  "limits": "Reviewer judgments on the stated sample; not whole-benchmark accuracy. Textual inclusion validates review references, not semantic entailment."
+}

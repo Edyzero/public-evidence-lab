@@ -1,0 +1,334 @@
+{
+  "profile": "population-heldout-v2",
+  "gold_sha256": "c6c5782684d8a8bc9695efd621b4e1dff1b50c12fc2ec4436b90b340a3b6afaf",
+  "hardware": {
+    "os": "Windows",
+    "cpu": "AMD64 Family 25 Model 97 Stepping 2, AuthenticAMD"
+  },
+  "n": 12,
+  "status_correct": 12,
+  "numeric_correct": 8,
+  "numeric_denominator": 8,
+  "mean_total_ms": 8.750708333347271,
+  "encoder": "original-token-hash-v1-1024",
+  "cases": [
+    {
+      "query": "How many people lived in Brazil in 2007?",
+      "status": "OK",
+      "status_correct": true,
+      "numeric_correct": true,
+      "total_ms": 14.171100000112347,
+      "exact_operands_cited": true,
+      "retrieval": {
+        "bm25": {
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ms": 4.1350000001330045
+        },
+        "dense": {
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ms": 120.10890000010477
+        },
+        "hybrid": {
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ms": 126.89319999981308
+        }
+      }
+    },
+    {
+      "query": "What was the population of Pakistan in 2011?",
+      "status": "OK",
+      "status_correct": true,
+      "numeric_correct": true,
+      "total_ms": 8.350900000095862,
+      "exact_operands_cited": true,
+      "retrieval": {
+        "bm25": {
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ms": 4.030600000078266
+        },
+        "dense": {
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ms": 107.89059999979145
+        },
+        "hybrid": {
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ms": 117.80029999999897
+        }
+      }
+    },
+    {
+      "query": "US population 2006",
+      "status": "OK",
+      "status_correct": true,
+      "numeric_correct": true,
+      "total_ms": 8.266999999705149,
+      "exact_operands_cited": true,
+      "retrieval": {
+        "bm25": {
+          "recall_at_5": 0.0,
+          "mrr_at_5": 0,
+          "ms": 4.217099999550555
+        },
+        "dense": {
+          "recall_at_5": 0.0,
+          "mrr_at_5": 0,
+          "ms": 107.28389999985666
+        },
+        "hybrid": {
+          "recall_at_5": 0.0,
+          "mrr_at_5": 0,
+          "ms": 117.08610000005137
+        }
+      }
+    },
+    {
+      "query": "How much did China grow from 2002 to 2018?",
+      "status": "OK",
+      "status_correct": true,
+      "numeric_correct": true,
+      "total_ms": 9.502100000190694,
+      "exact_operands_cited": true,
+      "retrieval": {
+        "bm25": {
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ms": 4.187399999864283
+        },
+        "dense": {
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ms": 108.63730000028227
+        },
+        "hybrid": {
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ms": 122.50379999977667
+        }
+      }
+    },
+    {
+      "query": "Compare Indonesia and Nigeria in 2017",
+      "status": "OK",
+      "status_correct": true,
+      "numeric_correct": true,
+      "total_ms": 9.660200000325858,
+      "exact_operands_cited": true,
+      "retrieval": {
+        "bm25": {
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ms": 4.228499999953783
+        },
+        "dense": {
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ms": 110.64429999987624
+        },
+        "hybrid": {
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ms": 120.89960000002975
+        }
+      }
+    },
+    {
+      "query": "World population change 2001 2019",
+      "status": "OK",
+      "status_correct": true,
+      "numeric_correct": true,
+      "total_ms": 9.350600000288978,
+      "exact_operands_cited": true,
+      "retrieval": {
+        "bm25": {
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ms": 3.892100000030041
+        },
+        "dense": {
+          "recall_at_5": 1.0,
+          "mrr_at_5": 0.3333333333333333,
+          "ms": 109.2742000000726
+        },
+        "hybrid": {
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ms": 125.99069999987478
+        }
+      }
+    },
+    {
+      "query": "Japan versus Brazil population 2009",
+      "status": "OK",
+      "status_correct": true,
+      "numeric_correct": true,
+      "total_ms": 10.110899999745016,
+      "exact_operands_cited": true,
+      "retrieval": {
+        "bm25": {
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ms": 4.138499999953638
+        },
+        "dense": {
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ms": 128.04610000011962
+        },
+        "hybrid": {
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ms": 155.9541999999965
+        }
+      }
+    },
+    {
+      "query": "United States population growth 2013 2023",
+      "status": "OK",
+      "status_correct": true,
+      "numeric_correct": true,
+      "total_ms": 11.16730000012467,
+      "exact_operands_cited": true,
+      "retrieval": {
+        "bm25": {
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ms": 4.35379999998986
+        },
+        "dense": {
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ms": 120.42859999974098
+        },
+        "hybrid": {
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ms": 136.37840000001233
+        }
+      }
+    },
+    {
+      "query": "Nigeria population in 2027",
+      "status": "ABSTAIN",
+      "status_correct": true,
+      "numeric_correct": null,
+      "total_ms": 7.020699999884528,
+      "exact_operands_cited": true,
+      "retrieval": {
+        "bm25": {
+          "recall_at_5": null,
+          "mrr_at_5": null,
+          "ms": 4.149900000356865
+        },
+        "dense": {
+          "recall_at_5": null,
+          "mrr_at_5": null,
+          "ms": 131.18619999977454
+        },
+        "hybrid": {
+          "recall_at_5": null,
+          "mrr_at_5": null,
+          "ms": 145.32969999982015
+        }
+      }
+    },
+    {
+      "query": "Why was India's population larger in 2019?",
+      "status": "ABSTAIN",
+      "status_correct": true,
+      "numeric_correct": null,
+      "total_ms": 6.233499999780179,
+      "exact_operands_cited": true,
+      "retrieval": {
+        "bm25": {
+          "recall_at_5": null,
+          "mrr_at_5": null,
+          "ms": 4.730399999971269
+        },
+        "dense": {
+          "recall_at_5": null,
+          "mrr_at_5": null,
+          "ms": 130.6454999999005
+        },
+        "hybrid": {
+          "recall_at_5": null,
+          "mrr_at_5": null,
+          "ms": 121.5462000000116
+        }
+      }
+    },
+    {
+      "query": "France population 2021",
+      "status": "ABSTAIN",
+      "status_correct": true,
+      "numeric_correct": null,
+      "total_ms": 5.5231999999705295,
+      "exact_operands_cited": true,
+      "retrieval": {
+        "bm25": {
+          "recall_at_5": null,
+          "mrr_at_5": null,
+          "ms": 4.1933000002245535
+        },
+        "dense": {
+          "recall_at_5": null,
+          "mrr_at_5": null,
+          "ms": 115.60730000019248
+        },
+        "hybrid": {
+          "recall_at_5": null,
+          "mrr_at_5": null,
+          "ms": 133.35270000015953
+        }
+      }
+    },
+    {
+      "query": "India population density in 2014",
+      "status": "ABSTAIN",
+      "status_correct": true,
+      "numeric_correct": null,
+      "total_ms": 5.650999999943451,
+      "exact_operands_cited": true,
+      "retrieval": {
+        "bm25": {
+          "recall_at_5": null,
+          "mrr_at_5": null,
+          "ms": 4.198600000108854
+        },
+        "dense": {
+          "recall_at_5": null,
+          "mrr_at_5": null,
+          "ms": 110.16149999977642
+        },
+        "hybrid": {
+          "recall_at_5": null,
+          "mrr_at_5": null,
+          "ms": 121.60110000013447
+        }
+      }
+    }
+  ],
+  "retrieval_summary": {
+    "bm25": {
+      "n": 8,
+      "recall_at_5": 0.875,
+      "mrr_at_5": 0.875
+    },
+    "dense": {
+      "n": 8,
+      "recall_at_5": 0.875,
+      "mrr_at_5": 0.7916666666666666
+    },
+    "hybrid": {
+      "n": 8,
+      "recall_at_5": 0.875,
+      "mrr_at_5": 0.875
+    }
+  },
+  "limitation": "12 newly authored held-out cases frozen after implementation and before first evaluation, separate from development/regression questions. Small single-author set; no tuning after evaluation."
+}

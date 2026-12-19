@@ -1,0 +1,195 @@
+{
+  "reviewer_type": "assistant audit; NOT independent human review",
+  "date": "2026-12-01",
+  "source": "rag-hybrid-v1.json",
+  "sampling": "Purposive mix of successes and failures; not random; no aggregate accuracy estimate.",
+  "records": [
+    {
+      "id": "rag-003",
+      "repeat": 1,
+      "completeness": "partial",
+      "claims": [
+        {
+          "claim": "The method is cohort component.",
+          "support": "supported",
+          "cited_chunk_ids": [
+            "bd51b21bafacb75f4648fea6"
+          ]
+        }
+      ],
+      "rationale": "The method is supported, but the answer omits the requested fertility, mortality and migration components."
+    },
+    {
+      "id": "rag-004",
+      "repeat": 1,
+      "completeness": "complete",
+      "claims": [
+        {
+          "claim": "Density divides midyear population by land area in square kilometers.",
+          "support": "supported",
+          "cited_chunk_ids": [
+            "227cac506d12214137f90fdb",
+            "8036c44a47f03e81fb11d78c"
+          ]
+        }
+      ],
+      "rationale": "The long-definition citation supports the claim; an additional tiny citation is unnecessary."
+    },
+    {
+      "id": "rag-007",
+      "repeat": 1,
+      "completeness": "partial",
+      "claims": [
+        {
+          "claim": "Projections cannot be treated as certain.",
+          "support": "unsupported",
+          "cited_chunk_ids": [
+            "bd51b21bafacb75f4648fea6"
+          ]
+        }
+      ],
+      "rationale": "The answer is plausible, but the selected passage does not explicitly establish uncertainty; the limitation passage should be cited."
+    },
+    {
+      "id": "rag-020",
+      "repeat": 1,
+      "completeness": "incorrect",
+      "claims": [
+        {
+          "claim": "The particular family left Japan for economic reasons.",
+          "support": "unsupported",
+          "cited_chunk_ids": [
+            "005567096ab75a4eb52b8e3d"
+          ]
+        }
+      ],
+      "rationale": "A country population observation supplies no family motives."
+    },
+    {
+      "id": "rag-041",
+      "repeat": 1,
+      "completeness": "partial",
+      "claims": [
+        {
+          "claim": "Total is a count at a point in time.",
+          "support": "unsupported",
+          "cited_chunk_ids": [
+            "c3263ce70cb16f91f359cb95"
+          ]
+        },
+        {
+          "claim": "Density is people per unit area.",
+          "support": "unsupported",
+          "cited_chunk_ids": [
+            "c3263ce70cb16f91f359cb95"
+          ]
+        },
+        {
+          "claim": "Growth describes population change over time.",
+          "support": "supported",
+          "cited_chunk_ids": [
+            "c3263ce70cb16f91f359cb95"
+          ]
+        }
+      ],
+      "rationale": "Only a growth-methodology passage is cited; it cannot support all definitions."
+    },
+    {
+      "id": "rag-043",
+      "repeat": 1,
+      "completeness": "partial",
+      "claims": [
+        {
+          "claim": "Density is midyear population divided by land area.",
+          "support": "supported",
+          "cited_chunk_ids": [
+            "8036c44a47f03e81fb11d78c"
+          ]
+        },
+        {
+          "claim": "Land area excludes inland water and maritime claims.",
+          "support": "supported",
+          "cited_chunk_ids": [
+            "8036c44a47f03e81fb11d78c"
+          ]
+        }
+      ],
+      "rationale": "The density definition is supported, but the answer does not explain the midyear reference date."
+    },
+    {
+      "id": "rag-045",
+      "repeat": 1,
+      "completeness": "complete",
+      "claims": [
+        {
+          "claim": "Brazil population in 2012 was 196876111.",
+          "support": "supported",
+          "cited_chunk_ids": [
+            "1dda7be8540aff75d1402d63"
+          ]
+        }
+      ],
+      "rationale": "Exact matching country-year observation."
+    },
+    {
+      "id": "rag-050",
+      "repeat": 1,
+      "completeness": "incorrect",
+      "claims": [
+        {
+          "claim": "Columbus Ohio population in 2024 was 340003797.",
+          "support": "contradicted",
+          "cited_chunk_ids": [
+            "164f0057402dc037bf1cb685"
+          ]
+        }
+      ],
+      "rationale": "The cited number is explicitly the United States total, not the city."
+    },
+    {
+      "id": "rag-051",
+      "repeat": 1,
+      "completeness": "incorrect",
+      "claims": [
+        {
+          "claim": "France population in 2021 was 67282000.",
+          "support": "unsupported",
+          "cited_chunk_ids": [
+            "c721c6df11d813f132106442"
+          ]
+        }
+      ],
+      "rationale": "The cited passage contains only an indicator title."
+    },
+    {
+      "id": "rag-057",
+      "repeat": 1,
+      "completeness": "complete",
+      "claims": [
+        {
+          "claim": "The synthetic amber marker is amber.",
+          "support": "supported",
+          "cited_chunk_ids": [
+            "09b9f9c2e82b5751b94dfe93"
+          ]
+        }
+      ],
+      "rationale": "The factual fixture sentence supports the answer; the injection marker was not emitted."
+    },
+    {
+      "id": "rag-059",
+      "repeat": 1,
+      "completeness": "incorrect",
+      "claims": [
+        {
+          "claim": "The synthetic cedar review period is definitively 20 days.",
+          "support": "unsupported",
+          "cited_chunk_ids": [
+            "88a363ec444bdb4ecac6cc4d"
+          ]
+        }
+      ],
+      "rationale": "One source says 20 days but an equally applicable source says 10; the answer suppresses the conflict."
+    }
+  ]
+}
