@@ -78,7 +78,7 @@ def evaluate(root: Path, output: Path, split: str, encoder=None) -> dict:
                         structural = True
                     except LabError:
                         structural = False
-                    # Semantic support is a narrow original-gold oracle, not just ID validity.
+                    # Check exact quotes and source IDs. Paraphrases can fail this test.
                     expected_quotes = set(case.get("evidence_quotes", []))
                     if case["answer"]:
                         expected_quotes.update(case["answer"].splitlines())

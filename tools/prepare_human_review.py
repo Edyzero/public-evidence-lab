@@ -1,4 +1,4 @@
-"""Prepare an ungraded packet from retained outputs; never invent human judgments."""
+"""Copy recorded attempts into a review packet with all judgments pending."""
 
 import argparse
 import hashlib

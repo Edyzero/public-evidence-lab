@@ -1,4 +1,4 @@
-"""Paired document retrieval. No generation, labels in index, or automatic downloads."""
+"""Compare document rankings on the same queries. Relevance labels stay out of the index."""
 
 import argparse
 import json

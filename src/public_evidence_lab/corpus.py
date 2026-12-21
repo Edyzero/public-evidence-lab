@@ -110,7 +110,7 @@ class Corpus:
         return row[0] if row else "EMPTY"
 
     def rebuild(self, documents: list[Document]) -> dict:
-        """Validate first, then replace all tables in a single rollback-safe transaction."""
+        """Replace documents, chunks and search entries together when the revision changes."""
         normalized = [d.model_copy(update={"text": normalize(d.text)}) for d in documents]
         normalized.sort(key=lambda d: d.id)
         if len({d.id for d in normalized}) != len(normalized):

@@ -1,4 +1,4 @@
-"""Aggregate explicit claim reviews without presenting automated proxies as semantic truth."""
+"""Summarize recorded judgments and identify disagreements between reviewers."""
 
 import argparse
 import hashlib

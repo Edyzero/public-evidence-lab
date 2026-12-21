@@ -1,4 +1,4 @@
-"""Incremental notes stored separately from immutable, source-backed filing facts."""
+"""Store versioned notes alongside read-only filing records and index the latest text."""
 
 import json
 from pathlib import Path
@@ -64,7 +64,7 @@ def versions(corpus: Corpus, note_id: str) -> list[dict]:
 
 
 def publish(lab: Lab, note_id: str, note: Note) -> dict:
-    """Optimistic write. Update only the current note in the live document and FTS index."""
+    """Reject stale edits and update the search index and version history together."""
     if not note_id.startswith("note-") or not note.title.strip() or not note.text.strip():
         raise LabError("INVALID_REQUEST")
     document = Document(

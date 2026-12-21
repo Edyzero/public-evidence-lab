@@ -1,4 +1,4 @@
-"""Corpus trust boundaries, startup readiness, and honest evaluation accounting."""
+"""Check source integrity, startup readiness and evaluation counts."""
 
 import json
 import shutil

@@ -1,4 +1,4 @@
-"""The only external acquisition path: explicit opt-in, exact URLs, sizes and hashes."""
+"""Download the opt-in reference corpus from pinned URLs and verify sizes and digests."""
 
 import json
 import re
@@ -21,7 +21,7 @@ def manifest() -> dict:
 
 
 def acquire_python(state: Path, allow_download: bool) -> dict:
-    """Fetch only the approved manifest; never follow redirects or arbitrary corpus links."""
+    """Fetch only files listed in the bundled manifest and reject redirects."""
     if not allow_download:
         raise LabError("LICENSE_UNVERIFIED")
     profile = manifest()

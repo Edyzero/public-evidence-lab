@@ -1,4 +1,4 @@
-"""Loopback UI/API with Host checks and a per-page CSRF token for all mutations."""
+"""Serve the local UI and API with Host validation and one CSRF token per app instance."""
 
 import base64
 import secrets

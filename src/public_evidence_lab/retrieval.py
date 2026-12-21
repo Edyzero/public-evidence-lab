@@ -1,4 +1,4 @@
-"""BM25, explicit feature-hash cosine baseline, optional offline semantic encoder, RRF."""
+"""Rank passages with BM25, dense vectors, rank fusion or a second pass over hybrid hits."""
 
 import json
 import os
@@ -12,7 +12,7 @@ from .schemas import Evidence, LabError
 
 
 class HashEncoder:
-    """Original lexical token hashing, NOT a pretrained semantic embedding model."""
+    """Build signed token counts in 1,024 buckets without loading model weights."""
 
     identity = "original-token-hash-v1-1024"
 

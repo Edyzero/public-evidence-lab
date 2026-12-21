@@ -1,4 +1,4 @@
-"""A bounded LangGraph workflow with real tools and checkpointed human review."""
+"""Run a bounded LangGraph workflow and resume from a checkpoint for human review."""
 
 import json
 import operator
